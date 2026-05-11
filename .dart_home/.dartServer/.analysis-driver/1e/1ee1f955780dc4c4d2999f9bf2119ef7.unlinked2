@@ -1,0 +1,738 @@
+€ÔshouldPainttoStringbuildHandlegetHandleAnchorbuildToolbargetHandleSizecanCutcanCopycanPastecanSelectAll	handleCut
+handleCopyhandlePastehandleSelectAllcontextrenderObjectselectionControlsselectionDelegate_selectionOverlaycontextMenuBuildervalue_value
+_selection_effectiveStartHandleVisibility_effectiveEndHandleVisibility_effectiveToolbarVisibility'_updateTextSelectionOverlayVisibilitieshandlesVisible_handlesVisibleshowHandleshideHandlesshowToolbar showSpellCheckSuggestionsToolbarshowMagnifierupdateMagnifierhideMagnifierupdate_updateSelectionOverlayupdateForScrollhandlesAreVisibletoolbarIsVisiblemagnifierIsVisiblemagnifierExistsspellCheckToolbarIsVisiblehidehideToolbardispose_getStartGlyphHeight_getEndGlyphHeight_buildMagnifier_endHandleDragPosition_endHandleDragTarget_dragStartSelection"_handleSelectionEndHandleDragStart_getHandleDy#_handleSelectionEndHandleDragUpdate_startHandleDragPosition_startHandleDragTarget$_handleSelectionStartHandleDragStart%_handleSelectionStartHandleDragUpdate_handleAnyDragEnd_handleSelectionHandleChanged_chooseType_magnifierInfo_magnifierControllermagnifierConfigurationstartHandleType_startHandleTypelineHeightAtStart_lineHeightAtStart_startHandleDragInProgressisDraggingStartHandle_isDraggingStartHandle_canDragStartHandlestartHandlesVisibleonStartHandleDragStart_handleStartHandleDragStart_handleStartHandleDragUpdateonStartHandleDragUpdateonStartHandleDragEnd_handleStartHandleDragEndendHandleType_endHandleTypelineHeightAtEnd_lineHeightAtEnd_endHandleDragInProgressisDraggingEndHandle_isDraggingEndHandle_canDragEndHandleendHandlesVisibleonEndHandleDragStart_handleEndHandleDragStart_handleEndHandleDragUpdateonEndHandleDragUpdateonEndHandleDragEnd_handleEndHandleDragEndtoolbarVisibleselectionEndpoints_selectionEndpointsdebugRequiredFortoolbarLayerLinkstartHandleLayerLinkendHandleLayerLinkdragStartBehavioronSelectionHandleTappedclipboardStatustoolbarLocation_toolbarLocationfadeDuration_handles_toolbar_contextMenuController_spellCheckToolbarController_buildScheduledmarkNeedsBuild_buildStartHandle_buildEndHandle_buildToolbarchildoffset	layerLink
+visibilitycreateState_controller_opacity	initStatedidUpdateWidget_toolbarVisibilityChangedbuildhandleLayerLinkonSelectionHandleDragStartonSelectionHandleDragUpdateonSelectionHandleDragEndpreferredLineHeighttype_handleVisibilityChanged_getHandleRecteditableTextKeyforcePressEnabledselectionEnableddelegate#_showMagnifierIfSupportedByPlatform#_hideMagnifierIfSupportedByPlatform_lastSecondaryTapWasOnSelection _positionWasOnSelectionExclusive _positionWasOnSelectionInclusive_expandSelection_extendSelectionshouldShowSelectionToolbar_shouldShowSelectionToolbarshouldShowSelectionHandles_shouldShowSelectionHandleseditableTextrenderEditable_isEditableTextMounted_isShiftPressed_dragStartScrollOffset_dragStartViewportOffset_scrollPosition_scrollDirection_longPressStartedWithoutFocusonTapTrackStartonTapTrackReset	onTapDownonForcePressStartonForcePressEndonUserTapAlwaysCalled	onUserTaponSingleTapUponSingleTapCancelonSingleLongTapStartonSingleLongTapMoveUpdateonSingleLongTapEndonSingleLongTapCancelonSecondaryTaponSecondaryTapDownonDoubleTapDown_onSingleLongTapEndOrCancel_selectParagraphsInRange_selectLinesInRange_moveToTextBoundary_selectTextBoundariesInRangeonTripleTapDownonDragSelectionStartonDragSelectionUpdateonDragSelectionEndbuildGestureDetectorbehavior _getEffectiveConsecutiveTapCount_handleTapTrackStart_handleTapTrackReset_handleTapDown_handleTapUp_handleTapCancel_handleDragStart_handleDragUpdate_handleDragEnd_forcePressStarted_forcePressEnded_handleLongPressStart_handleLongPressMoveUpdate_handleLongPressEnd_handleLongPressCancel	_disposedaddListenerremoveListenerdidChangeAppLifecycleState	pasteableunknownnotPasteableenableddisabledToolbarBuilderToolbarItemsParentDataTextSelectionControlsEmptyTextSelectionControlsemptyTextSelectionControlsTextSelectionOverlaySelectionOverlay_SelectionToolbarWrapper_SelectionToolbarWrapperState_SelectionHandleOverlay_SelectionHandleOverlayState+TextSelectionGestureDetectorBuilderDelegate#TextSelectionGestureDetectorBuilderTextSelectionGestureDetector"_TextSelectionGestureDetectorStateClipboardStatusNotifierClipboardStatusLiveTextInputStatusNotifierLiveTextInputStatusTextSelectionHandleControlsíTextSelectionPointTextSelectionDelegateTextSelectionToolbartoolbarBuilderCupertinoTextSelectionToolbarWidgetBuildContextContainerBoxParentData	RenderBoxbooloverrideStringtoStringEditableTextcontextMenuBuilderselectionControlsSelectionAreaonTapcupertinoTextSelectionControlsTextSelectionHandleTypedoubleVoidCallbackOffsetRenderEditablepreferredLineHeight
+DeprecatedRectListValueListenableSize	Clipboard
+cutEnabledtextEditingValue	selectionisCollapsedcopyEnabledpasteEnabledselectAllEnabledtext
+isNotEmptycutSelectionvoidSelectionChangedCausetoolbarcopySelection	pasteTextFuture	selectAllMaterialTextSelectionControlszeroshrinkmaterialTextSelectionControlsOverlayTextEditingValue	LayerLinkDragStartBehaviorstartTextMagnifierConfigurationdebugMaybeDispatchCreatedselectionStartInViewportaddListenerselectionEndInViewportmagnifierConfigurationcontextdebugRequiredForstartHandleType	collapsedstartHandlesVisiblelineHeightAtStartonStartHandleDragStartonStartHandleDragUpdateonEndHandleDragEndendHandleTypeendHandlesVisiblelineHeightAtEndonEndHandleDragStartonEndHandleDragUpdateonStartHandleDragEndtoolbarVisibleselectionEndpointsselectionDelegateclipboardStatusstartHandleLayerLinkendHandleLayerLinktoolbarLayerLinkonSelectionHandleTappeddragStartBehaviortoolbarLocationlastSecondaryTapDownPositionWidgetBuildervisibleForTestingTextSelectionValueNotifiervalueshowHandleshideHandlesshowToolbarmounted showSpellCheckSuggestionsToolbarbuilderTextPositiongetPositionForPointshowMagnifiercurrentTextPositionglobalGesturePositionrenderEditableupdateMagnifierhideMagnifierSchedulerBindingschedulerPhaseSchedulerPhasepersistentCallbacksWidgetsBinding	drawFramemarkNeedsBuildtextDirectionleftrightgetEndpointsForSelection_handlestoolbarIsVisiblemagnifierIsVisiblemagnifierExists_spellCheckToolbarControllerisShownhidehideToolbardebugMaybeDispatchDisposeddisposeremoveListenerint	plainTextisValid
+textInside
+charactersfirstlengthgetRectForComposingRange	TextRangeendheightlastMagnifierInfogetLineAtOffsetoffsetextentOffsetaffinityTextAffinityupstream
+baseOffset
+fromPointsgetLocalRectForCaret	topCenterbottomCenterofrootOverlayfindRenderObjectMatrix4getTransformToMatrixUtilstransformRectglobalToLocalfieldBoundspaintBounds	caretRectcurrentLineBoundariesDragStartDetailsattachedglobalPositiondypointlocalToGlobaldxdefaultTargetPlatformTargetPlatformiOSmacOSabsfloorDragUpdateDetailsfromPositiondragStartSelectionNormalizedandroidfuchsialinuxwindowsextentbaseDragEndDetailsisDraggingStartHandleisDraggingEndHandleuserUpdateTextEditingValuecopyWithdragTextDirectionltrrtldisableddebugCheckHasOverlayemptyMagnifierControllershownoverlayEntrymagnifierBuildershowbelowshouldDisplayHandlesInMagnifierkIsWebFadeTransitionValueChangedkindPointerDeviceKindtouchcalllocalPositionsourceTimeStamp
+listEqualsHapticFeedbackselectionClickCompositedTransformTargetdownDragGestureRecognizerbuildHandleCupertinoTextSelectionControlsgetDataDurationmillisecondsOverlayEntryContextMenuControllerOverlayStateCapturedThemesInheritedThemecapturefromtowrap	insertAllremoveinsert
+visibility	layerLinkchildinstanceaddPostFrameCallback
+debugLabeltypehandleLayerLinkonSelectionHandleDragStartonSelectionHandleDragUpdateonSelectionHandleDragEnd	TapRegiongroupIdSelectableRegionTextFieldTapRegionExcludeSemanticssizebottomRightwidthtopLeftBuilderbuildToolbarStatefulWidgetStateSingleTickerProviderStateMixinAnimationController	Animationview	initStatedurationfadeDurationvsyncwidgetdidUpdateWidgetforwardreverseDirectionalityopacityCompositedTransformFollowerlinkshowWhenUnlinkedkMinInteractiveDimensiongetHandleSizefromLTWHexpandToInclude
+fromCirclecenterradiusRelativeRectfromLTRBmaxgetHandleAnchortopSizedBoxAlign	alignment	AlignmentRawGestureDetectorbehaviorHitTestBehaviortranslucentgesturesTypeGestureRecognizerFactoryPanGestureRecognizer$GestureRecognizerFactoryWithHandlers
+debugOwnersupportedDevicesstylusunknowngestureSettingsDeviceGestureSettings	touchSloponStartonUpdateonEndPaddingpadding
+EdgeInsetsonlybottom	TextFieldCupertinoTextField	GlobalKeyEditableTextState	protectedfromSelectioneditableTextKeycurrentStateRenderObjectcurrentContextPointerDownEventBaseTapAndDragGestureRecognizer
+ScrollableScrollableStatemaybeOfpositionpixelsAxisDirectionaxisDirectiononTapTrackStartHardwareKeyboardlogicalKeysPressedintersectionLogicalKeyboardKey	shiftLeft
+shiftRightonTapTrackReset	onTapDownhandleTapDownTapDragDownDetailsselectionEnabledTapDownDetailsstylusHandwritingEnabledinvertedStylusScribeisFeatureAvailablethenisAvailableselectPositioncausestylusHandwritingstartStylusHandwritinghasFocustaponForcePressStartForcePressDetailsforcePressEnabledselectWordsInRange
+forcePressonForcePressEnd	onUserTaponUserTapAlwaysCalledonSingleTapUpTapDragUpDetailsrequestKeyboardmousetrackpadtextPositionpreviousSelectionfindSuggestionSpanAtCursorIndexwordAtCursorIndexIsMisspelled
+selectWordtoggleToolbarisAffinityTheSamereadOnlyselectWordEdgeonSingleTapCancelonSingleLongTapStartLongPressStartDetails	longPressFeedbackforLongPressselectPositionAtRawFloatingCursorPointstateFloatingCursorDragStateStartstartLocationupdateFloatingCursoronSingleLongTapMoveUpdateLongPressMoveUpdateDetailsmaxLinesaxisDirectionToAxisAxis
+horizontalverticaloffsetFromOriginUpdateonSingleLongTapEndLongPressEndDetailsonSingleLongTapCancelonSecondaryTaponSecondaryTapDownhandleSecondaryTapDownonDoubleTapDown	doubleTapEndTextBoundaryParagraphBoundaryboundaryLineBoundarygetLeadingTextBoundaryAtgetTrailingTextBoundaryAtonTripleTapDownonDragSelectionStartTapDragStartDetails _getEffectiveConsecutiveTapCountconsecutiveTapCountonDragSelectionUpdateTapDragUpdateDetailsonDragSelectionEndTapDragEndDetailsKeykeyGestureDetectorGestureTapDragDownCallbackForcePressGestureRecognizerstartPressureGestureForcePressStartCallbackGestureForcePressEndCallbackGestureTapCallbackGestureTapDownCallbackGestureTapDragUpCallbackGestureCancelCallbackkLongPressTimeoutGestureLongPressStartCallback"GestureLongPressMoveUpdateCallbackGestureLongPressEndCallbackGestureLongPressCancelCallbackkDoubleTapTimeoutGestureTapDragStartCallbackGestureTapDragUpdateCallbackGestureTapDragEndCallbackdeferToChildminTapGestureRecognizerLongPressGestureRecognizeronLongPressStartonLongPressMoveUpdateonLongPressEndonLongPressCancel%TapAndHorizontalDragGestureRecognizereagerVictoryOnDragonDragStartonDragUpdate	onDragEndonTapUponCancelTapAndPanGestureRecognizerexcludeFromSemanticsWidgetsBindingObserver
+hasStringsFlutterErrorreportErrorFlutterErrorDetails	exceptionstacklibraryErrorDescription	pasteablenotPasteablehasListenersaddObserverremoveObserverAppLifecycleStateresumeddetachedinactivehiddenpausedLiveTextisLiveTextInputAvailableenabledContainerBoxParentDataTextSelectionControlsStatefulWidgetStateSingleTickerProviderStateMixinValueNotifierWidgetsBindingObserver¡Ú|™¹á¥Í¶÷º_0„2„ITextSelectionPoint „
+package:flutter/rendering.dart„r„ŒTextSelectionDelegate „Kpackage:flutter/services.dart      
+dart:async  &   8;math;	dart:math  C   "package:characters/characters.dart  p   package:flutter/foundation.dart  š   package:flutter/gestures.dart  Â   package:flutter/rendering.dart  ë   package:flutter/scheduler.dart  ‚   package:flutter/services.dart  ‚=   
+basic.dart  ‚R   binding.dart  ‚i   constants.dart  ‚‚   context_menu_controller.dart  ‚©   
+debug.dart  ‚¾   editable_text.dart  ‚Û   feedback.dart  ‚ó   framework.dart  ƒ   gesture_detector.dart  ƒ,   inherited_theme.dart  ƒK   magnifier.dart  ƒd   overlay.dart  ƒ{   scrollable.dart  ƒ•   selectable_region.dart  ƒ¶   tap_region.dart  ƒĞ   ticker_provider.dart  ƒï   transitions.dartÀ íÍ ÀNã¯ <€†€¤€¥€Ö%ABo™Áê‚‚;‚<‚Q‚h‚‚¨‚½‚Ú‚òƒƒ+ƒJƒcƒzƒ”ƒµƒÏƒî„	„
+„K„„„Ü„ç„ë„ù„ı…C…Q…Ÿ…Æ†††e†i†º‡‡*‡s‡Ÿ‡¥‡öˆ:ˆVˆWˆcˆ«ˆ­ˆ®ˆô‰‰‰p‰¼‰İ‰áŠŠŠ[Š©Šù‹(‹,‹e‹´ŒŒ9Œ`ŒdŒ´Œş<@¡¥³·'Nƒ‰ÕïõE•á+Eg„£¤õ‘A‘q‘À‘Á‘ï‘õ’4’:’‰’´’º““H“N“˜“Û”””G”€”„”›”µ”Ô”ï••5•Y••º•¿•À•ğ–––i–±–Ä–Ê—— —f—‡—–—¿—ø—ü˜,˜€˜„˜…˜Ğ™™	™Y™_™¦™Ç™Ö™ÿš8š<šmšÂšÆšÇ››/›5›}››¤›ôœAœOœ^œ‡œÀœÄœöh³ÀÆ4Cl¥©ßŸŸ<ŸuŸyŸzŸÄŸÊ  ' 6 _ ˜ œ Ï¡	¡¡¡Z¡`¡®¡¾¡Í¡ö¢/¢3¢g¢¢¢¦¢§¢ã¢é£8£H£N£š£ã£ö¤7¤F¤o¤¨¤¬¤ï¥&¥*¥+¥x¥¥£¥Ä¥Ê¦¦.¦=¦f¦Ÿ¦£¦Ü§§§§§`§d§²¨¨N¨¨Ó¨ğ¨ô©/©T©•©¡©Û©Ü©è©ÿªª8ªSªqª™ª½ªô««>«?«K«a«{««º«Ó«Ú«ş¬¬¬¬_¬w¬{¬}¬~¬Ä¬È­­e­²­ò®7®T®«®¬®î¯¯¯W¯¢¯Â¯ß°+°1°l°…°ª°Å°ã±±9±d±„± ±Á±æ²)²T²‚²Ÿ²ß³³ ³p³Ğ´.´]´‡´½´Õ´ÿµ3µmµ©µÇ¶¶Q¶~¶¶¶î·
+·J·Œ·»·î¸&¸R¸~¸¦¸Ø¹¹0¹h¹”¹Ö¹İ¹á¹âººXº^º«ºì»»» »k»´»û¼ ¼!¼c¼•¼–¼Ø½	½
+½;½<½{½½·½â½ã¾¾¾>¾?¾Z¾[¾¾¾ê¿B¿˜¿™¿Ì¿øÀ @@À @jÀ @°À @ØÀ A:À A>À A?À AlÀ ArÀ AÃÀ AòÀ AøÀ BÀ B?À B_À B„À BªÀ B¸À B¾À BİÀ CÀ CÀ CÀ CMÀ CdÀ CƒÀ C¨À C¬À C­À CéÀ D"À D#À D_À DvÀ D•À D–À DğÀ EÀ E%À E+À E,À ERÀ E`À EfÀ EgÀ E„À EáÀ EíÀ EñÀ EòÀ F@À FgÀ FÄÀ FãÀ G À G8À GPÀ G„À G‹À GÀ G¢À G£À GáÀ HÀ HcÀ H‚À H§À H¾À HåÀ IÀ I:À ICÀ IJÀ INÀ IOÀ IÀ I¿À JÀ J2À JYÀ JpÀ J—À JÆÀ JìÀ JõÀ JüÀ K À KÀ K?À KXÀ KÀ KƒÀ K„À K¿À KÅÀ LÀ LaÀ L±À LúÀ MJÀ MšÀ MËÀ MöÀ NÀ N"À N(À N?À N^À NªÀ NùÀ OJÀ OXÀ O€À O„À O…À O¨À O¾À OèÀ PÀ P3À PYÀ P€À PˆÀ P»À PàÀ QÀ Q+À QQÀ QYÀ QˆÀ Q³À RÀ RGÀ RKÀ RLÀ R~À R„À RÕÀ SÀ S)À SHÀ S—À SçÀ SüÀ T$À T(À T)À TZÀ T°À T±À TòÀ TøÀ UÀ UÀ UaÀ U„À UÇÀ UÈÀ VÀ VRÀ VSÀ V“À VÔÀ VÕÀ WÀ WÀ W$À W*À WqÀ WÒÀ WÓÀ XÀ X3À X4À XpÀ X©À XªÀ XâÀ XõÀ Y#À YDÀ Y§À ZÀ Z3À ZbÀ ZÀ Z¢À Z¦À Z§À ZÉÀ [À [9À [TÀ [™À [ãÀ \3À \{À \ÊÀ ]À ];À ]šÀ ]âÀ ^1À ^pÀ ^ÑÀ ^ÚÀ ^àÀ _(À _,À _-À _MÀ _’À _¼À _ÕÀ `	À `hÀ `°À `ıÀ a:À a–À aŸÀ a¥À aëÀ aïÀ ağÀ bÀ b>À biÀ b˜À bŸÀ bûÀ c)À cRÀ cyÀ c€À cÀ c¨À cıÀ cşÀ d/À dÀ dÌÀ dÓÀ e8À e‡À eÉÀ eãÀ eşÀ fÀ fÀ f`À fÁÀ fÂÀ fìÀ g<À g=À gWÀ gµÀ gêÀ hÀ hAÀ hHÀ hLÀ hMÀ hÀ hÕÀ hûÀ hüÀ iLÀ ixÀ iœÀ iÀ iâÀ içÀ jÀ jÀ jjÀ j²À kÀ kYÀ kªÀ kûÀ lÀ l7À l8À l~À l À l®À l´À lµÀ líÀ lîÀ m?À mÀ m¦À n	À nnÀ n¹À oÀ oUÀ o¥À o°À oôÀ p1À p8À p9À p~À pµÀ pîÀ qÀ qÀ qÀ qDÀ q[À q‚À q¹À qßÀ qèÀ qïÀ qóÀ qôÀ rDÀ rZÀ r`À r¬À rüÀ sHÀ s˜À sªÀ s°À tÀ tOÀ tÀ tïÀ uÀ u!À unÀ u¿À u÷À v-À vgÀ v„À vàÀ w'À w+À w,À wtÀ w–À w¤À wªÀ w«À wùÀ xBÀ x—À x˜À xØÀ xğÀ y:À yAÀ ykÀ y¯À y¼À y½À yäÀ zÀ z:À zAÀ zBÀ zšÀ z›À zÁÀ zæÀ {1À {PÀ {qÀ {À {ÎÀ {ûÀ |À |EÀ |‚À |®À |½À |ÊÀ |ËÀ }À }OÀ }aÀ }kÀ }ÊÀ }şÀ ~0À ~‚À ~¨À ~ÛÀ À >À gÀ rÀ •À ¸À ÙÀ üÀ €"À €OÀ €lÀ €™À €ÖÀ À À À À hÀ £À µÀ ¿À åÀ ‚À ‚;À ‚FÀ ‚ŠÀ ‚»À ‚ÅÀ ‚ËÀ ‚ÌÀ ‚ıÀ ‚şÀ ƒ%À ƒ<À ƒnÀ ƒ¥À ƒËÀ ƒÔÀ ƒÛÀ ƒßÀ ƒàÀ „/À „jÀ „’À „“À „âÀ …À …7À …8À …€À …¢À …°À …¶À …·À …ñÀ …òÀ †CÀ †…À †ªÀ ‡À ‡sÀ ‡ÀÀ ˆÀ ˆ\À ˆ¬À ˆ·À ˆûÀ ‰8À ‰?À ‰@À ‰…À ‰¼À ‰õÀ ŠÀ Š%À Š&À ŠKÀ ŠbÀ Š‰À ŠÀÀ ŠæÀ ŠïÀ ŠöÀ ŠúÀ ŠûÀ ‹EÀ ‹gÀ ‹uÀ ‹{À ‹|À ‹ÊÀ ŒÀ ŒhÀ ŒªÀ ŒÂÀ À À AÀ ‡À ”À »À ÜÀ À À tÀ uÀ ›À ÀÀ À *À KÀ xÀ ¨À ÕÀ òÀ À \À ˆÀ —À ¤À ¥À îÀ ‘)À ‘;À ‘EÀ ‘¤À ‘ØÀ ’
+À ’\À ’‚À ’µÀ ’çÀ “À “AÀ “LÀ “oÀ “’À “³À “ÖÀ “üÀ ”)À ”FÀ ”sÀ ”°À ”ÜÀ ”ëÀ ”øÀ ”ùÀ •BÀ •}À •À •™À •¿À •æÀ –À –"À –fÀ –—À –¡À –§À –¨À –ÏÀ –æÀ —9À —[À —|À —³À —ÙÀ —âÀ —éÀ —êÀ ˜À ˜À ˜ À ˜SÀ ˜oÀ ˜}À ˜ƒÀ ˜£À ˜ÄÀ ™À ™[À ™yÀ ™¤À ™ËÀ ™öÀ š À šÀ šÀ šÀ š8À šaÀ š†À šçÀ šïÀ šõÀ šùÀ šúÀ ›=À ›oÀ ›ŸÀ ›ÁÀ ›ÈÀ ›ÌÀ ›ÍÀ ›ôÀ œÀ œ:À œ_À œeÀ œ‡À œ·À œ½À œ¾À œâÀ À *À 1À 5À 7À 8À ~À ‚À ÍÀ ôÀ À YÀ _À šÀ ¯À ÊÀ åÀ ŸÀ ŸBÀ Ÿ`À ŸÀ Ÿ£À ŸÂÀ ŸöÀ  À  7À  VÀ  vÀ  “À  ¬À  æÀ ¡À ¡À ¡XÀ ¡“À ¡™À ¡¾À ¡áÀ ¢	À ¢/À ¢SÀ ¢‰À ¢«À ¢¼À ¢øÀ £3À £9À £VÀ £À £ÈÀ £÷À ¤À ¤IÀ ¤zÀ ¤¥À ¤ÔÀ ¥ À ¥$À ¥%À ¥]À ¥{À ¥|À ¥ĞÀ ¥éÀ ¥îÀ ¥ïÀ ¦<À ¦À ¦×À §%À §RÀ §œÀ §À §ÈÀ §ÎÀ ¨À ¨%À ¨TÀ ¨À ¨À ¨ÔÀ ©À ©
+À ©SÀ ©hÀ ©†À ©ÂÀ ªÀ ªWÀ ª[À ª\À ª¢À ªÔÀ ªéÀ «&À «'À «jÀ «˜À «À «ëÀ ¬À ¬(À ¬qÀ ¬rÀ ¬³À ­À ­QÀ ­©À ­ÈÀ ­ÎÀ ®À ®aÀ ®„À ®™À ®ÔÀ ¯À ¯AÀ ¯OÀ ¯UÀ ¯qÀ ¯†À ¯ŒÀ ¯À ¯ÎÀ ¯ÿÀ ° À °HÀ °ŠÀ °±À °ıÀ ±À ±(À ±>À ±EÀ ±FÀ ±hÀ ±vÀ ±|À ±}À ±œÀ ±´À ²À ²8À ²?À ²CÀ ²DÀ ²…À ²§À ²­À ²ßÀ ²ôÀ ³À ³QÀ ³–À ³ÒÀ ´À ´À ´À ´À ´=À ´AÀ ´BÀ ´lÀ ´rÀ ´ÁÀ µÀ µ0À µgÀ µŒÀ µšÀ µ À µ¾À µÔÀ µØÀ µÙÀ ¶À ¶À ¶^À ¶dÀ ¶³À ¶éÀ ·À ·.À ·UÀ ·cÀ ·iÀ ·‰À ·ŸÀ ·£À ·¤À ·îÀ ¸@À ¸kÀ ¸lÀ ¸±À ¹À ¹2À ¹3À ¹aÀ ¹fÀ ¹¯À ¹úÀ º'À ºIÀ ºhÀ ºÀ ºÙÀ ºíÀ ºîÀ »À »À »pÀ »”À »šÀ »äÀ ¼À ¼À ¼aÀ ¼¡À ¼¢À ¼áÀ ½À ½VÀ ½¦À ½ÂÀ ½èÀ ½öÀ ½üÀ ¾#À ¾CÀ ¾QÀ ¾WÀ ¾À ¾ÈÀ ¾ÌÀ ¾ÍÀ ¿À ¿^À ¿®À ¿ÊÀ ¿ğÀ ¿şÀ ÀÀ À$À À2À À8À À‹À ÀŞÀ ÁÀ Á@À ÁˆÀ ÁµÀ ÁåÀ ÂÀ ÂEÀ ÂaÀ ÂjÀ ÂœÀ Â¢À ÂÎÀ ÂÒÀ ÂÓÀ Ã"À ÃdÀ ÃeÀ Ã·À ÃÆÀ ÄÀ ÄÀ Ä>À ÄbÀ Ä²À ÅÀ ÅÀ Å,À Å2À ÅZÀ ÅzÀ ÅˆÀ ÅÀ Å·À Å»À Å¼À ÅäÀ ÅêÀ Æ9À ÆxÀ Æ¢À Æ×À ÆúÀ ÇÀ ÇÀ Ç*À Ç@À ÇDÀ ÇEÀ ÇqÀ ÇwÀ ÇÆÀ ÇÌÀ ÈÀ ÈMÀ ÈhÀ ÈÀ È³À ÈÁÀ ÈÇÀ ÈåÀ ÈûÀ ÈÿÀ É À ÉJÀ É˜À ÉÁÀ ÉÂÀ ÊÀ ÊYÀ Ê~À ÊÀ Ê«À Ê°À ÊùÀ ËFÀ ËqÀ Ë‘À Ë²À ËèÀ Ì#À Ì7À Ì8À ÌaÀ ÌgÀ Ì¶À ÌÚÀ ÌàÀ Í(À ÍZÀ Í[À Í¡À ÍßÀ ÍàÀ ÎÀ Î@À ÎÀ ÎàÀ ÎüÀ Ï À Ï.À Ï4À ÏYÀ ÏwÀ Ï…À Ï‹À ÏÏÀ ÏøÀ ÏüÀ ÏıÀ Ğ<À ĞŒÀ ĞÜÀ ĞøÀ ÑÀ Ñ*À Ñ0À ÑNÀ Ñ\À ÑbÀ ÑµÀ ÒÀ ÒGÀ ÒhÀ Ò®À ÒÛÀ ÓÀ Ó9À ÓkÀ Ó‡À ÓÀ ÓÀÀ ÓÆÀ ÓğÀ ÓôÀ ÓõÀ ÔBÀ Ô‚À ÔƒÀ ÔÓÀ ÔâÀ ÕÀ ÕÀ ÕVÀ ÕxÀ ÕÈÀ ÖÀ Ö4À ÖBÀ ÖHÀ ÖnÀ ÖŒÀ ÖšÀ Ö À ÖÇÀ ÖËÀ ÖÌÀ ÖòÀ ÖøÀ ×DÀ ×hÀ ×nÀ ×¨À ××À ×ØÀ ØÀ ØaÀ Ø‘À ØÌÀ ØÿÀ ÙÀ ÙSÀ Ù|À Ù£À ÙĞÀ Ù÷À ÚÀ Ú?À ÚdÀ Ú‹À ÚÀ Ú¨À Ú°À Ú¶À Ú×À ÚÛÀ ÚÜÀ Û&À ÛHÀ ÛIÀ ÛšÀ Û§À ÛËÀ ÛÌÀ ÜÀ ÜCÀ ÜkÀ ÜlÀ Ü¹À ÜáÀ İÀ İÀ İMÀ İ~À İ“À İÅÀ İÆÀ ŞÀ ŞSÀ ŞeÀ ŞzÀ Ş‰À Ş²À ŞëÀ ŞïÀ ß!À ß"À ß`À ßfÀ ß«À ß÷À àAÀ à`À àfÀ à±À àÿÀ á0À á6À á~À á„À á”À ášÀ âÀ â/À â0À â{À âÉÀ âÏÀ ãÀ ãbÀ ã¥À ãôÀ ä%À ätÀ äÁÀ äóÀ åÀ åXÀ åmÀ åœÀ åÀ åíÀ æÀ æÀ æVÀ æ†À æ¸À æ¹À çÀ ç*À ç0À ç~À ç¬À ç²À èÀ èÀ è+À èsÀ è¬À è°À èãÀ èÿÀ é&À éKÀ éYÀ é_À é}À é“À é—À é˜À éèÀ ê,À ê-À êzÀ ê²À êèÀ êéÀ ëÀ ëÀ ë À ëfÀ ë¶À ë·À ìÀ ìÀ ìMÀ ì–À ì«À ìÂÀ ìŞÀ ììÀ ìòÀ ìóÀ í À í/À íHÀ írÀ íyÀ ízÀ í¼À íÑÀ íìÀ íóÀ íôÀ îÀ î À îJÀ îŒÀ î—À î À î¹À îãÀ ï#À ï.À ï7À ï>À ï…À ï‰À ïŠÀ ïÉÀ ğÀ ğÀ ğ/À ğKÀ ğkÀ ğŒÀ ğªÀ ğÉÀ ğàÀ ğæÀ ğêÀ ğëÀ ñ*À ñpÀ ñ…À ñÖÀ ñüÀ òÀ ò*À ò2À òiÀ ò{À ò‘À ò¬À òØÀ òóÀ óÀ óÀ óÀ ó#À ó1À ó7À ó8À óxÀ ó™À ó±À óäÀ ôÀ ô3À ôZÀ ô“À ôÁÀ ôÌÀ ôÕÀ ôÜÀ ôàÀ ôáÀ õ/À õVÀ õ¹À õÔÀ õâÀ õèÀ õéÀ ö)À öPÀ öhÀ ö›À öÄÀ öëÀ ÷$À ÷GÀ ÷RÀ ÷[À ÷bÀ ÷fÀ ÷gÀ ÷‡À ÷ˆÀ ÷ÍÀ ÷çÀ øÀ ø%À ø+À øvÀ ø¯À ù	À ù&À ù6À ù>À ù\À ù§À ùÈÀ ùòÀ úÀ ú>À úlÀ úŸÀ úÚÀ ûÀ ûÀ ûVÀ ûcÀ ûÀ û«À ûÓÀ ûÛÀ ûıÀ ü)À üZÀ ü“À üÊÀ üÒÀ üØÀ üÜÀ üİÀ ıÀ ı[À ıpÀ ı€À ı¡À ı´À ıĞÀ ıúÀ ş*À ş?À şEÀ şIÀ şJÀ ş‰À ş¶À ş¼À şéÀ şşÀ ÿÀ ÿ:À ÿeÀ ÿÀ ÿÀ ÿ•À ÿ­À ÿÆÀ ÿÛÀ ÿßÀ ÿàÀ À MÀ bÀ uÀ £À ¯À ÍÀ ÑÀ ÒÀÀÀkÀÀëÀ6ÀNÀvÀƒÀ«ÀËÀúÀ4ÀuÀ¸ÀõÀ#ÀLÀ}À«À´ÀºÀĞÀñÀ:ÀAÀEÀFÀwÀÀİÀÀ]ÀÀÄÀêÀCÀÀ·ÀÄÀìÀ
+À7ÀqÀ°ÀñÀ	,À	ZÀ	À	°À	ŞÀ	çÀ	íÀ
+À
+$À
+mÀ
+tÀ
+xÀ
+yÀ
+«À
+ÚÀ
+ÿÀ%À+À7ÀXÀŸÀ¦À§ÀìÀíÀÀDÀŒÀ“À”À±ÀÀÀkÀ•À¹ÀÛÀ1À2ÀOÀ[À—ÀÔÀÛÀÜÀÀ#ÀFÀlÀ‚À¬ÀŞÀóÀÀ-ÀCÀcÀƒÀ À½ÀÊÀÕÀŞÀåÀéÀêÀ-ÀzÀ™ÀŸÀîÀDÀRÀXÀšÀ¯ÀåÀÀ(À.À/ÀYÀ]À_À`À¬ÀûÀAÀuÀÂÀéÀ!ÀDÀYÀvÀÀ©À¯À°ÀÆÀİÀúÀ%À&À2À†ÀˆÀ‰ÀÕÀÿÀ'À]À^ÀjÀÀ–À—ÀôÀõÀÀUÀYÀZÀfÀ£ÀÉÀşÀÀÀWÀxÀ·À»À¼ÀÈÀÛÀÀ8ÀMÀQÀRÀwÀ£ÀÀÀÍÀêÀğÀôÀõÀÀ(À>À_À€ÀŸÀÙÀúÀÀIÀoÀ–À»ÀŞÀíÀúÀÀÀÀÀÀÀ\À“À³ÀÕÀíÀÀ2ÀWÀ}À ÀÅÀÚÀÀ7À=À>ÀaÀÀÔÀ À ZÀ ‹À ¶À ÚÀ! À!-À!.À!:À!ŒÀ!À!À!ÙÀ"À"+À"aÀ"bÀ"nÀ"ƒÀ"šÀ"›À"øÀ"ùÀ#À#WÀ#[À#\À#€À#¬À#ÉÀ#ÖÀ#óÀ#ùÀ#ıÀ#şÀ$FÀ$YÀ$_À$®À$ûÀ%&À%xÀ%ÑÀ&À&À&À&+À&gÀ&À&ÑÀ&ñÀ'/À'3À'4À'@À'SÀ'”À'¯À'ÄÀ'ÈÀ'ÉÀ'ÕÀ'üÀ(QÀ(RÀ(ŸÀ(ÜÀ)4À);À)fÀ)©À)îÀ*1À*vÀ*}À*~À*ÈÀ*ÛÀ*ıÀ+À+À+SÀ+¦À+ÂÀ+òÀ,.À,cÀ,dÀ,ŒÀ,°À,õÀ-6À-UÀ-rÀ-À-¦À-ÎÀ-øÀ.À.:À.aÀ.–À.ĞÀ/2À/`À/†À/ÖÀ0À0@À0pÀ0¡À0¸À0ÍÀ1À1À1cÀ1¬À1ôÀ2À2YÀ2ŸÀ2àÀ2õÀ3À3À37À3aÀ3‡À3«À3ÓÀ3ıÀ4À4MÀ4hÀ4‡À4µÀ4çÀ4úÀ5À5À5'À52À5;À5BÀ5FÀ5HÀ5IÀ5À5“À5ÙÀ6À6RÀ6œÀ6êÀ75À7[À7_À7mÀ7qÀ7ÁÀ8À8"À8_À8•À8îÀ9"À9#À9aÀ9À9€À9ºÀ9×À9ÙÀ9ÚÀ:!À:%À:kÀ:¼À;À;TÀ;¡À;¼À;ÀÀ<À<>À<BÀ<À<ÑÀ=À=lÀ=ŠÀ=À=œÀ= À=íÀ>À>\À>šÀ>ÆÀ>ıÀ?>À??À?‚À?ˆÀ?ØÀ@(À@dÀ@jÀ@®À@ÄÀ@ÑÀAÀAÀA_ÀAzÀA¾ÀAãÀBÀB%ÀBYÀB|ÀBÀB¾ÀBáÀBçÀBëÀBìÀC=ÀClÀCÀCÀC£ÀC¤ÀCÉÀCìÀDÀD1ÀDTÀDuÀD–ÀD¹ÀD¿ÀDÃÀDÄÀE	ÀE6ÀEwÀE£ÀE·ÀE½ÀE¾ÀFÀF<ÀFCÀFDÀF‰ÀFÇÀFËÀFÌÀGÀGPÀGmÀGÀG‡ÀGˆÀGáÀGåÀGæÀH+ÀHjÀH‡ÀH›ÀH¡ÀH¢ÀHıÀIÀIÀI:ÀI?ÀIÀIÕÀIÚÀJ)ÀJSÀJXÀJgÀJlÀJºÀJÍÀJæÀJùÀKÀK>ÀKEÀKÀK€ÀKÔÀL$ÀLBÀLÀLÁÀLıÀMMÀMxÀMÀM€ÀM­ÀMõÀNÀN	ÀNÀNÀNFÀNKÀN~ÀNƒÀN’ÀN—ÀNæÀNşÀODÀO~ÀOÀOÓÀPÀPsÀPtÀP¡ÀPéÀPöÀPıÀQÀQÀQ/ÀQ5ÀQ„ÀQĞÀR#ÀRqÀR²ÀRøÀS#ÀS$ÀSQÀSWÀS¦ÀSóÀTDÀToÀTµÀTàÀTáÀU.ÀUTÀUaÀU±ÀU²ÀUüÀV,ÀV9ÀV}ÀV~ÀVÎÀVşÀWÀW%ÀW…ÀW†ÀWÖÀXÀX2ÀX3ÀXwÀX¦ÀXÍÀXÎÀYÀYHÀYIÀYhÀYÅÀYÔÀZÀZhÀZlÀZmÀZ•ÀZòÀ[À[IÀ[tÀ[xÀ[yÀ[ÆÀ\À\>À\dÀ\eÀ\¹À]À]À]]À]¬À]çÀ^À^À^XÀ^^À^nÀ^tÀ^ÁÀ^ÔÀ^áÀ^üÀ_MÀ_¦À_¸À_¼À_½À_ÿÀ`À`À`À`hÀ`{À`ˆÀ`£À`ÀÀ`ÄÀ`ÅÀaÀaÀaXÀa³Àa¹ÀaÉÀaÏÀb Àb-Àb\Àb‚ÀbÀb–Àb—ÀbëÀc@Àc•ÀcëÀd>Àd{ÀdÕÀe$ÀewÀeÀeéÀfÀflÀf´ÀfìÀgÀgkÀgªÀg«ÀhÀh-ÀhRÀh›ÀhÀÀhãÀiÀiTÀi|ÀiÚÀiòÀiÿÀjÀj`ÀjÀjàÀkÀk!Àk1Àk=ÀkGÀkjÀk‰ÀkÈÀk×ÀkøÀlÀlmÀlŒÀl¯ÀlöÀmÀmEÀm£ÀmµÀm¿ÀnÀn]Àn¨ÀnÅÀoÀo/ÀoRÀovÀo™ÀoèÀoúÀpÀpMÀpSÀpWÀpXÀpœÀp¢ÀpìÀqÀqÀqUÀq[ÀqkÀqqÀqÀÀqÓÀqàÀrÀr>ÀrfÀrŒÀršÀr ÀrÇÀrëÀsÀs!ÀsAÀsEÀsFÀsˆÀsÀsßÀtÀtÀtKÀtQÀtaÀtgÀt´ÀtÇÀtÔÀuÀu0ÀuWÀu{ÀuªÀu±Àu×ÀuùÀuÿÀvÀvÀvRÀvzÀv€Àv™Àv¦ÀvÑÀvÒÀwÀwÀw\ÀwbÀwrÀwxÀw¿ÀwÒÀx ÀxlÀxÀxŒÀx¡ÀxÛÀxßÀxàÀy Ày&ÀyfÀylÀy|Ày‚ÀyÈÀyàÀyíÀzÀzDÀzjÀzxÀz~ÀzÔÀ{ À{%À{nÀ{“À{´À{ÕÀ{øÀ|À|GÀ|jÀ|“À|¶À}À}À}!À}jÀ}£À}ÆÀ}ïÀ~À~aÀ~sÀ~}À~ÆÀ~åÀÀUÀzÀÁÀÖÀ€À€nÀ€€À€ŠÀ€ªÀ€ÒÀ€ıÀ&ÀWÀ­ÀîÀ‚BÀ‚~À‚ËÀ‚óÀƒÀƒEÀƒ´À„#À„hÀ„wÀ„ïÀ…À…*À…–À†À†vÀ†êÀ‡À‡À‡•ÀˆÀˆ’ÀˆÆÀ‰À‰mÀ‰“À‰¢À‰ıÀŠ/ÀŠŠÀŠ‹ÀŠ¼À‹À‹YÀ‹šÀ‹±À‹äÀ‹ôÀŒ?ÀŒzÀŒÁÀŒúÀ'À]ÀˆÀ¹ÀÎÀÀoÀœÀÊÀıÀÀEÀUÀcÀmÀsÀ—À›ÀœÀàÀæÀ.À4ÀDÀJÀ”À¬À¹ÀÖÀ‘À‘À‘À‘\À‘bÀ‘±À‘ÃÀ‘ÉÀ‘ÙÀ‘ßÀ’,À’DÀ’QÀ’À’´À’ÂÀ’ÈÀ’íÀ“À“-À“UÀ“…À“ÒÀ” À”MÀ”{À”´À”ÀÀ”ÑÀ”üÀ•&À•ZÀ•gÀ•À•ÄÀ•öÀ–À–WÀ–sÀ–¿À—À—À—+À—LÀ—YÀ—“À—À—ÀÀ—ãÀ˜À˜'À˜rÀ˜À˜ÕÀ˜ßÀ˜åÀ˜æÀ™'À™(À™eÀ™“À™—À™˜À™äÀ™êÀš8ÀšTÀšZÀšjÀšpÀš¹ÀšÚÀšçÀ›.À›TÀ›bÀ›hÀ›²À›êÀœ9Àœ‰ÀœÊÀœøÀÀQÀŸÀ¦ÀËÀêÀÀSÀ€À’À»ÀæÀŸÀŸ)ÀŸQÀŸ…ÀŸ’ÀŸ£ÀŸÎÀŸøÀ ,À 9À bÀ ˜À ËÀ ùÀ¡À¡@À¡JÀ¡mÀ¡À¡±À¡ÔÀ¡ÿÀ¢À¢tÀ¢šÀ¢ÌÀ¢×À¢İÀ¢ŞÀ£À£#À£$À£iÀ£oÀ£ À£¦À£¶À£¼À¤À¤À¤,À¤eÀ¤ˆÀ¤®À¤ĞÀ¤ÖÀ¤ÚÀ¤ÛÀ¥#À¥)À¥xÀ¥~À¥À¥”À¥áÀ¥øÀ¦À¦&À¦IÀ¦MÀ¦NÀ¦À¦•À¦ÛÀ¦èÀ§À§(À§6À§<À§aÀ§€À§¡À§íÀ¨4À¨>À¨hÀ¨À¨´À¨¾À¨áÀ©À©%À©HÀ©pÀ©»À©ÅÀ©ëÀ©ñÀ©õÀ©öÀª;ÀªAÀªQÀªWÀª§ÀªºÀªûÀ«À«<À«À«åÀ¬:À¬À¬ãÀ­ À­ƒÀ­«À­ÍÀ­íÀ® À®RÀ®VÀ®WÀ®™À®ŸÀ®êÀ¯!À¯'À¯7À¯=À¯ŠÀ¯À¯ªÀ¯ßÀ°À°MÀ°uÀ°™À°¡À°§À°«À°¬À°ÓÀ°şÀ±)À±MÀ±oÀ±‘À±ÈÀ±íÀ²,À²QÀ²§À²İÀ²ãÀ²çÀ²èÀ³9À³PÀ³´À´À´wÀ´{À´|À´ÈÀ´ßÀµ>Àµ‚ÀµŞÀµâÀµãÀ¶1À¶zÀ¶ÌÀ¶ìÀ·=À·kÀ·À·°À·õÀ¸À¸6À¸CÀ¸NÀ¸bÀ¸£À¸ÖÀ¹À¹À¹	À¹VÀ¹vÀ¹{À¹ÊÀ¹äÀ¹éÀº2ÀºjÀºÀº´ÀºÎÀºŞÀ» À»À»WÀ»¤À»ÓÀ»êÀ¼À¼UÀ¼iÀ¼À¼íÀ¼îÀ½&À½vÀ½ÇÀ½ÈÀ½õÀ¾<À¾IÀ¾PÀ¾TÀ¾UÀ¾—À¾À¾ÉÀ¿À¿@À¿FÀ¿VÀ¿\À¿©À¿¼À¿ÉÀ¿şÀÀ$ÀÀ2ÀÀ8ÀÀ`ÀÀ™ÀÀ¦ÀÀÍÀÀòÀÁÀÁ8ÀÁ[ÀÁ€ÀÁäÀÂÀÂfÀÂnÀÂtÀÂšÀÂ¼ÀÂÂÀÂÆÀÂÇÀÃÀÃÀÃYÀÃ_ÀÃoÀÃuÀÃÂÀÃÚÀÃçÀÄ"ÀÄHÀÄVÀÄ\ÀÄÀÄ°ÀÅÀÅLÀÅMÀÅÀÅ¯ÀÅìÀÅíÀÆ:ÀÆaÀÆmÀÆzÀÆ»ÀÆÉÀÆÏÀÆĞÀÇ4ÀÇ[ÀÇ|ÀÇŸÀÇïÀÈÀÈ9ÀÈ\ÀÈÀÈÑÀÈÙÀÈæÀÉÀÉ.ÀÉPÀÉzÀÉ§ÀÉÖÀÊÀÊ7ÀÊHÀÊsÀÊ¦ÀÊĞÀÊüÀËÀËÀËDÀËiÀË‹ÀËµÀËâÀÌÀÌ?ÀÌrÀÌƒÀÌ®ÀÌáÀÍÀÍ7ÀÍ~ÀÍÀÀÍíÀÎÀÎNÀÎƒÀÎ–ÀÎãÀÎóÀÏ
+ÀÏÀÏ9ÀÏ\ÀÏÀÏ¬ÀÏÖÀĞÀĞÀĞÀĞ ÀĞ$ÀĞ%ÀĞmÀĞsÀĞÁÀĞØÀĞŞÀĞîÀĞôÀÑBÀÑ{ÀÑˆÀÑÅÀÑëÀÑùÀÑÿÀÒ ÀÒÀÒhÀÒ¢ÀÒóÀÓEÀÓˆÀÓ¸ÀÓÃÀÔÀÔeÀÔnÀÔÎÀÔÏÀÔíÀÕ<ÀÕeÀÕtÀÕƒÀÕ®ÀÕûÀÖ!ÀÖNÀÖYÀÖZÀÖzÀÖ£ÀÖÔÀÖüÀ×&À×vÀ×À×ÉÀ×ŞÀ×òÀ×üÀØÀØÀØ-ÀØ|ÀØ¥ÀØ´ÀØÃÀØìÀÙÀÙ:ÀÙ]ÀÙÀÙ­ÀÙÜÀÚÀÚbÀÚÀÚÅÀÚØÀÛÀÛ:ÀÛfÀÛ”ÀÛ­ÀÜ ÀÜ>ÀÜUÀÜcÀÜwÀÜœÀÜÄÀİÀİ?ÀİpÀİÀİ¦ÀİËÀİøÀŞIÀŞsÀŞ¤ÀŞ³ÀŞ½ÀŞÅÀŞÆÀŞíÀßÀßkÀßÀßªÀßãÀàÀà/Àà\Àà’ÀàåÀáÀáDÀáUÀá€Àá³ÀáİÀâ	Àâ Àâ5ÀâAÀâSÀâxÀâÀâïÀãRÀãšÀã¼ÀãæÀäÀä>ÀäqÀä§ÀäúÀå&ÀåYÀåjÀå”ÀåÀÀåíÀæÀæNÀæƒÀæ–ÀæêÀæúÀçÀç&Àç2ÀçDÀçgÀçŠÀç¯ÀçáÀè0ÀèXÀè‡Àè”ÀèœÀè¢Àè£ÀèÏÀéÀéEÀé˜ÀéÀéŸÀéëÀéıÀêJÀêªÀêÚÀë'ÀëbÀë ÀëßÀì0Àì_ÀìÀì³ÀìîÀíÀí(Àí3ÀíWÀí`Àí~Àí¾ÀîÀî0Àî`Àî„Àî½ÀîêÀî÷ÀïÀï&Àï/Àï<ÀïˆÀïÀï’Àï“ÀïØÀïŞÀğ!Àğ;ÀğAÀğQÀğWÀğ§ÀğºÀğÇÀğşÀñ%ÀñrÀñÀñ®Àñ¿ÀñáÀñçÀñèÀòÀò%Àò+Àò,ÀòWÀò[Àò\Àò¨ÀòÈÀòÎÀóÀóPÀó•ÀóóÀôÀô,ÀôTÀô|Àô˜ÀôèÀõ4ÀõZÀõˆÀõ¬ÀõØÀõôÀö&ÀöbÀöÀöÄÀöìÀ÷À÷FÀ÷zÀ÷¨À÷ÜÀ÷öÀø
+ÀøÀøÀøÀøÀøjÀønÀø¹ÀùÀùWÀùlÀùpÀù~Àù‚ÀùÎÀúÀú+ÀúgÀú–ÀúœÀúæÀûÀûÀû6ÀûPÀûdÀû€ÀûšÀû³ÀûĞÀûèÀüÀüÀü7Àü[ÀüxÀü˜Àü²ÀüÌÀüëÀıÀı(ÀıPÀıcÀı|Àı‚ÀıƒÀıèÀş-ÀşIÀş^Àş…Àş†ÀşëÀÿ4Àÿ‚ÀÿÍÀÿòÀ À .À /À yÀ ÉÀ şÀ-À.À{ÀÇÀÀÀTÀqÀ¨À©ÀçÀÀÀWÀ‹ÀŒÀİÀğÀöÀ=À‹ÀäÀÀÀeÀ²ÀæÀÀÀlÀ›À¡ÀîÀÀ7À8À|ÀÃÀÀ>À?À†ÀÍÀÎÀ	À	MÀ	NÀ	–À	ÕÀ	ÖÀ
+$À
+eÀ
+šÀ
+›À
+éÀ+À`ÀaÀ›ÀÖÀ×ÀÀMÀNÀ’ÀÉÀÊÀÀ"ÀpÀ”À•À×ÀİÀÀ7À8ÀWÀmÀnÀzÀÉÀËÀÌÀ#ÀsÀÅÀÀ5À:ÀŒÀ ÀŞÀÀ&ÀIÀjÀ¸À	ÀVÀ¦ÀòÀ$ÀvÀ•À¶ÀÀUÀ¦À¸ÀŞÀÀPÀŸÀïÀ;ÀmÀ¨À®À²À³ÀÓÀ÷ÀûÀüÀÀ@ÀDÀEÀ–À¼ÀğÀÀbÀµÀÀ2À€À´ÀºÀ»À	À=ÀCÀGÀHÀxÀÆÀñÀÀ@À`ÀfÀjÀkÀ‡À­À±À²ÀéÀÀÀÀWÀˆÀŒÀÀÀÀîÀòÀóÀ*ÀWÀ[À\À‘À¼ÀÀÀÁÀÿÀ/À3À4À|À±ÀµÀ¶ÀğÀÀ"À#ÀEÀoÀsÀtÀ€À§ÀàÀáÀ BÀ vÀ À ¯À âÀ!À!'À!.À!/À!^À!’À!¿À!ïÀ"À"hÀ"–À"¶À#À#À#GÀ#^À#™À#ŞÀ$À$SÀ$bÀ$oÀ$uÀ$vÀ$¥À$ÕÀ%À%)À%NÀ%sÀ%”À%ĞÀ&+À&zÀ&½À&ØÀ'2À'UÀ'–À'íÀ(*À(gÀ(˜À(ÍÀ)À)5À)bÀ)•À)¨À)¹À)ÜÀ)ÿÀ*$À*UÀ*¥À*éÀ+!À+<À+–À+¹À+úÀ,7À,tÀ,¥À,ÚÀ-À-BÀ-oÀ-¢À-µÀ-ÆÀ-ÎÀ-ÔÀ-ÕÀ.#À.QÀ.À.ßÀ/À/+À/„À/ØÀ/çÀ/ôÀ/úÀ/ûÀ0À04À0VÀ0wÀ0’À0™À0À0ŸÀ0 À0îÀ1À1À1ZÀ1À1éÀ2LÀ2xÀ2ÕÀ2ÖÀ2ğÀ2ñÀ3+À3KÀ3`À3nÀ3tÀ3uÀ3À3šÀ3ËÀ3ìÀ4À4)À4IÀ4aÀ4†À4ÚÀ4åÀ4îÀ58À5tÀ5‹À5›À5£À5ÊÀ5ØÀ5ŞÀ6À64À6\À6]À6rÀ6€À6†À6À6¢À6£À6¯À6ÛÀ6ôÀ7%À7+À7WÀ7gÀ7mÀ7À7’À7“À7ŸÀ7ÎÀ7òÀ8À8MÀ8SÀ8WÀ8XÀ8dÀ8¡À8¶À8ÜÀ8îÀ9À9<À9aÀ9†À9 À9¯À9µÀ9¹À9ºÀ9ÆÀ9ÙÀ:À:!À:6À::À:<À:=À:†À:À:ìÀ:ùÀ:úÀ;HÀ;•À;ÙÀ;äÀ;åÀ<4À<DÀ<FÀ<GÀ<§À<»À<¿À<ÍÀ=À=À=²À=¶À=ôÀ>AÀ>cÀ>À>çÀ>ûÀ>üÀ?À?À?[À?{À?À?À?¤À?¥À?ÌÀ?ÖÀ@ À@AÀ@aÀ@~À@À@¶À@ÛÀA6ÀAAÀAJÀA”ÀAĞÀBÀBÀB'ÀBRÀB`ÀBfÀBgÀB©ÀBÏÀB÷ÀBøÀC$ÀC2ÀC8ÀCPÀCTÀCUÀCaÀCÀC¦ÀC×ÀCİÀDÀDÀD#ÀDDÀDHÀDIÀDUÀD„ÀD¨ÀDÏÀEÀE	ÀEÀEÀEÀEWÀElÀE’ÀE¤ÀEËÀEòÀFÀF<ÀFTÀFZÀF^ÀF_ÀFkÀF~ÀF°ÀFÆÀFÛÀFßÀFáÀFâÀGAÀGEÀGSÀG¡ÀG¼ÀGòÀGıÀGşÀHaÀHÁÀHÿÀI
+ÀIÀIEÀIQÀISÀITÀI¢ÀIóÀJ)ÀJzÀJ²ÀJïÀJûÀKÀK,ÀKKÀKfÀK„ÀK¬ÀKĞÀLÀL1ÀLQÀLRÀL^ÀL–ÀL—ÀL£ÀLÜÀLİÀLéÀM#ÀM$ÀM0ÀMnÀMoÀM{ÀMÛÀMÜÀMèÀNIÀNJÀNVÀNšÀN›ÀN§ÀNáÀNã   `/// @docImport 'package:flutter/cupertino.dart';
+/// @docImport 'package:flutter/material.dart';  %; B  o  ™  Á  ê  ‚  ‚<  ‚Q  ‚h  ‚  ‚¨  ‚½  ‚Ú  ‚ò  ƒ  ƒ+  ƒJ  ƒc  ƒz  ƒ”  ƒµ  ƒÏ  ƒî  „
+„2„I„K„r„Œ   ˆOˆA‡u€ßˆA€¾/// Whether or not this child is painted.
+///
+/// Children in the selection toolbar may be laid out for measurement purposes
+/// but not painted. This allows these children to be identified.    ˆYˆZˆYˆYQˆl  ††‚—‡0/// ParentData that determines whether or not to paint the corresponding child.
+///
+/// Used in the layout of the Cupertino and Material text selection menus, which
+/// decide whether or not to paint their buttons after laying them out and
+/// determining where they overflow.        //<   IIa   kkr   ˆˆ–  PP‚R´/// Builds a selection handle of the given `type`.
+///
+/// The top left corner of this widget is positioned at the bottom of the
+/// selection position.
+///
+/// The supplied [onTap] should be invoked when the handle is tapped, if such
+/// interaction is allowed. As a counterexample, the default selection handle
+/// on iOS [cupertinoTextSelectionControls] does not call [onTap] at all,
+/// since its handles are not meant to be tapped.   ‘Š‘Š‘¢   ‘¨‘¨‘¯  ¦¦‘z€Æ/// Get the anchor point of the handle relative to itself. The anchor point is
+/// the point that is aligned with a specific point in the text. A handle
+/// often visually "points to" that location.   ”Ÿ”Ÿ”¬   ”¹”¹”¾   ”Ø”Ø”ß   ”ó”ó”ú   ••"•*   •9•9•O   •]•]1•   •”•”$•œ ””””‚”"”K‘Ã‘Ãƒû”‚3/// Builds a toolbar near a text selection.
+///
+/// Typically displays buttons for copying and pasting text.
+///
+/// The [globalEditableRegion] parameter is the TextField size of the global
+/// coordinate system in logical pixels.
+///
+/// The [textLineHeight] parameter is the [RenderEditable.preferredLineHeight]
+/// of the [RenderEditable] we are building a toolbar for.
+///
+/// The [selectionMidpoint] parameter is a general calculation midpoint
+/// parameter of the toolbar. More detailed position information
+/// is computable from the [endpoints] parameter.   –––  •Â•ÂZ•÷-/// Returns the size of the selection handle.   ˜
+˜
+˜  —‰—Š—”—ú—š—Ã– – ‚c˜X/// Whether the current selection of the text field managed by the given
+/// `delegate` can be removed from the text field and placed into the
+/// [Clipboard].
+///
+/// By default, false is returned when nothing is selected in the text field.
+///
+/// Subclasses can use this to decide if they should expose the cut
+/// functionality to the user.   šKšKša ™É™Ê™Ôš:™Úš˜‡˜‡‚>šC3/// Whether the current selection of the text field managed by the given
+/// `delegate` can be copied to the [Clipboard].
+///
+/// By default, false is returned when nothing is selected in the text field.
+///
+/// Subclasses can use this to decide if they should expose the copy
+/// functionality to the user.   œÔœÔœê œQœRœ\œÂœbœ‹šÉšÉ‚RœËu/// Whether the text field managed by the given `delegate` supports pasting
+/// from the clipboard.
+///
+/// Subclasses can use this to decide if they should expose the paste
+/// functionality to the user.
+///
+/// This does not consider the contents of the clipboard. Subclasses may want
+/// to, for example, disallow pasting when the clipboard contains an empty
+/// string.   ½½Ó 67A§Gp‚Y°
+/// Whether the current selection of the text field managed by the given
+/// `delegate` can be extended to include the entire content of the text
+/// field.
+///
+/// Subclasses can use this to decide if they should expose the select all
+/// functionality to the user.    ­ ­ Ã  ) * 4 š : cŸ|Ÿ| £€¤/// Call [TextSelectionDelegate.cutSelection] to cut current selection.
+///
+/// This is called by subclasses when their cut affordance is activated by
+/// the user.   ¢E¢E¢[ ¡À¡Á¡Ë¢1¡Ñ¡ú¡¡•¢:€§/// Call [TextSelectionDelegate.copySelection] to copy current selection.
+///
+/// This is called by subclasses when their copy affordance is activated by
+/// the user.   ¤Ç¤Ç¤İ ¤9¤:¤D¤ª¤J¤s¢©¢©‚€¤»>/// Call [TextSelectionDelegate.pasteText] to paste text.
+///
+/// This is called by subclasses when their paste affordance is activated by
+/// the user.
+///
+/// This function is asynchronous since interacting with the clipboard is
+/// asynchronous. Race conditions may exist with this API as currently
+/// implemented.   ¦º¦º¦Ğ ¦0¦1¦;¦¡¦A¦j¥-¥-é¦ª€ô/// Call [TextSelectionDelegate.selectAll] to set the current selection to
+/// contain the entire text value.
+///
+/// Does not hide the toolbar.
+///
+/// This is called by subclasses when their select-all affordance is activated
+/// by the user. ˆ®ˆ®j6…x/// An interface for building the selection UI, to be provided by the
+/// implementer of the toolbar widget.
+///
+/// Parts of this class, including [buildToolbar], have been deprecated in favor
+/// of [EditableText.contextMenuBuilder], which is now the preferred way to
+/// customize the context menus.
+///
+/// ## Use with [EditableText.contextMenuBuilder]
+///
+/// For backwards compatibility during the deprecation period, when
+/// [EditableText.selectionControls] is set to an object that does not mix in
+/// [TextSelectionHandleControls], [EditableText.contextMenuBuilder] is ignored
+/// in favor of the deprecated [buildToolbar].
+///
+/// To migrate code from [buildToolbar] to the preferred
+/// [EditableText.contextMenuBuilder], while still using [buildHandle], mix in
+/// [TextSelectionHandleControls] into the [TextSelectionControls] subclass when
+/// moving any toolbar code to a callback passed to
+/// [EditableText.contextMenuBuilder].
+///
+/// In due course, [buildToolbar] will be removed, and the mixin will no longer
+/// be necessary as a way to flag to the framework that the code has been
+/// migrated and does not expect [buildToolbar] to be called.
+///
+/// For more information, see <https://docs.flutter.dev/release/breaking-changes/context-menus>.
+///
+/// See also:
+///
+///  * [SelectionArea], which selects appropriate text selection controls
+///    based on the current platform.        ©¶©¶©½ ©—©˜©—©—C©¨    ªªª   ªªª"   ª<ª<ªC   ªWªWª^   ªuªu"ª   ªªª³   ªÁªÁ1ªã   ªøªø$«  ©Ş©ß©Ş©Ş_©ñ    «e«e«r   «««—   «¡«¡«¨   «¾«¾«Ì «A«B«A«A€À«T    ¬(¬(¬@   ¬F¬F¬M ¬¬¬¬u¬  §§…b©Z‚9/// Text selection controls that do not show any toolbars or handles.
+///
+/// This is a placeholder, suitable for temporary use during development, but
+/// not practical for production. For example, it provides no way for the user
+/// to interact with selections: no context menus on desktop, no toolbars or
+/// drag handles on mobile, etc. For production, consider using
+/// [MaterialTextSelectionControls] or creating a custom subclass of
+/// [TextSelectionControls].
+///
+/// The [emptyTextSelectionControls] global variable has a
+/// suitable instance of this class.  °n °‚    °‰°‰°£   °®°®°¼   °É°É°Ñ   °ç°ç#°ú   ±±'±#   ±=±=%±P   ±h±h±v   ±ˆ±ˆ±   ±¤±¤±©   ±Å±Å±Ó   ±ê±ê=±ü   ²-²-%²;   ²X²X(²q   ²†²†²‹   ²£²£:²Ç 
+±º²²!²"²ö²æ²ø³³³¯á¯á‰ÿ €†/// Creates an object that manages overlay entries for selection handles.
+///
+/// The [context] must have an [Overlay] as an ancestor.  »¹ä9»/// {@template flutter.widgets.SelectionOverlay.context}
+/// The context in which the selection UI should appear.
+///
+/// This context must have an [Overlay] as an ancestor because this object
+/// will display the text selection handles in that [Overlay].
+/// {@endtemplate} ¼»¶h¼D/// The editable line in which the selected text is being displayed. ¼‚¼#p¼‚?/// {@macro flutter.widgets.SelectionOverlay.selectionControls} ¼ö¼˜o¼ö?/// {@macro flutter.widgets.SelectionOverlay.selectionDelegate} ½(½-½(  ½Î½>€¢½Ît/// {@macro flutter.widgets.EditableText.contextMenuBuilder}
+///
+/// If not provided, no context menu will be built. ¾R¾A¾R ¾Î¾Û¾à¾Ü¾á¾ç¾â¾¬¾’V¾¬ ¿&¿3¿8¿4¿9¿?¿:¿¾ìT¿ ¿|¿‰¿¿Š¿¿•¿¿^¿DR¿^ À BXÀ BFÀ BAÀ BF  À hãÀ h×"À hã  À i†À iz À i†  À l"À l"À l"  À „xÀ „l$À „x  À …À …"À …   ¾¾½å½åX¾-/// Retrieve current value.   ¾]¾]1¾o    À AAÀ AA€ıÀ B€Å/// Whether selection handles are visible.
+///
+/// Set to false if you want to hide the handles. Use this property to show or
+/// hide the handle without rebuilding them.
+///
+/// Defaults to false.   À T+À T+€„À Te./// Whether the handles are currently visible.   À T³À T³À U€Æ/// {@macro flutter.widgets.SelectionOverlay.toolbarIsVisible}
+///
+/// See also:
+///
+///   * [spellCheckToolbarIsVisible], which is only whether the spell check menu
+///     specifically is visible.   À UÊÀ UÊ€‡À V@/// {@macro flutter.widgets.SelectionOverlay.magnifierIsVisible}   À VUÀ VU~À V=/// {@macro flutter.widgets.SelectionOverlay.magnifierExists}   À V×À V×€úÀ W|€‘/// Whether the spell check menu is currently visible.
+///
+/// See also:
+///
+///   * [toolbarIsVisible], which is whether any toolbar is visible.   À BtÀ BtÀ By  À BaÀ Ba€®À Be    ¿›¿›¢¿     À CÀ C€˜À CT9/// {@macro flutter.widgets.SelectionOverlay.showHandles}   À C¯À C¯rÀ Cğ9/// {@macro flutter.widgets.SelectionOverlay.hideHandles}   À D%À D%ËÀ Df9/// {@macro flutter.widgets.SelectionOverlay.showToolbar}   À FÀ F1À F  À EôÀ Eô­À Fnp/// Shows toolbar with spell check suggestions of misspelled words that are
+/// available for click-and-replace.   À GöÀ GöÀ Gı  À G¥À G¥¨À Gè;/// {@macro flutter.widgets.SelectionOverlay.showMagnifier}   À I¦À I¦À I­  À IQÀ IQ®À I–=/// {@macro flutter.widgets.SelectionOverlay.updateMagnifier}   À KÀ KÀ KF;/// {@macro flutter.widgets.SelectionOverlay.hideMagnifier}   À MÙÀ MÙÀ Mê  À K†À K†ƒıÀ MÒ‚4/// Updates the overlay after the selection has changed.
+///
+/// If this method is called while the [SchedulerBinding.schedulerPhase] is
+/// [SchedulerPhase.persistentCallbacks], i.e. during the build, layout, or
+/// paint phases (see [WidgetsBinding.drawFrame]), then the update is delayed
+/// until the post-frame callbacks phase. Otherwise the update is done
+/// synchronously. This means that it is safe to call during builds, but also
+/// that if you do call this during a build, the UI will not update until the
+/// next frame (i.e. many milliseconds later).   À O‡À O‡‚ÃÀ OŒ    À RNÀ RNÙÀ S€¹/// Causes the overlay to update its rendering.
+///
+/// This is intended to be called when the [renderObject] may have changed its
+/// text metrics (e.g. because the text was scrolled).   À WÕÀ WÕ]À X2/// {@macro flutter.widgets.SelectionOverlay.hide}   À X6À X6rÀ Xw9/// {@macro flutter.widgets.SelectionOverlay.hideToolbar}   À X¬À X¬ùÀ Xé5/// {@macro flutter.widgets.SelectionOverlay.dispose}   À Z©À Z©„‚À Z°    À _/À _/‚¿À _6    À bÀ b&À b.   À bBÀ bB%À bR   À bmÀ bm)À bƒ  À aòÀ aò†YÀ b     À lbÀ lbÀ ls  À l:À l:…¸À l?    À uÕÀ uÕÀ uÜ   À uäÀ uäÀ uë  À qöÀ qö…4À uÈƒ¨/// Given a handle position and drag position, returns the position of handle
+/// after the drag.
+///
+/// The handle jumps instantly between lines when the drag reaches a full
+/// line's height away from the original handle position. In other words, the
+/// line jump happens when the contact point would be located at the same
+/// place on the handle at the new line as when the gesture started, for both
+/// directions.
+///
+/// This is not the same as just maintaining an offset from the target and the
+/// contact point. There is no point at which moving the drag up and down a
+/// small sub-line-height distance will cause the cursor to jump up and down
+/// between lines. The drag distance must be a full line height for the cursor
+/// to change lines, for both directions.
+///
+/// Both parameters must be in local coordinates because the untransformed
+/// line height is used, and the return value is in local coordinates as well.   À wWÀ wWÀ wi  À w.À w.Œ°À w3    À …dÀ …dÀ …u  À …:À …:…¿À …?    À ‹(À ‹(À ‹:  À ŠıÀ Šı!À ‹    À ˜9À ˜9À ˜H  À ˜"À ˜"‚ÖÀ ˜'    À ›À ›À ›-  À šüÀ šü€ÏÀ ›    À ›øÀ ›øÀ œ   À œÀ œÀ œ1   À œ>À œ>À œV  À ›ÏÀ ›ÏeÀ ›ç  ®¬®¬À nŠ¯È/// An object that manages a pair of text selection handles for a
+/// [RenderEditable].
+///
+/// This class is a wrapper of [SelectionOverlay] to provide APIs specific for
+/// [RenderEditable]s. To manage selection handles for custom widgets, use
+/// [SelectionOverlay] instead.  À œ À ¬    À ³À ³À Á   À ÎÀ ÎÀ Ó   À éÀ é0À Ÿ
+   À ŸÀ Ÿ!À Ÿ/   À ŸFÀ ŸFÀ ŸK   À ŸdÀ ŸdÀ Ÿi   À Ÿ…À Ÿ…À ŸŠ   À Ÿ§À Ÿ§À Ÿ¬   À ŸÆÀ ŸÆ.À Ÿç   À ŸúÀ ŸúÀ  
+   À  À  À  $   À  ;À  ;À  @   À  ZÀ  ZÀ  _   À  zÀ  zÀ     À  —À  —À  œ   À  °À  °4À  Ò   À  êÀ  êÀ  ø   À ¡À ¡€­À ¡«   À ¡ÂÀ ¡ÂÀ ¡Ğ   À ¡åÀ ¡å"À ¡ó   À ¢À ¢ À ¢   À ¢3À ¢3À ¢A   À ¢WÀ ¢W0À ¢\   À ¢À ¢À ¢’   À ¢¯À ¢¯€¥À £E   À £ZÀ £ZAÀ £_ +À ¡À ¡À ¡À ¡—À ¡"À ¡^À ¢pÀ ¢À ¢‚À ¢¯À ¢°À ¢ºÀ £7À ¢ÂÀ ¢şÀ £xÀ £’À £“À £µÀ £¤À £·À £âÀ £ÏÀ £äÀ ¤À £şÀ ¤À ¤6À ¤%À ¤8À ¤dÀ ¤PÀ ¤fÀ ¤’À ¤À ¤”À ¤¬À ¤²À ¤ĞÀ ¤³À ¤ÇÀ ¤ÏÀ ¤ÈÀ À ‡ €†/// Creates an object that manages overlay entries for selection handles.
+///
+/// The [context] must have an [Overlay] as an ancestor. & À ¥rÀ ¥'RÀ ¥r5/// {@macro flutter.widgets.SelectionOverlay.context}	À ¥²À ¥¿À ¥ÍÀ ¥ÀÀ ¥ÎÀ ¥ëÀ ¥ÔÀ ¥áÀ ¥âÀ ¥¡À ¥~nÀ ¥¡ À §…À §˜À §™À §nÀ §TFÀ §n  À ¨wÀ §Ÿ€îÀ ¨w€¬/// The configuration for the magnifier.
+///
+/// By default, [SelectionOverlay]'s [TextMagnifierConfiguration] is disabled.
+///
+/// {@macro flutter.widgets.magnifier.intro} À µÀ µ(À µ  À ¶òÀ ¶ëÀ ¶ò À ¸dÀ ¸GÀ ¸B'À ¸G À ¹+À ¹À ¹#À ¹  À ¼À ºğ&À ¼€é/// Whether the start handle is visible.
+///
+/// If the value changes, the start handle uses [FadeTransition] to transition
+/// itself on and off the screen.
+///
+/// If this is null, the start selection handle will always be visible. À ¼‰À ¼€„À ¼‰E/// Called when the users start dragging the start selection handles. À ÃKÀ ÂÕ€À ÃKL/// Called when the users drag the start selection handles to new locations. À ÃìÀ Ãg€™À Ãì\/// Called when the users lift their fingers after dragging the start selection
+/// handles. À Æ’À Æz&À Æ’  À ÈVÀ ÈOÀ ÈV À ÉºÀ ÉŸÀ Éš%À ÉŸ À ÊwÀ Ê`À Ê[!À Ê`  À ÍGÀ Ì:À ÍG€ã/// Whether the end handle is visible.
+///
+/// If the value changes, the end handle uses [FadeTransition] to transition
+/// itself on and off the screen.
+///
+/// If this is null, the end selection handle will always be visible. À ÍÉÀ Í]€€À ÍÉC/// Called when the users start dragging the end selection handles. À ÔkÀ Ó÷€‰À ÔkJ/// Called when the users drag the end selection handles to new locations. À ÕÀ Ô…€•À ÕZ/// Called when the users lift their fingers after dragging the end selection
+/// handles. À ×ÇÀ ÖÎÀ ×Ç€Ï/// Whether the toolbar is visible.
+///
+/// If the value changes, the toolbar uses [FadeTransition] to transition
+/// itself on and off the screen.
+///
+/// If this is null the toolbar will always be visible. À Ø|À Øc,À Ø|  À Û6À ÚŞhÀ Û6G/// Debugging information for explaining why the [Overlay] is required. À Û¹À ÛK~À Û¹Y/// The object supplied to the [CompositedTransformTarget] that wraps the text
+/// field. À ÜUÀ ÛÎ€›À ÜUr/// The objects supplied to the [CompositedTransformTarget] that wraps the
+/// location of start selection handle. À ÜóÀ Ün€—À Üóp/// The objects supplied to the [CompositedTransformTarget] that wraps the
+/// location of end selection handle. À İ²À İ
+€¹À İ²€„/// {@template flutter.widgets.SelectionOverlay.selectionControls}
+/// Builds text selection handles and toolbar.
+/// {@endtemplate}À Ş|À Ş}À Ş‡À ŞíÀ ŞÀ Ş¶À ßÀ İÈWÀ ß€«/// {@template flutter.widgets.SelectionOverlay.selectionDelegate}
+/// The delegate for manipulating the current selection in the owning
+/// text field.
+/// {@endtemplate} À âÀ ß$ƒ	À â‚¿/// Determines the way that drag start behavior is handled.
+///
+/// If set to [DragStartBehavior.start], handle drag behavior will
+/// begin at the position where the drag gesture won the arena. If set to
+/// [DragStartBehavior.down] it will begin at the position where a down
+/// event is first detected.
+///
+/// In general, setting this to [DragStartBehavior.start] will make drag
+/// animation smoother and setting it to [DragStartBehavior.down] will make
+/// drag behavior feel slightly more reactive.
+///
+/// By default, the drag start behavior is [DragStartBehavior.start].
+///
+/// See also:
+///
+///  * [DragGestureRecognizer.dragStartBehavior], which gives an example for the different behaviors. À åƒÀ â2ƒhÀ åƒ‚¿/// {@template flutter.widgets.SelectionOverlay.onSelectionHandleTapped}
+/// A callback that's optionally invoked when a selection handle is tapped.
+///
+/// The [TextSelectionControls.buildHandle] implementation the text field
+/// uses decides where the handle's tap "hotspot" is, or whether the
+/// selection handle supports tap gestures at all. For instance,
+/// [MaterialTextSelectionControls] calls [onSelectionHandleTapped] when the
+/// selection handle's "knob" is tapped, while
+/// [CupertinoTextSelectionControls] builds a handle that's not sufficiently
+/// large for tapping (as it's not meant to be tapped) so it does not call
+/// [onSelectionHandleTapped] even when tapped.
+/// {@endtemplate} À æ§À åŸÀ æ§€Ş/// Maintains the status of the clipboard for determining if its contents can
+/// be pasted or not.
+///
+/// Useful because the actual value of the clipboard can only be checked
+/// asynchronously (see [Clipboard.getData]). À èíÀ èåÀ èí À êÀ êÀ ê)À ê$À êÀ ê&À ê À éš€À ê M/// Controls the fade-in and fade-out animations for the toolbar and handles. À êŞÀ ê/€·À êŞ€€/// A pair of handles. If this is non-null, there are always 2, though the
+/// second is hidden when the selection is collapsed. À ëÀ êë2À ë/// A copy/paste toolbar.À ëÀ ë²À ë³À ë„À ëhLÀ ë„ À ëôÀ ì	À ì
+À ëÕÀ ë¹RÀ ëÕ À ÷€À ÷nÀ ÷iÀ ÷n    À ¨’À ¨’ÈÀ ©s€Í/// {@template flutter.widgets.SelectionOverlay.toolbarIsVisible}
+/// Whether the toolbar is currently visible.
+///
+/// Includes both the text selection toolbar and the spell check menu.
+/// {@endtemplate}   À ª^À ª^€ÇÀ ªô€†/// {@template flutter.widgets.SelectionOverlay.magnifierIsVisible}
+/// Whether the magnifier is currently visible.
+/// {@endtemplate}   À «)À «)GÀ ¬3€ô/// {@template flutter.widgets.SelectionOverlay.magnifierExists}
+/// Whether the magnifier currently exists.
+///
+/// This differs from [magnifierIsVisible] in that the magnifier may exist
+/// in the overlay, but not be shown.
+/// {@endtemplate}   À ´DÀ ´D€¿À ´ßx/// The type of start selection handle.
+///
+/// Changing the value while the handles are visible causes them to rebuild.   À µÛÀ µÛÀ ¶À€Ï/// The line height at the selection start.
+///
+/// This value is used for calculating the size of the start selection handle.
+///
+/// Changing the value while the handles are visible causes them to rebuild.   À ¸nÀ ¸n€œÀ ¸¼B/// Whether the selection start handle is currently being dragged.   À º)À º)€ÃÀ º2    À Å¾À Å¾€¹À ÆWv/// The type of end selection handle.
+///
+/// Changing the value while the handles are visible causes them to rebuild.   À ÇGÀ ÇGÀ È(€Ë/// The line height at the selection end.
+///
+/// This value is used for calculating the size of the end selection handle.
+///
+/// Changing the value while the handles are visible causes them to rebuild.   À ÉÄÀ ÉÄ€”À Ê@/// Whether the selection end handle is currently being dragged.   À ËsÀ Ës€ÃÀ Ë|    À ×ÚÀ ×Ú€†À Ø6</// The text selection positions of selection start and end.  À èÀ èÀ è)À è®À è/À èwÀ æ»À æ»‚'À è¾R/// The location of where the toolbar should be drawn in relative to the
+/// location of [toolbarLayerLink].
+///
+/// If this is null, the toolbar is drawn based on [selectionEndpoints] and
+/// the rect of render object of [context].
+///
+/// This is useful for displaying toolbars at the mouse right-click locations
+/// in desktop devices.   À µFÀ µFÀ µ^  À µ2À µ2€¥À µ6    À ·À ·À ·%  À ·À ·€šÀ ·    À Æ¶À Æ¶À ÆÎ  À Æ¤À Æ¤€ŸÀ Æ¨    À È~À È~À È…  À ÈjÀ Èj€”À Èn    À ØªÀ ØªÀ ØÃ  À Ø“À Ø“‚GÀ Ø—    À éÀ éÀ é  À éÀ é€•À é    À ®®À ®®"À ®¼  À ¬tÀ ¬t…ÎÀ ® ‚/// {@template flutter.widgets.SelectionOverlay.showMagnifier}
+/// Shows the magnifier, and hides the toolbar if it was showing when [showMagnifier]
+/// was called. This is safe to call on platforms not mobile, since
+/// a magnifierBuilder will not be provided, or the magnifierBuilder will return null
+/// on platforms not mobile.
+///
+/// This is NOT the source of truth for if the magnifier is up or not,
+/// since magnifiers may hide themselves. If this info is needed, check
+/// [MagnifierController.shown].
+/// {@endtemplate}   À ²FÀ ²FúÀ ²û€¥/// {@template flutter.widgets.SelectionOverlay.hideMagnifier}
+/// Hide the current magnifier.
+///
+/// This does nothing if there is no magnifier.
+/// {@endtemplate}   À ¼ÅÀ ¼ÅÀ ¼Ö  À ¼¤À ¼¤‚'À ¼©    À ¾ñÀ ¾ñÀ ¿  À ¾ÏÀ ¾Ï„À ¾Ô    À Ä$À Ä$À Ä3  À ÄÀ ÄµÀ Ä
+    À ÎÀ ÎÀ Î  À ÍâÀ Íâ‚À Íç    À ĞÀ ĞÀ Ğ1  À ÏÿÀ ÏÿƒôÀ Ğ    À Õ<À Õ<À ÕK  À ÕÀ Õ«À Õ$    À ìÀ ìƒxÀ ì²€–/// {@template flutter.widgets.SelectionOverlay.showHandles}
+/// Builds the handles by inserting them into the [context]'s overlay.
+/// {@endtemplate}   À ïŒÀ ïŒ]À ğ€‡/// {@template flutter.widgets.SelectionOverlay.hideHandles}
+/// Destroys the handles by removing them from overlay.
+/// {@endtemplate}   À ñ™À ñ™À ñ§   À ñ°À ñ°!À ñ¿  À ğíÀ ğíƒòÀ ñŒ€“/// {@template flutter.widgets.SelectionOverlay.showToolbar}
+/// Shows the toolbar by inserting it into the [context]'s overlay.
+/// {@endtemplate}   À õÀ õÀ õ   À õ–À õ–À õ­  À ôãÀ ôã‚‚À õ]p/// Shows toolbar with spell check suggestions of misspelled words that are
+/// available for click-and-replace.   À ÷ŠÀ ÷Š…QÀ ÷ÔB/// Rebuilds the selection toolbar or handles if they are present.   À üßÀ üßiÀ ıw€Œ/// {@template flutter.widgets.SelectionOverlay.hide}
+/// Hides the entire overlay including the toolbar and the handles.
+/// {@endtemplate}   À şLÀ şL’À ÿ€©/// {@template flutter.widgets.SelectionOverlay.hideToolbar}
+/// Hides the toolbar part of the overlay.
+///
+/// To hide the whole overlay, see [hide].
+/// {@endtemplate}   À ÿâÀ ÿâ€îÀ i{/// {@template flutter.widgets.SelectionOverlay.dispose}
+/// Disposes this object and release resources.
+/// {@endtemplate}   À íÀ íÀ ú  À ÔÀ Ô„pÀ Û    À_À_Àl  ÀHÀH…/ÀO    À
+ÂÀ
+ÂÀ
+Ï  À
+­À
+­†;À
+´    ÀÆÀÆÀÔ  ÀìÀì‚pÀ¶°/// {@template flutter.widgets.SelectionOverlay.updateMagnifier}
+/// Update the current magnifier with new selection data, so the magnifier
+/// can respond accordingly.
+///
+/// If the magnifier is not shown, this still updates the magnifier position
+/// because the magnifier may have hidden itself and is looking for a cue to reshow
+/// itself.
+///
+/// If there is no magnifier in the overlay, this does nothing.
+/// {@endtemplate} À 8À 8À v&À ú€»/// An object that manages a pair of selection handles and a toolbar.
+///
+/// The selection handles are displayed in the [Overlay] that most closely
+/// encloses the given [BuildContext].  À) ÀA    ÀHÀHÀM   À]À]Àk   ÀzÀzÀˆ   À”À”À¢  À#À#€‹    À¿À²À¿  ÀÕÀÈÀÕ  ÀïÀßÀï  ÀÀü'À     À(À)À(À(]ÀT  ÀéÀéÀï    ÀÀ$À    À)À)3À?    À`ÀaÀ`À`€øÀq    À}À}"À– À\À]À\À\^Àm   À¾À¿À¾À¾€’ÀÏ    ÀTÀT€ŸÀY    ÀÀÀ À÷ÀøÀ÷À÷‚!À
+  À‰À‰†‘À   À» ÀÒ  
+  ÀÙÀÙÀç   ÀñÀñÀÿ   ÀÀÀ   À6À6À;   À[À[ À`   ÀÀÀ†   À¤À¤À²   ÀÉÀÉÀÎ   ÀŞÀŞ!Àì   ÀÀ0À
+ ÀÀ/À0À•À•§ /// Create selection overlay. 
+ ÀPÀ@ÀP  ÀwÀc+Àw  À¸À’@À¸  ÀıÀÖBÀı  À @À <À @  À xÀ \-À x  À ªÀ 'À ª  À ÅÀ ¸ À Å  À úÀ Ü"À ú  À!À!)À!     À!0À!1À!0À!0[À![  ÀÀ„qÀb?/// This widget represents a single draggable selection handle.   À"À"$À"    À"-À"-3À"C    À"dÀ"eÀ"dÀ"d€öÀ"u    À#^À#^€À#c    À%<À%<À%T   À%ZÀ%ZÀ%a  À$ À$ ‚À%-/// Returns the bounding [Rect] of the text selection handle in local
+/// coordinates.
+///
+/// When interacting with a text selection handle through a touch event, the
+/// interactive area should be at least [kMinInteractiveDimension] square,
+/// which this method does not consider.   À&BÀ&B!À&Z À&!À&"À&!À&!À&2   À'6À'7À'6À'6€‘À'G    À'äÀ'äÀ'ñ À'ËÀ'ÌÀ'ËÀ'ËzÀ'Ş  À!À!“¸À!•       À8aÀ8a€ÀÀ9€Š/// [GlobalKey] to the [EditableText] for which the
+/// [TextSelectionGestureDetectorBuilder] will build a [TextSelectionGestureDetector].   À9%À9%YÀ9l;/// Whether the text field should respond to force presses.   À9‚À9‚TÀ9Å7/// Whether the user may select text in the text field.   À5IÀ5I„À81‚Ø/// Delegate interface for the [TextSelectionGestureDetectorBuilder].
+///
+/// The interface is usually implemented by the [State] of text field
+/// implementations wrapping [EditableText], so that they can use a
+/// [TextSelectionGestureDetectorBuilder] to build a
+/// [TextSelectionGestureDetector] for their [EditableText]. The delegate
+/// provides the builder with information about the current state of the text
+/// field. Based on that information, the builder adds the correct gesture
+/// handlers to the gesture detector.
+///
+/// See also:
+///
+///  * [TextField], which implements this delegate for the Material text field.
+///  * [CupertinoTextField], which implements this delegate for the Cupertino
+///    text field.  À>ÿ À?"    À?$À?$À?2  À>ÈÀ>Èu 4/// Creates a [TextSelectionGestureDetectorBuilder]. À@ÆÀ@ÇÀAÀ?AÌÀAt/// The delegate for this [TextSelectionGestureDetectorBuilder].
+///
+/// The delegate provides the builder with information about what actions can
+/// currently be performed on the text field. Based on this, the builder adds
+/// the correct gesture handlers to the gesture detector.
+///
+/// Typically implemented by a [State] of a widget that builds an
+/// [EditableText].ÀSÀRÿÀRú'ÀRÿ ÀTÚÀT¼ÀT·'ÀT¼ ÀX+ÀXÀWˆ€¨ÀX€‡/// Whether the Shift key was pressed when the most recent [PointerDownEvent]
+/// was tracked by the [BaseTapAndDragGestureRecognizer].ÀXÈÀX¯ÀX5€–ÀX¯n/// The viewport offset pixels of any [Scrollable] containing the
+/// [RenderEditable] at the last drag start.ÀYCÀY(ÀXĞvÀY(N/// The viewport offset pixels of the [RenderEditable] at the last drag start. À\OÀ\@"À\O À^À]îÀ]é*À]î 	   ÀDÆÀDÆ‚ÀEB/// Returns true if lastSecondaryTapDownPosition was on selection.   ÀQÀQóÀR½¡/// Whether to show the selection toolbar.
+///
+/// It is based on the signal source when [onTapDown], [onSecondaryTapDown],
+/// [onDragSelectionStart], or [onForcePressStart] is called. This getter
+/// will return true if the current [onTapDown], or [onDragSelectionStart] event
+/// is triggered by a touch or a stylus. It will always return true for the
+/// current [onSecondaryTapDown] or [onForcePressStart] event.   ÀS&ÀS&ÀTz>/// Whether to show the selection handles.
+///
+/// It is based on the signal source when [onTapDown], [onSecondaryTapDown],
+/// [onDragSelectionStart], is called. This getter will return true if the
+/// current [onTapDown], [onSecondaryTapDown], or [onDragSelectionStart] event
+/// is triggered by a touch or a stylus.  ÀUVÀUWÀTãÀTã€ÍÀUyn/// The [State] of the [EditableText] for which the builder will provide a
+/// [TextSelectionGestureDetector].  ÀV.ÀV/ÀU´ÀU´€ÈÀVNu/// The [RenderObject] of the [EditableText] for which the builder will
+/// provide a [TextSelectionGestureDetector].   ÀV€ÀV€ÀW0€/// Returns `true` if a widget with the global key [delegate.editableTextKey]
+/// is in the tree and the widget is mounted.
+///
+/// Otherwise returns `false`.   ÀYKÀYK ÀYV    ÀZoÀZoÀZ‚   Àv›ÀvœÀvÀv€ÊÀv±€Œ/// Whether the provided [onUserTap] callback should be dispatched on every
+/// tap or only non-consecutive taps.
+///
+/// Defaults to false.    ÀA¥ÀA¥ÀA¬  ÀA|ÀA|nÀA    ÀC?ÀC?ƒÀCD    ÀFôÀFôÀG  ÀFÎÀFÎÀFÓ    ÀHÀHÀH  ÀGèÀGèÀGí    ÀJêÀJêÀJñ   ÀJıÀJıÀK   ÀK ÀK ÀK/  ÀJÏÀJÏƒ=ÀJÔ    ÀOÀOÀO   ÀO%ÀO%ÀO;  ÀO ÀO ‚ ÀO   À^ÖÀ^×À^À^£À^è€±/// Handler for [TextSelectionGestureDetector.onTapTrackStart].
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onTapTrackStart], which triggers this
+///    callback.  À`}À`~À_¿À_¿À`€±/// Handler for [TextSelectionGestureDetector.onTapTrackReset].
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onTapTrackReset], which triggers this
+///    callback.   Àb>Àb>ÀbQ Àb"Àb#À`ÇÀ`ÇÀb4J/// Handler for [TextSelectionGestureDetector.onTapDown].
+///
+/// By default, it forwards the tap to [RenderEditable.handleTapDown] and sets
+/// [shouldShowSelectionToolbar] to true if the tap was initiated by a finger or stylus.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onTapDown], which triggers this callback.   ÀqùÀqùÀr ÀqÕÀqÖÀpZÀpZ‚êÀqçd/// Handler for [TextSelectionGestureDetector.onForcePressStart].
+///
+/// By default, it selects the word at the position of the force press,
+/// if selection is enabled.
+///
+/// This callback is only applicable when force press is enabled.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onForcePressStart], which triggers this
+///    callback.   ÀtëÀtëÀtı ÀtÉÀtÊÀsHÀsH‚ºÀtÛj/// Handler for [TextSelectionGestureDetector.onForcePressEnd].
+///
+/// By default, it selects words in the range specified in [details] and shows
+/// toolbar if it is necessary.
+///
+/// This callback is only applicable when force press is enabled.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onForcePressEnd], which triggers this
+///    callback.  ÀxÀx‚ÀvÔÀvÔ‚
+Àx“–/// Handler for [TextSelectionGestureDetector.onUserTap].
+///
+/// By default, it serves as placeholder to enable subclass override.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onUserTap], which triggers this
+///    callback.
+///  * [TextSelectionGestureDetector.onUserTapAlwaysCalled], which controls
+///     whether this callback is called only on the first tap in a series
+///     of taps.   ÀzÀzÀz ÀyâÀyãÀxâÀxâ–¸Àyô€ï/// Handler for [TextSelectionGestureDetector.onSingleTapUp].
+///
+/// By default, it selects word edge if selection is enabled.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onSingleTapUp], which triggers
+///    this callback.  À®À¯ÀÀuÀÀ€ÿ/// Handler for [TextSelectionGestureDetector.onSingleTapCancel].
+///
+/// By default, it serves as placeholder to enable subclass override.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onSingleTapCancel], which triggers
+///    this callback.   À’mÀ’mÀ’ƒ À’FÀ’GÀ‘À‘ˆÀ’X/// Handler for [TextSelectionGestureDetector.onSingleLongTapStart].
+///
+/// By default, it selects text position specified in [details] if selection
+/// is enabled.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onSingleLongTapStart], which triggers
+///    this callback.   À›À›"À›# ÀšÜÀšİÀ™šÀ™š‰ˆÀšî//// Handler for [TextSelectionGestureDetector.onSingleLongTapMoveUpdate].
+///
+/// By default, it updates the selection location specified in [details] if
+/// selection is enabled.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onSingleLongTapMoveUpdate], which
+///    triggers this callback.   À¤FÀ¤FÀ¤Z À¤!À¤"À£&À£&³À¤3€ê/// Handler for [TextSelectionGestureDetector.onSingleLongTapEnd].
+///
+/// By default, it shows toolbar if necessary.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onSingleLongTapEnd], which triggers this
+///    callback.  À¥úÀ¥ûÀ¤İÀ¤İoÀ¦/// Handler for [TextSelectionGestureDetector.onSingleLongTapCancel].
+///
+/// By default, it hides the magnifier and the floating cursor if necessary.
+///
+/// See also:
+///
+/// * [TextSelectionGestureDetector.onSingleLongTapCancel], which triggers
+///   this callback.  À¦İÀ¦ŞÀ¦PÀ¦Pƒ¤À¦ï€†/// Handler for [TextSelectionGestureDetector.onSecondaryTap].
+///
+/// By default, selects the word if possible and shows the toolbar.   À«"À«"À«1 ÀªıÀªşÀ©øÀ©ø„]À«€ö/// Handler for [TextSelectionGestureDetector.onSecondaryTapDown].
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onSecondaryTapDown], which triggers this
+///    callback.
+///  * [onSecondaryTap], which is typically called after this.   À¯ÁÀ¯ÁÀ¯Ô À¯ŸÀ¯ À®YÀ®Y‚QÀ¯±3/// Handler for [TextSelectionGestureDetector.onDoubleTapDown].
+///
+/// By default, it selects a word through [RenderEditable.selectWord] if
+/// selectionEnabled and shows toolbar if necessary.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onDoubleTapDown], which triggers this
+///    callback.   À°®À°®‚8À°³    À³qÀ³qÀ³   À³‡À³‡
+À³   À³“À³“À³ª  À³RÀ³R(À³W    À´ûÀ´ûÀµ   ÀµÀµ
+Àµ   ÀµÀµÀµ4  À´áÀ´á À´æ    À¶šÀ¶šÀ¶§   À¶¯À¶¯À¶¼  À¶|À¶|‚‹À¶†    Àº”Àº”Àºª   Àº¸Àº¸ÀºÈ   ÀºÒÀºÒ
+ÀºÚ   ÀºâÀºâÀºù  ÀºlÀºlƒçÀºq    À¿àÀ¿àÀ¿ó À¿¾À¿¿À¾WÀ¾W„nÀ¿ĞR/// Handler for [TextSelectionGestureDetector.onTripleTapDown].
+///
+/// By default, it selects a paragraph if
+/// [TextSelectionGestureDetectorBuilderDelegate.selectionEnabled] is true
+/// and shows the toolbar if necessary.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onTripleTapDown], which triggers this
+///    callback.   ÀÄÀÄÀÄ ÀÃÜÀÃİÀÂÉÀÂÉZÀÃî/// Handler for [TextSelectionGestureDetector.onDragSelectionStart].
+///
+/// By default, it selects a text position specified in [details].
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onDragSelectionStart], which triggers
+///    this callback.   ÀÑ¥ÀÑ¥ÀÑº ÀÑ}ÀÑ~ÀĞ'ÀĞ'ŸjÀÑC/// Handler for [TextSelectionGestureDetector.onDragSelectionUpdate].
+///
+/// By default, it updates the selection location specified in the provided
+/// details objects.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onDragSelectionUpdate], which triggers
+///    this callback./lib/src/material/text_field.dart   ÀğáÀğáÀğó Àğ¼Àğ½Àï•Àï•‚ÅÀğÎ/// Handler for [TextSelectionGestureDetector.onDragSelectionEnd].
+///
+/// By default, it cleans up the state used for handling certain
+/// built-in behaviors.
+///
+/// See also:
+///
+///  * [TextSelectionGestureDetector.onDragSelectionEnd], which triggers this
+///    callback.   Àó´Àó´Àó¹   Àó¾Àó¾ÀóÏ   ÀóÙÀóÙÀóé  Àò^Àò^…¶Àó,/// Returns a [TextSelectionGestureDetector] configured with the handlers
+/// provided by this builder.
+///
+/// The [child] or its subtree should contain an [EditableText] whose key is
+/// the [GlobalKey] provided by the [delegate]'s
+/// [TextSelectionGestureDetectorBuilderDelegate.editableTextKey]. À9ÚÀ9ÚÀ ¾<À> „¿/// Builds a [TextSelectionGestureDetector] to wrap an [EditableText].
+///
+/// The class implements sensible defaults for many user interactions
+/// with an [EditableText] (see the documentation of the various gesture handler
+/// methods, e.g. [onTapDown], [onForcePressStart], etc.). Subclasses of
+/// [TextSelectionGestureDetectorBuilder] can change the behavior performed in
+/// responds to these gesture events by overriding the corresponding handler
+/// methods of this class.
+///
+/// The resulting [TextSelectionGestureDetector] to wrap an [EditableText] is
+/// obtained by calling [buildGestureDetector].
+///
+/// A [TextSelectionGestureDetectorBuilder] must be provided a
+/// [TextSelectionGestureDetectorBuilderDelegate], from which information about
+/// the [EditableText] may be obtained. Typically, the [State] of the widget
+/// that builds the [EditableText] implements this interface, and then passes
+/// itself as the [delegate].
+///
+/// See also:
+///
+///  * [TextField], which uses a subclass to implement the Material-specific
+///    gesture logic of an [EditableText].
+///  * [CupertinoTextField], which uses a subclass to implement the
+///    Cupertino-specific gesture logic of an [EditableText].  Àúî Àû
+    ÀûÀû	Àû   Àû Àû Àû%   Àû:Àû:Àû?   ÀûTÀûTÀûY   ÀûhÀûhÀûm   Àû„Àû„Àû‰   ÀûÀûÀû£   Àû·Àû·Àû¼   ÀûÔÀûÔÀûÙ   ÀûìÀûìÀûñ   ÀüÀüÀü   ÀüÀüÀü!   Àü;Àü;Àü@   Àü_Àü_Àüd   Àü|Àü|Àü   ÀüœÀüœÀü¡   Àü¶Àü¶Àü»   ÀüĞÀüĞÀüÕ   ÀüïÀüïÀüô   ÀıÀıÀı   Àı,Àı,"Àı1   ÀıTÀıTÀıY   ÀıgÀıgÀıu ÀıIÀúiÀúiƒ x/// Create a [TextSelectionGestureDetector].
+///
+/// Multiple callbacks can be called for one sequence of input gesture.  ÀştÀı…€şÀşt€Ò/// {@template flutter.gestures.selectionrecognizers.TextSelectionGestureDetector.onTapTrackStart}
+/// Callback used to indicate that a tap tracking has started upon
+/// a [PointerDownEvent].
+/// {@endtemplate} À Àşˆ¤À t/// {@template flutter.gestures.selectionrecognizers.TextSelectionGestureDetector.onTapTrackReset}
+/// Callback used to indicate that a tap tracking has been reset which
+/// happens on the next [PointerDownEvent] after the timer between two taps
+/// elapses, the recognizer loses the arena, the gesture is cancelled or
+/// the recognizer is disposed of.
+/// {@endtemplate} À"À 1€úÀ"€È/// Called for every tap down including every tap down that's part of a
+/// double click or a long press, except touches that include enough movement
+/// to not qualify as taps (e.g. pans and flings). ÀïÀ0€ĞÀï€”/// Called when a pointer has tapped down and the force of the pointer has
+/// just become greater than [ForcePressGestureRecognizer.startPressure]. À—À€¡À—i/// Called when a pointer that had previously triggered [onForcePressStart] is
+/// lifted off the screen. ÀÀ«fÀ;/// Called for a tap event with the secondary mouse button. ÀwÀsÀw@/// Called for a tap down event with the secondary mouse button. ÀÀ…ÀK/// Called for the first tap in a series of taps, consecutive taps do not call
+/// this method.
+///
+/// For example, if the detector was configured with [onTapDown] and
+/// [onDoubleTapDown], three quick taps would be recognized as a single tap
+/// down, followed by a tap up, then a double tap down, followed by a single tap down. ÀÀ€şÀ€É/// Called for each touch that becomes recognized as a gesture that is not a
+/// short tap, such as a long tap or drag. It is called at the moment when
+/// another gesture from the touch is recognized. À,ÀÀ,€ì/// Called for the first tap in a series of taps when [onUserTapAlwaysCalled] is
+/// disabled, which is the default behavior.
+///
+/// When [onUserTapAlwaysCalled] is enabled, this is called for every tap,
+/// including consecutive taps. À(À:À(€Â/// Called for a single long tap that's sustained for longer than
+/// [kLongPressTimeout] but not necessarily lifted. Not called for a
+/// double-tap-hold, which calls [onDoubleTapDown] instead. À²ÀA€ŠÀ²D/// Called after [onSingleLongTapStart] when the pointer is dragged. À	9ÀĞ{À	9C/// Called after [onSingleLongTapStart] when the pointer is lifted. À	¾À	P€ƒÀ	¾E/// Called after [onSingleLongTapStart] when the pointer is canceled. À
+‰À	Ø€ÀÀ
+‰€Š/// Called after a momentary hold or a short tap that is close in space and
+/// time (within [kDoubleTapTimeout]) to a previous short tap. ÀOÀ
+€ÁÀO€‹/// Called after a momentary hold or a short tap that is close in space and
+/// time (within [kDoubleTapTimeout]) to a previous double-tap. ÀÀÀcqÀÀ7/// Called when a mouse starts dragging to select text. À6ÀÙrÀ66/// Called repeatedly as a mouse moves while dragging. ÀµÀPwÀµA/// Called when a mouse that was previously dragging is released. À}ÀÌ€ÆÀ}€Ÿ/// Whether [onUserTap] will be called for all taps including consecutive taps.
+///
+/// Defaults to false, so [onUserTap] is only called for each distinct tap. À-À—€À-x/// How this gesture detector should behave during hit testing.
+///
+/// This defaults to [HitTestBehavior.deferToChild]. ÀfÀ:1Àf/// Child below this widget.    ÀpÀqÀpÀpXÀ’  ÀøÀø–²Àú1‚/// A gesture detector to respond to non-exclusive event chains for a text field.
+///
+/// An ordinary [GestureDetector] configured to handle events like tap and
+/// double tap will only recognize one or the other. This widget detects both:
+/// the first tap and then any subsequent taps that occurs within a time limit
+/// after the first.
+///
+/// See also:
+///
+///  * [TextField], a Material text field which uses this gesture detector.
+///  * [CupertinoTextField], a Cupertino text field which uses this gesture
+///    detector.        ÀÎÀÎÀÒ  À¢À¢†À­    ÀµÀµEÀº    ÀşÀşEÀ    ÀÒÀÒÀå  À¾À¾‚ˆÀÃ    À\À\Àm  ÀJÀJÀO    ÀmÀmCÀr    ÀÊÀÊÀŞ  À´À´hÀ¹    À7À7ÀL  À À kÀ%    À£À£Àµ  ÀÀbÀ”    ÀÀÀ  ÀõÀõeÀú    ÀtÀtÀ†  À^À^aÀc    ÀŞÀŞÀô  ÀÃÀÃoÀÈ    ÀVÀV"Àq  À6À6~À;    ÀÑÀÑÀå  À¸À¸iÀ½    À%À%MÀ*    ÀÀÀœ ÀvÀwÀvÀv‘&À‰  ÀÌÀÌ¡ÒÀÒ   À2z À2‘    À2“À2“/À2£ À2«À2ºÀ2»À2ÇÀ2ÌÀ2ÒÀ2ÍÀ2NÀ2N€† )/// Create a new ClipboardStatusNotifier. À2éÀ2İÀ2ØÀ2İ      À2óÀ2óƒ®À3:7/// Check the [Clipboard] and update [value] if needed.   À6ÂÀ6ÂÀ6Ï À6¥À6¦À6¥À6¥€ìÀ6¶    À7µÀ7µÀ7Â À7•À7–À7•À7•€ÁÀ7¦    À8†À8†À8˜ À8ZÀ8[À8ZÀ8Z^À8k   À9¼À9½À9¼À9¼}À9Í  À0 À0 ‰›À1ïH/// A [ValueNotifier] whose [value] indicates whether the current contents of
+/// the clipboard can be pasted.
+///
+/// The contents of the clipboard can only be read asynchronously, via
+/// [Clipboard.getData], so this maintains a value that can be used
+/// synchronously. Call [update] to asynchronously update value if needed.  À> À>«    À>­À>­7À>Á À>ÉÀ>ÜÀ>İÀ>íÀ>òÀ>øÀ>óÀ>eÀ>e€• (/// Create a new LiveTextStatusNotifier. À?À?À>şÀ?      À?À?„:À?jA/// Check the [LiveTextInputStatus] and update [value] if needed.   ÀCtÀCtÀC ÀCWÀCXÀCWÀCW€ğÀCh    ÀDkÀDkÀDx ÀDKÀDLÀDKÀDK€ÁÀD\    ÀE<ÀE<ÀEN ÀEÀEÀEÀEMÀE!   ÀFaÀFbÀFaÀFa}ÀFr  À<GÀ<GŠ™À=ú¬/// A [ValueNotifier] whose [value] indicates whether the current device supports the Live Text
+/// (OCR) function.
+///
+/// See also:
+///  * [LiveText], where the availability of Live Text input can be obtained.
+///  * [LiveTextInputStatus], an enumeration that indicates whether the current device is available
+///                           for Live Text input.
+///
+/// Call [update] to asynchronously update [value] if needed.    À:ŸÀ:ŸXÀ:îL/// The clipboard content can be pasted, such as a String of nonzero length. À:üÀ:ü€æÀ;Û€Ø/// The status of the clipboard is unknown. Since getting clipboard data is
+/// asynchronous (see [Clipboard.getData]), this status often exists while
+/// waiting to receive the clipboard contents for the first time. À;çÀ;ç[À<6L/// The content on the clipboard is not pasteable, such as when it is empty.    À:=À:=‚À:‹H/// An enumeration of the status of the content on the user's clipboard.   ÀG¾ÀG¾=ÀGô3/// This device supports Live Text input currently. ÀH ÀH ÀI€ú/// The status of the Live Text input is unknown. Since getting the Live Text input availability
+/// is asynchronous (see [LiveText.isLiveTextInputAvailable]), this status often exists while
+/// waiting to receive the status value for the first time. ÀIÀIBÀIG7/// The current device doesn't support Live Text input.    ÀFâÀFâ‚pÀG¦€¾/// An enumeration that indicates whether the current device is available for Live Text input.
+///
+/// See also:
+///  * [LiveText], where the availability of Live Text input can be obtained.       	   ÀKÀKÀK#   ÀK0ÀK0ÀK5   ÀKOÀKOÀKV   ÀKjÀKjÀKq   ÀKˆÀKˆ"ÀK¡   ÀK°ÀK°ÀKÆ   ÀKÔÀKÔ1ÀKö   ÀLÀL$ÀL ÀJñÀJòÀJñÀJñ_ÀK    ÀLlÀLlÀL‚ ÀLTÀLUÀLTÀLTAÀLe    ÀL²ÀL²ÀLÈ ÀL™ÀLšÀL™ÀL™BÀLª    ÀLùÀLùÀM ÀLßÀLàÀLßÀLßCÀLğ    ÀMDÀMDÀMZ ÀM&ÀM'ÀM&ÀM&GÀM7    ÀMŒÀMŒÀM¢   ÀM­ÀM­(ÀMÆ ÀMqÀMrÀMqÀMqiÀM‚    ÀMúÀMúÀN   ÀNÀN(ÀN4 ÀMŞÀMßÀMŞÀMŞjÀMï    ÀNqÀNqÀN‡ ÀNLÀNMÀNLÀNLMÀNe    ÀN¾ÀN¾ÀNÔ ÀNÀNÀNÀNCÀN®  ÀJ)ÀJ)„¹ÀJ¸€ˆ/// [TextSelectionControls] that specifically do not manage the toolbar in order
+/// to leave that to [EditableText.contextMenuBuilder].   ®®§®¨®p¬~‚+®pÕ/// Text selection controls that do not show any toolbars or handles.
+///
+/// This is a placeholder, suitable for temporary use during development, but
+/// not practical for production. For example, it provides no way for the user
+/// to interact with selections: no context menus on desktop, no toolbars or
+/// drag handles on mobile, etc. For production, consider using
+/// [materialTextSelectionControls] or creating a custom subclass of
+/// [TextSelectionControls].  „„„…Î6/// The type for a Function that builds a toolbar's container with the given
+/// child.
+///
+/// See also:
+///
+///   * [TextSelectionToolbar.toolbarBuilder], which is of this type.
+///     type.
+///   * [CupertinoTextSelectionToolbar.toolbarBuilder], which is similar, but
+///     for a Cupertino-style toolbar.   €®  package:flutter/cupertino.dart  €ß  package:flutter/material.dart ¯ <€†€¤€¥€Ö%ABo™Áê‚‚;‚<‚Q‚h‚‚¨‚½‚Ú‚òƒƒ+ƒJƒcƒzƒ”ƒµƒÏƒî„	„
+„K„„„Ü„ç„ë„ù„ı…C…Q…Ÿ…Æ†††e†i†º‡‡*‡s‡Ÿ‡¥‡öˆ:ˆVˆWˆcˆ«ˆ­ˆ®ˆô‰‰‰p‰¼‰İ‰áŠŠŠ[Š©Šù‹(‹,‹e‹´ŒŒ9Œ`ŒdŒ´Œş<@¡¥³·'Nƒ‰ÕïõE•á+Eg„£¤õ‘A‘q‘À‘Á‘ï‘õ’4’:’‰’´’º““H“N“˜“Û”””G”€”„”›”µ”Ô”ï••5•Y••º•¿•À•ğ–––i–±–Ä–Ê—— —f—‡—–—¿—ø—ü˜,˜€˜„˜…˜Ğ™™	™Y™_™¦™Ç™Ö™ÿš8š<šmšÂšÆšÇ››/›5›}››¤›ôœAœOœ^œ‡œÀœÄœöh³ÀÆ4Cl¥©ßŸŸ<ŸuŸyŸzŸÄŸÊ  ' 6 _ ˜ œ Ï¡	¡¡¡Z¡`¡®¡¾¡Í¡ö¢/¢3¢g¢¢¢¦¢§¢ã¢é£8£H£N£š£ã£ö¤7¤F¤o¤¨¤¬¤ï¥&¥*¥+¥x¥¥£¥Ä¥Ê¦¦.¦=¦f¦Ÿ¦£¦Ü§§§§§`§d§²¨¨N¨¨Ó¨ğ¨ô©/©T©•©¡©Û©Ü©è©ÿªª8ªSªqª™ª½ªô««>«?«K«a«{««º«Ó«Ú«ş¬¬¬¬_¬w¬{¬}¬~¬Ä¬È­­e­²­ò®7®T®«®¬®î¯¯¯W¯¢¯Â¯ß°+°1°l°…°ª°Å°ã±±9±d±„± ±Á±æ²)²T²‚²Ÿ²ß³³ ³p³Ğ´.´]´‡´½´Õ´ÿµ3µmµ©µÇ¶¶Q¶~¶¶¶î·
+·J·Œ·»·î¸&¸R¸~¸¦¸Ø¹¹0¹h¹”¹Ö¹İ¹á¹âººXº^º«ºì»»» »k»´»û¼ ¼!¼c¼•¼–¼Ø½	½
+½;½<½{½½·½â½ã¾¾¾>¾?¾Z¾[¾¾¾ê¿B¿˜¿™¿Ì¿øÀ @@À @jÀ @°À @ØÀ A:À A>À A?À AlÀ ArÀ AÃÀ AòÀ AøÀ BÀ B?À B_À B„À BªÀ B¸À B¾À BİÀ CÀ CÀ CÀ CMÀ CdÀ CƒÀ C¨À C¬À C­À CéÀ D"À D#À D_À DvÀ D•À D–À DğÀ EÀ E%À E+À E,À ERÀ E`À EfÀ EgÀ E„À EáÀ EíÀ EñÀ EòÀ F@À FgÀ FÄÀ FãÀ G À G8À GPÀ G„À G‹À GÀ G¢À G£À GáÀ HÀ HcÀ H‚À H§À H¾À HåÀ IÀ I:À ICÀ IJÀ INÀ IOÀ IÀ I¿À JÀ J2À JYÀ JpÀ J—À JÆÀ JìÀ JõÀ JüÀ K À KÀ K?À KXÀ KÀ KƒÀ K„À K¿À KÅÀ LÀ LaÀ L±À LúÀ MJÀ MšÀ MËÀ MöÀ NÀ N"À N(À N?À N^À NªÀ NùÀ OJÀ OXÀ O€À O„À O…À O¨À O¾À OèÀ PÀ P3À PYÀ P€À PˆÀ P»À PàÀ QÀ Q+À QQÀ QYÀ QˆÀ Q³À RÀ RGÀ RKÀ RLÀ R~À R„À RÕÀ SÀ S)À SHÀ S—À SçÀ SüÀ T$À T(À T)À TZÀ T°À T±À TòÀ TøÀ UÀ UÀ UaÀ U„À UÇÀ UÈÀ VÀ VRÀ VSÀ V“À VÔÀ VÕÀ WÀ WÀ W$À W*À WqÀ WÒÀ WÓÀ XÀ X3À X4À XpÀ X©À XªÀ XâÀ XõÀ Y#À YDÀ Y§À ZÀ Z3À ZbÀ ZÀ Z¢À Z¦À Z§À ZÉÀ [À [9À [TÀ [™À [ãÀ \3À \{À \ÊÀ ]À ];À ]šÀ ]âÀ ^1À ^pÀ ^ÑÀ ^ÚÀ ^àÀ _(À _,À _-À _MÀ _’À _¼À _ÕÀ `	À `hÀ `°À `ıÀ a:À a–À aŸÀ a¥À aëÀ aïÀ ağÀ bÀ b>À biÀ b˜À bŸÀ bûÀ c)À cRÀ cyÀ c€À cÀ c¨À cıÀ cşÀ d/À dÀ dÌÀ dÓÀ e8À e‡À eÉÀ eãÀ eşÀ fÀ fÀ f`À fÁÀ fÂÀ fìÀ g<À g=À gWÀ gµÀ gêÀ hÀ hAÀ hHÀ hLÀ hMÀ hÀ hÕÀ hûÀ hüÀ iLÀ ixÀ iœÀ iÀ iâÀ içÀ jÀ jÀ jjÀ j²À kÀ kYÀ kªÀ kûÀ lÀ l7À l8À l~À l À l®À l´À lµÀ líÀ lîÀ m?À mÀ m¦À n	À nnÀ n¹À oÀ oUÀ o¥À o°À oôÀ p1À p8À p9À p~À pµÀ pîÀ qÀ qÀ qÀ qDÀ q[À q‚À q¹À qßÀ qèÀ qïÀ qóÀ qôÀ rDÀ rZÀ r`À r¬À rüÀ sHÀ s˜À sªÀ s°À tÀ tOÀ tÀ tïÀ uÀ u!À unÀ u¿À u÷À v-À vgÀ v„À vàÀ w'À w+À w,À wtÀ w–À w¤À wªÀ w«À wùÀ xBÀ x—À x˜À xØÀ xğÀ y:À yAÀ ykÀ y¯À y¼À y½À yäÀ zÀ z:À zAÀ zBÀ zšÀ z›À zÁÀ zæÀ {1À {PÀ {qÀ {À {ÎÀ {ûÀ |À |EÀ |‚À |®À |½À |ÊÀ |ËÀ }À }OÀ }aÀ }kÀ }ÊÀ }şÀ ~0À ~‚À ~¨À ~ÛÀ À >À gÀ rÀ •À ¸À ÙÀ üÀ €"À €OÀ €lÀ €™À €ÖÀ À À À À hÀ £À µÀ ¿À åÀ ‚À ‚;À ‚FÀ ‚ŠÀ ‚»À ‚ÅÀ ‚ËÀ ‚ÌÀ ‚ıÀ ‚şÀ ƒ%À ƒ<À ƒnÀ ƒ¥À ƒËÀ ƒÔÀ ƒÛÀ ƒßÀ ƒàÀ „/À „jÀ „’À „“À „âÀ …À …7À …8À …€À …¢À …°À …¶À …·À …ñÀ …òÀ †CÀ †…À †ªÀ ‡À ‡sÀ ‡ÀÀ ˆÀ ˆ\À ˆ¬À ˆ·À ˆûÀ ‰8À ‰?À ‰@À ‰…À ‰¼À ‰õÀ ŠÀ Š%À Š&À ŠKÀ ŠbÀ Š‰À ŠÀÀ ŠæÀ ŠïÀ ŠöÀ ŠúÀ ŠûÀ ‹EÀ ‹gÀ ‹uÀ ‹{À ‹|À ‹ÊÀ ŒÀ ŒhÀ ŒªÀ ŒÂÀ À À AÀ ‡À ”À »À ÜÀ À À tÀ uÀ ›À ÀÀ À *À KÀ xÀ ¨À ÕÀ òÀ À \À ˆÀ —À ¤À ¥À îÀ ‘)À ‘;À ‘EÀ ‘¤À ‘ØÀ ’
+À ’\À ’‚À ’µÀ ’çÀ “À “AÀ “LÀ “oÀ “’À “³À “ÖÀ “üÀ ”)À ”FÀ ”sÀ ”°À ”ÜÀ ”ëÀ ”øÀ ”ùÀ •BÀ •}À •À •™À •¿À •æÀ –À –"À –fÀ –—À –¡À –§À –¨À –ÏÀ –æÀ —9À —[À —|À —³À —ÙÀ —âÀ —éÀ —êÀ ˜À ˜À ˜ À ˜SÀ ˜oÀ ˜}À ˜ƒÀ ˜£À ˜ÄÀ ™À ™[À ™yÀ ™¤À ™ËÀ ™öÀ š À šÀ šÀ šÀ š8À šaÀ š†À šçÀ šïÀ šõÀ šùÀ šúÀ ›=À ›oÀ ›ŸÀ ›ÁÀ ›ÈÀ ›ÌÀ ›ÍÀ ›ôÀ œÀ œ:À œ_À œeÀ œ‡À œ·À œ½À œ¾À œâÀ À *À 1À 5À 7À 8À ~À ‚À ÍÀ ôÀ À YÀ _À šÀ ¯À ÊÀ åÀ ŸÀ ŸBÀ Ÿ`À ŸÀ Ÿ£À ŸÂÀ ŸöÀ  À  7À  VÀ  vÀ  “À  ¬À  æÀ ¡À ¡À ¡XÀ ¡“À ¡™À ¡¾À ¡áÀ ¢	À ¢/À ¢SÀ ¢‰À ¢«À ¢¼À ¢øÀ £3À £9À £VÀ £À £ÈÀ £÷À ¤À ¤IÀ ¤zÀ ¤¥À ¤ÔÀ ¥ À ¥$À ¥%À ¥]À ¥{À ¥|À ¥ĞÀ ¥éÀ ¥îÀ ¥ïÀ ¦<À ¦À ¦×À §%À §RÀ §œÀ §À §ÈÀ §ÎÀ ¨À ¨%À ¨TÀ ¨À ¨À ¨ÔÀ ©À ©
+À ©SÀ ©hÀ ©†À ©ÂÀ ªÀ ªWÀ ª[À ª\À ª¢À ªÔÀ ªéÀ «&À «'À «jÀ «˜À «À «ëÀ ¬À ¬(À ¬qÀ ¬rÀ ¬³À ­À ­QÀ ­©À ­ÈÀ ­ÎÀ ®À ®aÀ ®„À ®™À ®ÔÀ ¯À ¯AÀ ¯OÀ ¯UÀ ¯qÀ ¯†À ¯ŒÀ ¯À ¯ÎÀ ¯ÿÀ ° À °HÀ °ŠÀ °±À °ıÀ ±À ±(À ±>À ±EÀ ±FÀ ±hÀ ±vÀ ±|À ±}À ±œÀ ±´À ²À ²8À ²?À ²CÀ ²DÀ ²…À ²§À ²­À ²ßÀ ²ôÀ ³À ³QÀ ³–À ³ÒÀ ´À ´À ´À ´À ´=À ´AÀ ´BÀ ´lÀ ´rÀ ´ÁÀ µÀ µ0À µgÀ µŒÀ µšÀ µ À µ¾À µÔÀ µØÀ µÙÀ ¶À ¶À ¶^À ¶dÀ ¶³À ¶éÀ ·À ·.À ·UÀ ·cÀ ·iÀ ·‰À ·ŸÀ ·£À ·¤À ·îÀ ¸@À ¸kÀ ¸lÀ ¸±À ¹À ¹2À ¹3À ¹aÀ ¹fÀ ¹¯À ¹úÀ º'À ºIÀ ºhÀ ºÀ ºÙÀ ºíÀ ºîÀ »À »À »pÀ »”À »šÀ »äÀ ¼À ¼À ¼aÀ ¼¡À ¼¢À ¼áÀ ½À ½VÀ ½¦À ½ÂÀ ½èÀ ½öÀ ½üÀ ¾#À ¾CÀ ¾QÀ ¾WÀ ¾À ¾ÈÀ ¾ÌÀ ¾ÍÀ ¿À ¿^À ¿®À ¿ÊÀ ¿ğÀ ¿şÀ ÀÀ À$À À2À À8À À‹À ÀŞÀ ÁÀ Á@À ÁˆÀ ÁµÀ ÁåÀ ÂÀ ÂEÀ ÂaÀ ÂjÀ ÂœÀ Â¢À ÂÎÀ ÂÒÀ ÂÓÀ Ã"À ÃdÀ ÃeÀ Ã·À ÃÆÀ ÄÀ ÄÀ Ä>À ÄbÀ Ä²À ÅÀ ÅÀ Å,À Å2À ÅZÀ ÅzÀ ÅˆÀ ÅÀ Å·À Å»À Å¼À ÅäÀ ÅêÀ Æ9À ÆxÀ Æ¢À Æ×À ÆúÀ ÇÀ ÇÀ Ç*À Ç@À ÇDÀ ÇEÀ ÇqÀ ÇwÀ ÇÆÀ ÇÌÀ ÈÀ ÈMÀ ÈhÀ ÈÀ È³À ÈÁÀ ÈÇÀ ÈåÀ ÈûÀ ÈÿÀ É À ÉJÀ É˜À ÉÁÀ ÉÂÀ ÊÀ ÊYÀ Ê~À ÊÀ Ê«À Ê°À ÊùÀ ËFÀ ËqÀ Ë‘À Ë²À ËèÀ Ì#À Ì7À Ì8À ÌaÀ ÌgÀ Ì¶À ÌÚÀ ÌàÀ Í(À ÍZÀ Í[À Í¡À ÍßÀ ÍàÀ ÎÀ Î@À ÎÀ ÎàÀ ÎüÀ Ï À Ï.À Ï4À ÏYÀ ÏwÀ Ï…À Ï‹À ÏÏÀ ÏøÀ ÏüÀ ÏıÀ Ğ<À ĞŒÀ ĞÜÀ ĞøÀ ÑÀ Ñ*À Ñ0À ÑNÀ Ñ\À ÑbÀ ÑµÀ ÒÀ ÒGÀ ÒhÀ Ò®À ÒÛÀ ÓÀ Ó9À ÓkÀ Ó‡À ÓÀ ÓÀÀ ÓÆÀ ÓğÀ ÓôÀ ÓõÀ ÔBÀ Ô‚À ÔƒÀ ÔÓÀ ÔâÀ ÕÀ ÕÀ ÕVÀ ÕxÀ ÕÈÀ ÖÀ Ö4À ÖBÀ ÖHÀ ÖnÀ ÖŒÀ ÖšÀ Ö À ÖÇÀ ÖËÀ ÖÌÀ ÖòÀ ÖøÀ ×DÀ ×hÀ ×nÀ ×¨À ××À ×ØÀ ØÀ ØaÀ Ø‘À ØÌÀ ØÿÀ ÙÀ ÙSÀ Ù|À Ù£À ÙĞÀ Ù÷À ÚÀ Ú?À ÚdÀ Ú‹À ÚÀ Ú¨À Ú°À Ú¶À Ú×À ÚÛÀ ÚÜÀ Û&À ÛHÀ ÛIÀ ÛšÀ Û§À ÛËÀ ÛÌÀ ÜÀ ÜCÀ ÜkÀ ÜlÀ Ü¹À ÜáÀ İÀ İÀ İMÀ İ~À İ“À İÅÀ İÆÀ ŞÀ ŞSÀ ŞeÀ ŞzÀ Ş‰À Ş²À ŞëÀ ŞïÀ ß!À ß"À ß`À ßfÀ ß«À ß÷À àAÀ à`À àfÀ à±À àÿÀ á0À á6À á~À á„À á”À ášÀ âÀ â/À â0À â{À âÉÀ âÏÀ ãÀ ãbÀ ã¥À ãôÀ ä%À ätÀ äÁÀ äóÀ åÀ åXÀ åmÀ åœÀ åÀ åíÀ æÀ æÀ æVÀ æ†À æ¸À æ¹À çÀ ç*À ç0À ç~À ç¬À ç²À èÀ èÀ è+À èsÀ è¬À è°À èãÀ èÿÀ é&À éKÀ éYÀ é_À é}À é“À é—À é˜À éèÀ ê,À ê-À êzÀ ê²À êèÀ êéÀ ëÀ ëÀ ë À ëfÀ ë¶À ë·À ìÀ ìÀ ìMÀ ì–À ì«À ìÂÀ ìŞÀ ììÀ ìòÀ ìóÀ í À í/À íHÀ írÀ íyÀ ízÀ í¼À íÑÀ íìÀ íóÀ íôÀ îÀ î À îJÀ îŒÀ î—À î À î¹À îãÀ ï#À ï.À ï7À ï>À ï…À ï‰À ïŠÀ ïÉÀ ğÀ ğÀ ğ/À ğKÀ ğkÀ ğŒÀ ğªÀ ğÉÀ ğàÀ ğæÀ ğêÀ ğëÀ ñ*À ñpÀ ñ…À ñÖÀ ñüÀ òÀ ò*À ò2À òiÀ ò{À ò‘À ò¬À òØÀ òóÀ óÀ óÀ óÀ ó#À ó1À ó7À ó8À óxÀ ó™À ó±À óäÀ ôÀ ô3À ôZÀ ô“À ôÁÀ ôÌÀ ôÕÀ ôÜÀ ôàÀ ôáÀ õ/À õVÀ õ¹À õÔÀ õâÀ õèÀ õéÀ ö)À öPÀ öhÀ ö›À öÄÀ öëÀ ÷$À ÷GÀ ÷RÀ ÷[À ÷bÀ ÷fÀ ÷gÀ ÷‡À ÷ˆÀ ÷ÍÀ ÷çÀ øÀ ø%À ø+À øvÀ ø¯À ù	À ù&À ù6À ù>À ù\À ù§À ùÈÀ ùòÀ úÀ ú>À úlÀ úŸÀ úÚÀ ûÀ ûÀ ûVÀ ûcÀ ûÀ û«À ûÓÀ ûÛÀ ûıÀ ü)À üZÀ ü“À üÊÀ üÒÀ üØÀ üÜÀ üİÀ ıÀ ı[À ıpÀ ı€À ı¡À ı´À ıĞÀ ıúÀ ş*À ş?À şEÀ şIÀ şJÀ ş‰À ş¶À ş¼À şéÀ şşÀ ÿÀ ÿ:À ÿeÀ ÿÀ ÿÀ ÿ•À ÿ­À ÿÆÀ ÿÛÀ ÿßÀ ÿàÀ À MÀ bÀ uÀ £À ¯À ÍÀ ÑÀ ÒÀÀÀkÀÀëÀ6ÀNÀvÀƒÀ«ÀËÀúÀ4ÀuÀ¸ÀõÀ#ÀLÀ}À«À´ÀºÀĞÀñÀ:ÀAÀEÀFÀwÀÀİÀÀ]ÀÀÄÀêÀCÀÀ·ÀÄÀìÀ
+À7ÀqÀ°ÀñÀ	,À	ZÀ	À	°À	ŞÀ	çÀ	íÀ
+À
+$À
+mÀ
+tÀ
+xÀ
+yÀ
+«À
+ÚÀ
+ÿÀ%À+À7ÀXÀŸÀ¦À§ÀìÀíÀÀDÀŒÀ“À”À±ÀÀÀkÀ•À¹ÀÛÀ1À2ÀOÀ[À—ÀÔÀÛÀÜÀÀ#ÀFÀlÀ‚À¬ÀŞÀóÀÀ-ÀCÀcÀƒÀ À½ÀÊÀÕÀŞÀåÀéÀêÀ-ÀzÀ™ÀŸÀîÀDÀRÀXÀšÀ¯ÀåÀÀ(À.À/ÀYÀ]À_À`À¬ÀûÀAÀuÀÂÀéÀ!ÀDÀYÀvÀÀ©À¯À°ÀÆÀİÀúÀ%À&À2À†ÀˆÀ‰ÀÕÀÿÀ'À]À^ÀjÀÀ–À—ÀôÀõÀÀUÀYÀZÀfÀ£ÀÉÀşÀÀÀWÀxÀ·À»À¼ÀÈÀÛÀÀ8ÀMÀQÀRÀwÀ£ÀÀÀÍÀêÀğÀôÀõÀÀ(À>À_À€ÀŸÀÙÀúÀÀIÀoÀ–À»ÀŞÀíÀúÀÀÀÀÀÀÀ\À“À³ÀÕÀíÀÀ2ÀWÀ}À ÀÅÀÚÀÀ7À=À>ÀaÀÀÔÀ À ZÀ ‹À ¶À ÚÀ! À!-À!.À!:À!ŒÀ!À!À!ÙÀ"À"+À"aÀ"bÀ"nÀ"ƒÀ"šÀ"›À"øÀ"ùÀ#À#WÀ#[À#\À#€À#¬À#ÉÀ#ÖÀ#óÀ#ùÀ#ıÀ#şÀ$FÀ$YÀ$_À$®À$ûÀ%&À%xÀ%ÑÀ&À&À&À&+À&gÀ&À&ÑÀ&ñÀ'/À'3À'4À'@À'SÀ'”À'¯À'ÄÀ'ÈÀ'ÉÀ'ÕÀ'üÀ(QÀ(RÀ(ŸÀ(ÜÀ)4À);À)fÀ)©À)îÀ*1À*vÀ*}À*~À*ÈÀ*ÛÀ*ıÀ+À+À+SÀ+¦À+ÂÀ+òÀ,.À,cÀ,dÀ,ŒÀ,°À,õÀ-6À-UÀ-rÀ-À-¦À-ÎÀ-øÀ.À.:À.aÀ.–À.ĞÀ/2À/`À/†À/ÖÀ0À0@À0pÀ0¡À0¸À0ÍÀ1À1À1cÀ1¬À1ôÀ2À2YÀ2ŸÀ2àÀ2õÀ3À3À37À3aÀ3‡À3«À3ÓÀ3ıÀ4À4MÀ4hÀ4‡À4µÀ4çÀ4úÀ5À5À5'À52À5;À5BÀ5FÀ5HÀ5IÀ5À5“À5ÙÀ6À6RÀ6œÀ6êÀ75À7[À7_À7mÀ7qÀ7ÁÀ8À8"À8_À8•À8îÀ9"À9#À9aÀ9À9€À9ºÀ9×À9ÙÀ9ÚÀ:!À:%À:kÀ:¼À;À;TÀ;¡À;¼À;ÀÀ<À<>À<BÀ<À<ÑÀ=À=lÀ=ŠÀ=À=œÀ= À=íÀ>À>\À>šÀ>ÆÀ>ıÀ?>À??À?‚À?ˆÀ?ØÀ@(À@dÀ@jÀ@®À@ÄÀ@ÑÀAÀAÀA_ÀAzÀA¾ÀAãÀBÀB%ÀBYÀB|ÀBÀB¾ÀBáÀBçÀBëÀBìÀC=ÀClÀCÀCÀC£ÀC¤ÀCÉÀCìÀDÀD1ÀDTÀDuÀD–ÀD¹ÀD¿ÀDÃÀDÄÀE	ÀE6ÀEwÀE£ÀE·ÀE½ÀE¾ÀFÀF<ÀFCÀFDÀF‰ÀFÇÀFËÀFÌÀGÀGPÀGmÀGÀG‡ÀGˆÀGáÀGåÀGæÀH+ÀHjÀH‡ÀH›ÀH¡ÀH¢ÀHıÀIÀIÀI:ÀI?ÀIÀIÕÀIÚÀJ)ÀJSÀJXÀJgÀJlÀJºÀJÍÀJæÀJùÀKÀK>ÀKEÀKÀK€ÀKÔÀL$ÀLBÀLÀLÁÀLıÀMMÀMxÀMÀM€ÀM­ÀMõÀNÀN	ÀNÀNÀNFÀNKÀN~ÀNƒÀN’ÀN—ÀNæÀNşÀODÀO~ÀOÀOÓÀPÀPsÀPtÀP¡ÀPéÀPöÀPıÀQÀQÀQ/ÀQ5ÀQ„ÀQĞÀR#ÀRqÀR²ÀRøÀS#ÀS$ÀSQÀSWÀS¦ÀSóÀTDÀToÀTµÀTàÀTáÀU.ÀUTÀUaÀU±ÀU²ÀUüÀV,ÀV9ÀV}ÀV~ÀVÎÀVşÀWÀW%ÀW…ÀW†ÀWÖÀXÀX2ÀX3ÀXwÀX¦ÀXÍÀXÎÀYÀYHÀYIÀYhÀYÅÀYÔÀZÀZhÀZlÀZmÀZ•ÀZòÀ[À[IÀ[tÀ[xÀ[yÀ[ÆÀ\À\>À\dÀ\eÀ\¹À]À]À]]À]¬À]çÀ^À^À^XÀ^^À^nÀ^tÀ^ÁÀ^ÔÀ^áÀ^üÀ_MÀ_¦À_¸À_¼À_½À_ÿÀ`À`À`À`hÀ`{À`ˆÀ`£À`ÀÀ`ÄÀ`ÅÀaÀaÀaXÀa³Àa¹ÀaÉÀaÏÀb Àb-Àb\Àb‚ÀbÀb–Àb—ÀbëÀc@Àc•ÀcëÀd>Àd{ÀdÕÀe$ÀewÀeÀeéÀfÀflÀf´ÀfìÀgÀgkÀgªÀg«ÀhÀh-ÀhRÀh›ÀhÀÀhãÀiÀiTÀi|ÀiÚÀiòÀiÿÀjÀj`ÀjÀjàÀkÀk!Àk1Àk=ÀkGÀkjÀk‰ÀkÈÀk×ÀkøÀlÀlmÀlŒÀl¯ÀlöÀmÀmEÀm£ÀmµÀm¿ÀnÀn]Àn¨ÀnÅÀoÀo/ÀoRÀovÀo™ÀoèÀoúÀpÀpMÀpSÀpWÀpXÀpœÀp¢ÀpìÀqÀqÀqUÀq[ÀqkÀqqÀqÀÀqÓÀqàÀrÀr>ÀrfÀrŒÀršÀr ÀrÇÀrëÀsÀs!ÀsAÀsEÀsFÀsˆÀsÀsßÀtÀtÀtKÀtQÀtaÀtgÀt´ÀtÇÀtÔÀuÀu0ÀuWÀu{ÀuªÀu±Àu×ÀuùÀuÿÀvÀvÀvRÀvzÀv€Àv™Àv¦ÀvÑÀvÒÀwÀwÀw\ÀwbÀwrÀwxÀw¿ÀwÒÀx ÀxlÀxÀxŒÀx¡ÀxÛÀxßÀxàÀy Ày&ÀyfÀylÀy|Ày‚ÀyÈÀyàÀyíÀzÀzDÀzjÀzxÀz~ÀzÔÀ{ À{%À{nÀ{“À{´À{ÕÀ{øÀ|À|GÀ|jÀ|“À|¶À}À}À}!À}jÀ}£À}ÆÀ}ïÀ~À~aÀ~sÀ~}À~ÆÀ~åÀÀUÀzÀÁÀÖÀ€À€nÀ€€À€ŠÀ€ªÀ€ÒÀ€ıÀ&ÀWÀ­ÀîÀ‚BÀ‚~À‚ËÀ‚óÀƒÀƒEÀƒ´À„#À„hÀ„wÀ„ïÀ…À…*À…–À†À†vÀ†êÀ‡À‡À‡•ÀˆÀˆ’ÀˆÆÀ‰À‰mÀ‰“À‰¢À‰ıÀŠ/ÀŠŠÀŠ‹ÀŠ¼À‹À‹YÀ‹šÀ‹±À‹äÀ‹ôÀŒ?ÀŒzÀŒÁÀŒúÀ'À]ÀˆÀ¹ÀÎÀÀoÀœÀÊÀıÀÀEÀUÀcÀmÀsÀ—À›ÀœÀàÀæÀ.À4ÀDÀJÀ”À¬À¹ÀÖÀ‘À‘À‘À‘\À‘bÀ‘±À‘ÃÀ‘ÉÀ‘ÙÀ‘ßÀ’,À’DÀ’QÀ’À’´À’ÂÀ’ÈÀ’íÀ“À“-À“UÀ“…À“ÒÀ” À”MÀ”{À”´À”ÀÀ”ÑÀ”üÀ•&À•ZÀ•gÀ•À•ÄÀ•öÀ–À–WÀ–sÀ–¿À—À—À—+À—LÀ—YÀ—“À—À—ÀÀ—ãÀ˜À˜'À˜rÀ˜À˜ÕÀ˜ßÀ˜åÀ˜æÀ™'À™(À™eÀ™“À™—À™˜À™äÀ™êÀš8ÀšTÀšZÀšjÀšpÀš¹ÀšÚÀšçÀ›.À›TÀ›bÀ›hÀ›²À›êÀœ9Àœ‰ÀœÊÀœøÀÀQÀŸÀ¦ÀËÀêÀÀSÀ€À’À»ÀæÀŸÀŸ)ÀŸQÀŸ…ÀŸ’ÀŸ£ÀŸÎÀŸøÀ ,À 9À bÀ ˜À ËÀ ùÀ¡À¡@À¡JÀ¡mÀ¡À¡±À¡ÔÀ¡ÿÀ¢À¢tÀ¢šÀ¢ÌÀ¢×À¢İÀ¢ŞÀ£À£#À£$À£iÀ£oÀ£ À£¦À£¶À£¼À¤À¤À¤,À¤eÀ¤ˆÀ¤®À¤ĞÀ¤ÖÀ¤ÚÀ¤ÛÀ¥#À¥)À¥xÀ¥~À¥À¥”À¥áÀ¥øÀ¦À¦&À¦IÀ¦MÀ¦NÀ¦À¦•À¦ÛÀ¦èÀ§À§(À§6À§<À§aÀ§€À§¡À§íÀ¨4À¨>À¨hÀ¨À¨´À¨¾À¨áÀ©À©%À©HÀ©pÀ©»À©ÅÀ©ëÀ©ñÀ©õÀ©öÀª;ÀªAÀªQÀªWÀª§ÀªºÀªûÀ«À«<À«À«åÀ¬:À¬À¬ãÀ­ À­ƒÀ­«À­ÍÀ­íÀ® À®RÀ®VÀ®WÀ®™À®ŸÀ®êÀ¯!À¯'À¯7À¯=À¯ŠÀ¯À¯ªÀ¯ßÀ°À°MÀ°uÀ°™À°¡À°§À°«À°¬À°ÓÀ°şÀ±)À±MÀ±oÀ±‘À±ÈÀ±íÀ²,À²QÀ²§À²İÀ²ãÀ²çÀ²èÀ³9À³PÀ³´À´À´wÀ´{À´|À´ÈÀ´ßÀµ>Àµ‚ÀµŞÀµâÀµãÀ¶1À¶zÀ¶ÌÀ¶ìÀ·=À·kÀ·À·°À·õÀ¸À¸6À¸CÀ¸NÀ¸bÀ¸£À¸ÖÀ¹À¹À¹	À¹VÀ¹vÀ¹{À¹ÊÀ¹äÀ¹éÀº2ÀºjÀºÀº´ÀºÎÀºŞÀ» À»À»WÀ»¤À»ÓÀ»êÀ¼À¼UÀ¼iÀ¼À¼íÀ¼îÀ½&À½vÀ½ÇÀ½ÈÀ½õÀ¾<À¾IÀ¾PÀ¾TÀ¾UÀ¾—À¾À¾ÉÀ¿À¿@À¿FÀ¿VÀ¿\À¿©À¿¼À¿ÉÀ¿şÀÀ$ÀÀ2ÀÀ8ÀÀ`ÀÀ™ÀÀ¦ÀÀÍÀÀòÀÁÀÁ8ÀÁ[ÀÁ€ÀÁäÀÂÀÂfÀÂnÀÂtÀÂšÀÂ¼ÀÂÂÀÂÆÀÂÇÀÃÀÃÀÃYÀÃ_ÀÃoÀÃuÀÃÂÀÃÚÀÃçÀÄ"ÀÄHÀÄVÀÄ\ÀÄÀÄ°ÀÅÀÅLÀÅMÀÅÀÅ¯ÀÅìÀÅíÀÆ:ÀÆaÀÆmÀÆzÀÆ»ÀÆÉÀÆÏÀÆĞÀÇ4ÀÇ[ÀÇ|ÀÇŸÀÇïÀÈÀÈ9ÀÈ\ÀÈÀÈÑÀÈÙÀÈæÀÉÀÉ.ÀÉPÀÉzÀÉ§ÀÉÖÀÊÀÊ7ÀÊHÀÊsÀÊ¦ÀÊĞÀÊüÀËÀËÀËDÀËiÀË‹ÀËµÀËâÀÌÀÌ?ÀÌrÀÌƒÀÌ®ÀÌáÀÍÀÍ7ÀÍ~ÀÍÀÀÍíÀÎÀÎNÀÎƒÀÎ–ÀÎãÀÎóÀÏ
+ÀÏÀÏ9ÀÏ\ÀÏÀÏ¬ÀÏÖÀĞÀĞÀĞÀĞ ÀĞ$ÀĞ%ÀĞmÀĞsÀĞÁÀĞØÀĞŞÀĞîÀĞôÀÑBÀÑ{ÀÑˆÀÑÅÀÑëÀÑùÀÑÿÀÒ ÀÒÀÒhÀÒ¢ÀÒóÀÓEÀÓˆÀÓ¸ÀÓÃÀÔÀÔeÀÔnÀÔÎÀÔÏÀÔíÀÕ<ÀÕeÀÕtÀÕƒÀÕ®ÀÕûÀÖ!ÀÖNÀÖYÀÖZÀÖzÀÖ£ÀÖÔÀÖüÀ×&À×vÀ×À×ÉÀ×ŞÀ×òÀ×üÀØÀØÀØ-ÀØ|ÀØ¥ÀØ´ÀØÃÀØìÀÙÀÙ:ÀÙ]ÀÙÀÙ­ÀÙÜÀÚÀÚbÀÚÀÚÅÀÚØÀÛÀÛ:ÀÛfÀÛ”ÀÛ­ÀÜ ÀÜ>ÀÜUÀÜcÀÜwÀÜœÀÜÄÀİÀİ?ÀİpÀİÀİ¦ÀİËÀİøÀŞIÀŞsÀŞ¤ÀŞ³ÀŞ½ÀŞÅÀŞÆÀŞíÀßÀßkÀßÀßªÀßãÀàÀà/Àà\Àà’ÀàåÀáÀáDÀáUÀá€Àá³ÀáİÀâ	Àâ Àâ5ÀâAÀâSÀâxÀâÀâïÀãRÀãšÀã¼ÀãæÀäÀä>ÀäqÀä§ÀäúÀå&ÀåYÀåjÀå”ÀåÀÀåíÀæÀæNÀæƒÀæ–ÀæêÀæúÀçÀç&Àç2ÀçDÀçgÀçŠÀç¯ÀçáÀè0ÀèXÀè‡Àè”ÀèœÀè¢Àè£ÀèÏÀéÀéEÀé˜ÀéÀéŸÀéëÀéıÀêJÀêªÀêÚÀë'ÀëbÀë ÀëßÀì0Àì_ÀìÀì³ÀìîÀíÀí(Àí3ÀíWÀí`Àí~Àí¾ÀîÀî0Àî`Àî„Àî½ÀîêÀî÷ÀïÀï&Àï/Àï<ÀïˆÀïÀï’Àï“ÀïØÀïŞÀğ!Àğ;ÀğAÀğQÀğWÀğ§ÀğºÀğÇÀğşÀñ%ÀñrÀñÀñ®Àñ¿ÀñáÀñçÀñèÀòÀò%Àò+Àò,ÀòWÀò[Àò\Àò¨ÀòÈÀòÎÀóÀóPÀó•ÀóóÀôÀô,ÀôTÀô|Àô˜ÀôèÀõ4ÀõZÀõˆÀõ¬ÀõØÀõôÀö&ÀöbÀöÀöÄÀöìÀ÷À÷FÀ÷zÀ÷¨À÷ÜÀ÷öÀø
+ÀøÀøÀøÀøÀøjÀønÀø¹ÀùÀùWÀùlÀùpÀù~Àù‚ÀùÎÀúÀú+ÀúgÀú–ÀúœÀúæÀûÀûÀû6ÀûPÀûdÀû€ÀûšÀû³ÀûĞÀûèÀüÀüÀü7Àü[ÀüxÀü˜Àü²ÀüÌÀüëÀıÀı(ÀıPÀıcÀı|Àı‚ÀıƒÀıèÀş-ÀşIÀş^Àş…Àş†ÀşëÀÿ4Àÿ‚ÀÿÍÀÿòÀ À .À /À yÀ ÉÀ şÀ-À.À{ÀÇÀÀÀTÀqÀ¨À©ÀçÀÀÀWÀ‹ÀŒÀİÀğÀöÀ=À‹ÀäÀÀÀeÀ²ÀæÀÀÀlÀ›À¡ÀîÀÀ7À8À|ÀÃÀÀ>À?À†ÀÍÀÎÀ	À	MÀ	NÀ	–À	ÕÀ	ÖÀ
+$À
+eÀ
+šÀ
+›À
+éÀ+À`ÀaÀ›ÀÖÀ×ÀÀMÀNÀ’ÀÉÀÊÀÀ"ÀpÀ”À•À×ÀİÀÀ7À8ÀWÀmÀnÀzÀÉÀËÀÌÀ#ÀsÀÅÀÀ5À:ÀŒÀ ÀŞÀÀ&ÀIÀjÀ¸À	ÀVÀ¦ÀòÀ$ÀvÀ•À¶ÀÀUÀ¦À¸ÀŞÀÀPÀŸÀïÀ;ÀmÀ¨À®À²À³ÀÓÀ÷ÀûÀüÀÀ@ÀDÀEÀ–À¼ÀğÀÀbÀµÀÀ2À€À´ÀºÀ»À	À=ÀCÀGÀHÀxÀÆÀñÀÀ@À`ÀfÀjÀkÀ‡À­À±À²ÀéÀÀÀÀWÀˆÀŒÀÀÀÀîÀòÀóÀ*ÀWÀ[À\À‘À¼ÀÀÀÁÀÿÀ/À3À4À|À±ÀµÀ¶ÀğÀÀ"À#ÀEÀoÀsÀtÀ€À§ÀàÀáÀ BÀ vÀ À ¯À âÀ!À!'À!.À!/À!^À!’À!¿À!ïÀ"À"hÀ"–À"¶À#À#À#GÀ#^À#™À#ŞÀ$À$SÀ$bÀ$oÀ$uÀ$vÀ$¥À$ÕÀ%À%)À%NÀ%sÀ%”À%ĞÀ&+À&zÀ&½À&ØÀ'2À'UÀ'–À'íÀ(*À(gÀ(˜À(ÍÀ)À)5À)bÀ)•À)¨À)¹À)ÜÀ)ÿÀ*$À*UÀ*¥À*éÀ+!À+<À+–À+¹À+úÀ,7À,tÀ,¥À,ÚÀ-À-BÀ-oÀ-¢À-µÀ-ÆÀ-ÎÀ-ÔÀ-ÕÀ.#À.QÀ.À.ßÀ/À/+À/„À/ØÀ/çÀ/ôÀ/úÀ/ûÀ0À04À0VÀ0wÀ0’À0™À0À0ŸÀ0 À0îÀ1À1À1ZÀ1À1éÀ2LÀ2xÀ2ÕÀ2ÖÀ2ğÀ2ñÀ3+À3KÀ3`À3nÀ3tÀ3uÀ3À3šÀ3ËÀ3ìÀ4À4)À4IÀ4aÀ4†À4ÚÀ4åÀ4îÀ58À5tÀ5‹À5›À5£À5ÊÀ5ØÀ5ŞÀ6À64À6\À6]À6rÀ6€À6†À6À6¢À6£À6¯À6ÛÀ6ôÀ7%À7+À7WÀ7gÀ7mÀ7À7’À7“À7ŸÀ7ÎÀ7òÀ8À8MÀ8SÀ8WÀ8XÀ8dÀ8¡À8¶À8ÜÀ8îÀ9À9<À9aÀ9†À9 À9¯À9µÀ9¹À9ºÀ9ÆÀ9ÙÀ:À:!À:6À::À:<À:=À:†À:À:ìÀ:ùÀ:úÀ;HÀ;•À;ÙÀ;äÀ;åÀ<4À<DÀ<FÀ<GÀ<§À<»À<¿À<ÍÀ=À=À=²À=¶À=ôÀ>AÀ>cÀ>À>çÀ>ûÀ>üÀ?À?À?[À?{À?À?À?¤À?¥À?ÌÀ?ÖÀ@ À@AÀ@aÀ@~À@À@¶À@ÛÀA6ÀAAÀAJÀA”ÀAĞÀBÀBÀB'ÀBRÀB`ÀBfÀBgÀB©ÀBÏÀB÷ÀBøÀC$ÀC2ÀC8ÀCPÀCTÀCUÀCaÀCÀC¦ÀC×ÀCİÀDÀDÀD#ÀDDÀDHÀDIÀDUÀD„ÀD¨ÀDÏÀEÀE	ÀEÀEÀEÀEWÀElÀE’ÀE¤ÀEËÀEòÀFÀF<ÀFTÀFZÀF^ÀF_ÀFkÀF~ÀF°ÀFÆÀFÛÀFßÀFáÀFâÀGAÀGEÀGSÀG¡ÀG¼ÀGòÀGıÀGşÀHaÀHÁÀHÿÀI
+ÀIÀIEÀIQÀISÀITÀI¢ÀIóÀJ)ÀJzÀJ²ÀJïÀJûÀKÀK,ÀKKÀKfÀK„ÀK¬ÀKĞÀLÀL1ÀLQÀLRÀL^ÀL–ÀL—ÀL£ÀLÜÀLİÀLéÀM#ÀM$ÀM0ÀMnÀMoÀM{ÀMÛÀMÜÀMèÀNIÀNJÀNVÀNšÀN›ÀN§ÀNáÀNã   ToolbarItemsParentDataTextSelectionControlsEmptyTextSelectionControlsemptyTextSelectionControlsTextSelectionOverlaySelectionOverlay_SelectionToolbarWrapper_SelectionToolbarWrapperState_SelectionHandleOverlay_SelectionHandleOverlayState+TextSelectionGestureDetectorBuilderDelegate#TextSelectionGestureDetectorBuilderTextSelectionGestureDetector"_TextSelectionGestureDetectorStateClipboardStatusNotifierClipboardStatusLiveTextInputStatusNotifierLiveTextInputStatusTextSelectionHandleControls(flutter.widgets.SelectionOverlay.context€·The context in which the selection UI should appear.
+
+This context must have an [Overlay] as an ancestor because this object
+will display the text selection handles in that [Overlay].1flutter.widgets.SelectionOverlay.toolbarIsVisiblemWhether the toolbar is currently visible.
+
+Includes both the text selection toolbar and the spell check menu.3flutter.widgets.SelectionOverlay.magnifierIsVisible+Whether the magnifier is currently visible.0flutter.widgets.SelectionOverlay.magnifierExists€‘Whether the magnifier currently exists.
+
+This differs from [magnifierIsVisible] in that the magnifier may exist
+in the overlay, but not be shown..flutter.widgets.SelectionOverlay.showMagnifier¡Shows the magnifier, and hides the toolbar if it was showing when [showMagnifier]
+was called. This is safe to call on platforms not mobile, since
+a magnifierBuilder will not be provided, or the magnifierBuilder will return null
+on platforms not mobile.
+
+This is NOT the source of truth for if the magnifier is up or not,
+since magnifiers may hide themselves. If this info is needed, check
+[MagnifierController.shown]..flutter.widgets.SelectionOverlay.hideMagnifierHHide the current magnifier.
+
+This does nothing if there is no magnifier.2flutter.widgets.SelectionOverlay.selectionControls*Builds text selection handles and toolbar.2flutter.widgets.SelectionOverlay.selectionDelegateMThe delegate for manipulating the current selection in the owning
+text field.8flutter.widgets.SelectionOverlay.onSelectionHandleTapped‚<A callback that's optionally invoked when a selection handle is tapped.
+
+The [TextSelectionControls.buildHandle] implementation the text field
+uses decides where the handle's tap "hotspot" is, or whether the
+selection handle supports tap gestures at all. For instance,
+[MaterialTextSelectionControls] calls [onSelectionHandleTapped] when the
+selection handle's "knob" is tapped, while
+[CupertinoTextSelectionControls] builds a handle that's not sufficiently
+large for tapping (as it's not meant to be tapped) so it does not call
+[onSelectionHandleTapped] even when tapped.,flutter.widgets.SelectionOverlay.showHandlesBBuilds the handles by inserting them into the [context]'s overlay.,flutter.widgets.SelectionOverlay.hideHandles3Destroys the handles by removing them from overlay.,flutter.widgets.SelectionOverlay.showToolbar?Shows the toolbar by inserting it into the [context]'s overlay.%flutter.widgets.SelectionOverlay.hide?Hides the entire overlay including the toolbar and the handles.,flutter.widgets.SelectionOverlay.hideToolbarNHides the toolbar part of the overlay.
+
+To hide the whole overlay, see [hide].(flutter.widgets.SelectionOverlay.dispose+Disposes this object and release resources.0flutter.widgets.SelectionOverlay.updateMagnifier>Update the current magnifier with new selection data, so the magnifier
+can respond accordingly.
+
+If the magnifier is not shown, this still updates the magnifier position
+because the magnifier may have hidden itself and is looking for a cue to reshow
+itself.
+
+If there is no magnifier in the overlay, this does nothing.Rflutter.gestures.selectionrecognizers.TextSelectionGestureDetector.onTapTrackStartTCallback used to indicate that a tap tracking has started upon
+a [PointerDownEvent].Rflutter.gestures.selectionrecognizers.TextSelectionGestureDetector.onTapTrackReset€îCallback used to indicate that a tap tracking has been reset which
+happens on the next [PointerDownEvent] after the timer between two taps
+elapses, the recognizer loses the arena, the gesture is cancelled or
+the recognizer is disposed of. ˆğ

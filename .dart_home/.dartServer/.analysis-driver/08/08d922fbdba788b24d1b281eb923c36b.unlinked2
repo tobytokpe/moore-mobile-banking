@@ -1,0 +1,211 @@
+€¹multiLineBlockkeyValuedoubleQuotedValuesingleQuotedValuebackQuotedValueunquotedValue_vchar_spaceOrTab_nonDelimiterVchar
+httpHeadersuccesswarningfailkilled
+exitStatustimingLabelPartsendTimeOverridetoStringkFrontendServerStarterPathkExtraFrontEndOptionskExtraGenSnapshotOptionskEnableExperimentkFileSystemRootkFileSystemSchemekSplitDebugInfoOptionkDartObfuscationOptionkDartDefinesOptionkDartDefineFromFileOptionkWebDefinesOptionkPerformanceMeasurementFilekDeviceUserkDeviceTimeoutkDeviceConnectionkAnalyzeSizekCodeSizeDirectorykAndroidGradleDaemonkDeferredComponentskAndroidProjectArgskAndroidGradleProjectCacheDir%kAndroidSkipBuildDependencyValidationkInitializeFromDill!kAssumeInitializeFromDillUpToDatekNativeAssetsYamlFilekFatalWarningskUseApplicationBinarykWebBrowserFlagkWebResourcesCdnFlagkWebWasmFlagkWebExperimentalHotReloadkEnableImpellersdkprojecttoolscurrentvmServicePortOptionkDevToolsServerAddresskEnableDevToolsipv6FlagflutterVersionDefineflutterChannelDefineflutterGitUrlDefineflutterFrameworkRevisionDefineflutterEngineRevisionDefineflutterDartVersionDefineflutterVersionDartDefines	argParser
+_argParserrunner_requiresPubspecYaml_usesTargetOption_usesPubOption_usesPortOption_usesIpv6Flag_usesFatalWarningsdeprecationBehaviorshouldRunPuboutputMachineFormatshouldUpdateCache
+deprecatedprocessInforefreshWirelessDeviceshidden_excludeDebug_excludeRelease	analyticsrequiresPubspecYamlusesWebOptionsusesTargetOptionusesFatalWarningsOption
+targetFilehasTerminalpackagesPathusingCISystemdebugLogsDirectoryPathfileSystemSchemefileSystemRootsusesPubOptionusesFilesystemOptionsusesPortOptionsusesOutputDiraddDevToolsOptionsaddDdsOptions	enableDds_hostVmServicePortProvided_tryParseHostVmservicePortddsPortdevToolsServerAddresshostVmservicePortdeviceVmservicePortaddPublishPortdisablePortPublicationusesIpv6Flagipv6usesBuildNumberOptionusesBuildNameOptionusesDartDefineOptionusesWebDefineOption_usesDartDefineFromFileOptionusesWebResourcesCdnFlagusesDeviceUserOptionusesDeviceTimeoutOptionusesDeviceConnectionOptionusesApplicationBinaryOptioncachePubGetdeviceDiscoveryTimeoutdeviceConnectionInterface_targetDevicesaddBuildModeFlagsaddSplitDebugInfoOptionaddDartObfuscationOptionaddTreeShakeIconsFlagaddShrinkingFlag#usesFrontendServerStarterPathOptionusesExtraDartFlagOptionsusesFuchsiaOptionsaddEnableExperimentationaddBuildPerformanceFileaddAndroidSpecificBuildOptionsaddNativeNullAssertionsusesInitializeFromDillOptionusesNativeAssetsOptionaddIgnoreDeprecationOptionaddCommonDesktopBuildOptionsdefaultBuildModegetBuildModeusesFlavorOptionusesTrackWidgetCreationusesAnalyzeSizeFlagaddEnableImpellerFlagaddEnableFlutterGpuFlagaddEnableVulkanValidationFlagaddEnableEmbedderApiFlagaddMachineOutputFlagpackageConfigPathgetBuildInfo_addFlutterVersionToDartDefines_addFeatureFlagsToDartDefinessetupApplicationPackages	usagePathunifiedAnalyticsUsageValuesrun
+printUsagedeprecationWarning_printDeprecationWarningextractDartDefinesextractWebDefinesextractDartDefineConfigJsonMap_parsePropertyconvertEnvFileToJsonRawextractWebHeaders_registerSignalHandlers_sendPostUsageverifyThenRunCommand-regeneratePlatformSpecificToolingDuringVerify-regeneratePlatformSpecificToolingIfApplicablerequiredArtifacts
+runCommandfindAllTargetDevicesfindTargetDevicevalidateCommandusageapplicationPackagesboolArg	stringArg
+stringsArg
+DotEnvRegex
+_HttpRegex
+ExitStatusFlutterCommandResultFlutterOptionsFlutterCommandCategoryFlutterCommandDeviceBasedDevelopmentArtifactsartifactFromTargetPlatform_isBlankjDevelopmentArtifactRegExp
+runCommandsuccesswarningfailListStringDateTimeoverridenameCommandvoidcontextgetvisibleForTesting	ArgParserusageLineLengthoutputPreferenceswrapText
+wrapColumnFlutterCommandRunnerrunnerDeprecationBehaviornoneboolProcessInfoprocessInfo	Analytics	analyticsaddMultiOptionhelp	valueHelpsplitCommashideverboseHelp	addOptionallowed
+defaultsToaddFlagkWebExperimentalHotReloadkWebBrowserFlagabbrdefaultMainPathkFatalWarnings
+argResults	wasParsedrest
+isNotEmptyfirststdiohasTerminalFlutterGlobalOptionskPackagesOptionglobalkContinuousIntegrationFlagplatformenvironmentkDebugLogsDirectoryFlagoptionscontainsKeykFileSystemSchemekFileSystemRootaliasesincludeEnableDevToolsintthrowToolExitparseFormatExceptionerrortryParseUrihostportenabledByDefaultFuture	negatablekDartDefinesOptionkDartDefineskWebDefinesOptionkDartDefineFromFileOptionkWebResourcesCdnFlagkDeviceUserkDeviceTimeoutkDeviceConnectionallowedHelpkUseApplicationBinaryDurationcontainssecondsDeviceConnectionInterfaceattachedwirelessTargetDevicesdeviceManagerloggerdeviceConnectionInterfacedefaultToReleaseexcludeDebugexcludeRelease	BuildModereleasedebugkSplitDebugInfoOptionkAnalyzeSizekDartObfuscationOptionkIconTreeShakerEnabledDefaultkFrontendServerStarterPathkExtraFrontEndOptionskExtraGenSnapshotOptionskEnableExperimentkPerformanceMeasurementFilekAndroidGradleDaemon%kAndroidSkipBuildDependencyValidationkAndroidProjectArgskAndroidGradleProjectCacheDirkInitializeFromDill!kAssumeInitializeFromDillUpToDatekNativeAssetsYamlFilewhereflaglengthUsageExceptionprofile
+jitRelease	hasEffectkCodeSizeDirectorykEnableImpellerkMachineFlagFlutterProjectcurrentpackagesPathfindPackageConfigFileOrDefault	directorypath	BuildInfoforcedBuildModeToolExitFilefsfilePackageConfigloadPackageConfigWithLoggingthrowOnErrortoListexpFlagadd	DirectoryfsUtilsgetUniqueDirectorygetBuildDirectory
+createSync	recursiveisEmptyisPrecompiledMapObjectdefineConfigJsonMapglobalResultskLocalWebSDKOptionforcedUseLocalCanvasKitmanifestdefaultFlavor
+kAppFlavoranydefine
+startsWithflutterVersiontrackWidgetCreationfrontendServerStarterPathextraFrontEndOptionsextraGenSnapshotOptionsfileSystemRootsfileSystemSchemebuildNumber	buildNametreeShakeIconssplitDebugInfoPathdartObfuscationdartDefinesdartExperimentsperformanceMeasurementFilepackageConfigPathcodeSizeDirectoryandroidGradleDaemon$androidSkipBuildDependencyValidationpackageConfigandroidProjectArgsandroidGradleProjectCacheDirinitializeFromDill assumeInitializeFromDillUpToDateuseLocalCanvasKitwebEnableHotReloadFlutterVersion
+dartDefineaddAllframeworkVersionchannelrepositoryUrlframeworkRevisionShortengineRevisionShortdartSdkVersionkEnabledFeatureFlagsfeatureFlagsallFeaturesFeature	isEnabledfeature	runtimeIdmapjoinApplicationPackageFactoryinstanceparent	usagePathEventcommandUsageValuesworkflowcommandHasTerminalsystemClocknowrun	overridesType	GeneratorbodyfatalWarnings
+printTraceuserMessagesflutterElapsedTimegetElapsedAsMilliseconds
+differencecheckForFatalLogsprintStatusvisibleForOverridingterminalwarningMarkprintWarningforEachkeyvalueIterablestringindexOf	substring
+isFileSyncreadAsStringSynctrimjsondecodedynamicerrMapEntrymultiLineBlockhasMatchMatchkeyValue
+firstMatchgroupdoubleQuotedValuesingleQuotedValuebackQuotedValueunquotedValuesplitline
+jsonEncode
+httpHeader	candidateProcessSignalcachereleaseLockkilledsignals
+addHandlersigtermsigint	getMaxRssCommandResultEventtoStringsendflutterCommandResultcommandPathresultmaxRss
+exitStatustimingLabelPartsendTimeOverridetimingvariableNameelapsedMillisecondsinMillisecondslabelmustCallSuperpreRunValidatorvalidate$startExtendedWirelessDeviceDiscoverydeviceDiscoveryTimeout	updateAll	universalofflinecheckForDeprecationdeprecationBehaviorpub
+PubContextgetVerifyContextprojectcheckUpToDatereleaseMode	isRelease!regeneratePlatformSpecificTooling	protected
+nonVirtualSetDevicefindAllTargetDevices"includeDevicesUnsupportedByProjectflutterSpecifyDevicegetAllDevicesprintDevicessinglefindProjectRootcurrentDirectoryflutterNoPubspecflutterTargetFileMissingusagedescription	argParserArgumentErroroptionmultiOptionrequiredArtifacts
+getDevicesfilterDeviceDiscoveryFilterexcludeDisconnectedTargetPlatformdevicetargetPlatformandroidandroid_armandroid_arm64android_x64androidGenSnapshotweb_javascriptwebiosiOSdarwinisMacOSEnabledmacOSwindows_x64windows_arm64isWindowsEnabledwindows	linux_x64linux_arm64isLinuxEnabledlinuxfuchsia_arm64fuchsia_x64testerunsupportedCommandFlutterCommandsä3ïŸâAàU¸*3„k„ƒDevelopmentArtifact „T../cache.dart   €¦   package:args/args.dart  €Ç    package:args/command_runner.dart  €ò   package:file/file.dart     package:meta/meta.dart  4   0package:package_config/package_config_types.dart  o   0package:unified_analytics/unified_analytics.dart  «   ../application_package.dart  Ñ   ../base/common.dart  ï   ../base/context.dart  ‚   ‚&‚)io‚)../base/io.dart  ‚.   ../base/io.dart  ‚H   ../base/os.dart  ‚b   ../base/utils.dart  ‚   ../build_info.dart  ‚œ   ‚³‚¶bundle‚¶../bundle.dart  ‚¿   ../cache.dart  ‚×   ../convert.dart  ‚ñ   ../dart/package_map.dart  ƒ   ../dart/pub.dart  ƒ/   ../device.dart  ƒH   ../features.dart  ƒc   ƒ{ƒ~globalsƒ~../globals.dart  ƒˆ   ../project.dart  ƒ¢   ../reporting/reporting.dart  ƒÈ   #../reporting/unified_analytics.dart  ƒö   ../version.dart  „   flutter_command_runner.dart  „6   target_devices.dartÀ SÍ À>ˆp <€†€¤€¥€Æ€ñ3n©ªĞî‚‚-‚G‚a‚~‚›‚¾‚Ö‚ğƒƒ.ƒGƒbƒ‡ƒ¡ƒÇƒõ„„5„S„T„…„†„£„Í…)…*…Z…“…ä…å†&†n†³†´†õ‡=‡‚‡ƒ‡ÂˆˆKˆLˆˆÑ‰‰‰ ‰<‰{‰¡‰Ë‰ïŠ:Š;Š‰Š­ŠÍŠÜŠû‹‹
+‹‹‹@‹A‹‹Ú‹éŒŒdŒeŒ»Œæ!%&ˆ³îòóFn¦ª«ÊË	tŠ³´şM„ŠÕü‘‘ ‘,‘T‘V‘W‘€‘¦‘ò’4’|’´’è“ “[““Ã””8”…”±”ã••I•„•Ã•ÿ–;–‡–ê—'—„—Æ—ø˜9˜n˜©˜Ï™™M™O™P™z™¨™Ì™ğššššSš‹š‘šÖ›››R›Š›‹›Çœ
+œœJœwœxœ¬œÎœÏ*cdª¿øù?TŒŞóŸAŸBŸŸ¥ŸíŸî 1 F ˆ ‰ ß ô¡)¡C¡]¡v¡š¡»¡Ù¡Ş¡ß¡ë¢¢4¢l¢›¢«¢°¢±¢½£
+££/£0£e£†£‡£¥£¦£Å£Æ£ã£ä¤¤¤R¤S¤¤‘¤Ç¤È¤î¤ï¥¥¥F¥G¥‘¥Ş¦+¦W¦X¦d¦…¦†¦£¦Â¦Ã§§[§§À§Á§à¨¨¨¨;¨Y¨m¨y¨Ã©©E©v©©ª©±©Ê©à©ìª=ªŒªÜ««4«;«T«f«r«Ê¬¬¬$¬=¬X¬d¬³¬ø¬ÿ­­7­C­­Ò­Ù­ò®®;®S®_®°®ø¯M¯¢¯¼¯Ã¯Ü°°-°E°Q°£°â±=±^±x±±˜±Ë±ñ²	²²b²‘²ì³³'³.³E³c³o³À³î´´´&´@´L´–´¹´Ó´Ú´óµµµgµ¹µí¶1¶K¶R¶i¶“¶«¶é··
+·!·Q·”·¬·Æ·Í·æ·ş¸
+¸`¸º¸Á¸ß¹¹¹Y¹´¹ÿºlºŠº¤º«ºÂºâºî»@»—»ì¼D¼…¼Ÿ¼¦¼ª¼«¼Ç¼à¼ğ½½+½7½‰½Ú¾¾-¾4¾R¾V¾W¾•¾¬¾Ñ¾ë¾÷¿C¿f¿m¿Œ¿¿‘¿«¿ßÀ @À @À @9À @dÀ @}À @ƒÀ @¦À @ªÀ @«À @óÀ A(À A)À AWÀ A]À A•À AòÀ AóÀ B#À B)À BqÀ B•À B°À CÀ C@À CDÀ CEÀ CmÀ CºÀ C»À CòÀ CøÀ D0À D’À DÆÀ DÔÀ DÕÀ EÀ EÀ EIÀ E®À EáÀ EïÀ EğÀ FÀ F3À F@À FXÀ FjÀ F¹À FÀÀ FÛÀ FßÀ FàÀ G"À G(À GvÀ G”À GÉÀ G×À GêÀ HÀ HÀ H^À HfÀ H~À H¦À HºÀ HÈÀ IÀ InÀ IÁÀ JÀ JÀ J+À JUÀ J~À J’À J À JïÀ KFÀ KOÀ KSÀ KTÀ K“À KÉÀ KâÀ KıÀ L	À LDÀ LÀ LÚÀ M3À MzÀ M”À M›À M´À MÓÀ MßÀ N*À NwÀ NÀ N—À N°À NÍÀ NÙÀ O$À OkÀ O©À O°À OÌÀ OĞÀ OÑÀ PÀ P$À PsÀ PÀ P¦À P¶À PÇÀ PîÀ PúÀ QMÀ QœÀ QØÀ QßÀ QãÀ QäÀ R@À RaÀ RzÀ R“À R¯À RÉÀ R×À S-À SdÀ SÄÀ SÍÀ SÓÀ TÀ TBÀ TPÀ TiÀ T‡À T¡À T­À TûÀ ULÀ U~À U…À U‰À UŠÀ U¾À U×À UéÀ UõÀ VJÀ VtÀ V¿À VÆÀ VİÀ VêÀ WÀ WÀ WEÀ WœÀ WïÀ X<À X“À XÑÀ XØÀ XïÀ YÀ YÀ Y*À Y\À Y“À YšÀ YÀ YŸÀ YÍÀ YÎÀ Y÷À Z6À ZuÀ ZvÀ Z›À ZİÀ [À [QÀ [¤À [ªÀ [´À [êÀ \À \nÀ \tÀ \xÀ \yÀ \À \àÀ ]9À ]dÀ ]¡À ]åÀ ^À ^#À ^TÀ ^bÀ ^fÀ ^gÀ ^ŠÀ ^ÌÀ _À _VÀ _jÀ _rÀ _xÀ _‰À _À _À _ÔÀ _÷À _ıÀ `BÀ `SÀ `YÀ `€À `ŸÀ `ÚÀ `íÀ `óÀ a4À awÀ aŒÀ a»À ağÀ aùÀ aÿÀ bFÀ b•À b¢À bäÀ b÷À bıÀ c&À c*À c+À c|À c‚À c©À cÊÀ dÀ d?À dRÀ dXÀ dbÀ d†À d¯À dúÀ e À eÀ eÀ eWÀ enÀ e„À eÀ eªÀ eõÀ f[À fÀ f†À fŠÀ f‹À fØÀ fÙÀ gÀ g#À g3À gKÀ gWÀ g¢À gØÀ gòÀ gùÀ hÀ hÀ hÀ hTÀ hUÀ hvÀ hÀ h¥À h±À hñÀ iRÀ iÙÀ jÀ jNÀ j¨À j¯À j³À j´À jÓÀ jìÀ k À kÀ kVÀ kÔÀ l
+À lTÀ l¾À lØÀ lßÀ lãÀ läÀ mÀ m"À mKÀ m\À m§À m³À mÿÀ n[À nwÀ néÀ oÀ oÀ o&À oKÀ oOÀ oPÀ ooÀ oÀ oµÀ oÁÀ pÀ pwÀ p½À q/À q›À qÚÀ rÀ r(À r/À r3À r4À r]À r{À r«À r·À s2À s´À t.À t´À täÀ tşÀ uÀ u	À u
+À u-À uDÀ uoÀ u‡À uÀÀ uÇÀ uËÀ uÌÀ uìÀ vÀ v'À v3À v·À vÎÀ vÕÀ vÙÀ vÚÀ vıÀ wÀ w;À wGÀ w»À wÒÀ wÙÀ wİÀ wŞÀ xÀ xÀ xEÀ x_À x™À xÒÀ x÷À y;À yOÀ yËÀ yßÀ zLÀ zUÀ z\À z`À zaÀ zˆÀ z¡À zÍÀ zÙÀ {<À {§À {æÀ |
+À |À |À |À |`À |€À |À |¶À }À }SÀ }®À }ÒÀ }éÀ ~LÀ ~WÀ ~_À ~À ~•À ~¦À ~­À ~®À ~ëÀ @À À ÒÀ €À €FÀ €YÀ €bÀ €hÀ €yÀ €}À €~À €«À €ËÀ €öÀ À LÀ QÀ RÀ mÀ ŒÀ ®À ÍÀ îÀ õÀ ‚BÀ ‚qÀ ‚“À ‚¹À ƒÀ ƒ	À ƒ"À ƒ;À ƒLÀ ƒfÀ ƒÆÀ ƒÏÀ ƒÕÀ ƒìÀ ƒıÀ „À „gÀ „nÀ „‰À „¢À „µÀ „ÏÀ …1À …:À …SÀ …jÀ …„À … À …®À †À †À †!À †%À †&À †IÀ †bÀ †À †šÀ †éÀ ‡=À ‡‘À ‡ãÀ ˆ8À ˆŒÀ ˆÚÀ ‰-À ‰IÀ ‰PÀ ‰TÀ ‰UÀ ‰yÀ ‰À ‰½À ‰ÉÀ ŠÀ ŠpÀ Š×À ‹-À ‹„À ‹ÎÀ ŒÀ Œ+À Œ~À ŒÎÀ À oÀ ˆÀ À “À ”À ÍÀ äÀ şÀ CÀ œÀ £À §À ¨À ßÀ öÀ À  À ,À †À ŞÀ åÀ éÀ êÀ 4À MÀ ~À ŠÀ ØÀ ‘"À ‘qÀ ‘½À ‘áÀ ‘ûÀ ’À ’À ’À ’RÀ ’vÀ ’µÀ ’ÓÀ ’ÿÀ “SÀ “_À “ÜÀ ”PÀ ”pÀ ”ŠÀ ”‘À ”¯À ”ŞÀ •5À •AÀ •ÄÀ –À –XÀ –xÀ –’À –™À –À –À –ÏÀ –èÀ –şÀ —MÀ —jÀ —|À —¸À —¿À —ØÀ —èÀ —ùÀ ˜À ˜^À ˜~À ˜…À ˜‰À ˜ŠÀ ˜ÂÀ ˜àÀ ™À ™À ™oÀ ™ÊÀ ™ÜÀ ™ãÀ ™çÀ ™èÀ šÀ š7À šiÀ šuÀ š¼À ›À ›À ›À › À ›!À ›^À ›uÀ › À ›¬À ›ÿÀ œ]À œ²À À KÀ cÀ uÀ |À “À ÏÀ ÛÀ À kÀ À —À µÀ ßÀ ëÀ ŸKÀ Ÿ·À ŸÑÀ ŸâÀ ŸéÀ  À  6À  ŠÀ  ‘À  •À  –À  ÌÀ  ãÀ ¡À ¡À ¡-À ¡9À ¡‹À ¡ŞÀ ¢6À ¢À ¢ÛÀ £%À £,À £0À £1À £mÀ £†À £°À £¼À ¤À ¤<À ¤NÀ ¤UÀ ¤lÀ ¤¤À ¤°À ¥ À ¥MÀ ¥_À ¥fÀ ¥jÀ ¥kÀ ¥¡À ¥ºÀ ¥æÀ ¥òÀ ¦=À ¦|À ¦À ¦•À ¦™À ¦šÀ ¦ÓÀ ¦êÀ §À §À §*À §‡À §åÀ ¨À ¨À ¨À ¨À ¨aÀ ¨¤À ¨ÕÀ ©À ©&À ©XÀ ©wÀ ©”À ©¯À ©ËÀ ªÀ ªÀ ª0À ªgÀ ª„À ªŸÀ ª£À ª¤À ªèÀ «À «
+À «NÀ «~À «À «œÀ «ìÀ ¬,À ¬hÀ ¬ÁÀ ¬ÇÀ ¬ÈÀ ­À ­oÀ ­ÂÀ ®À ®\À ®—À ®³À ®óÀ ¯#À ¯/À ¯8À ¯>À ¯UÀ ¯sÀ ¯yÀ ¯’À ¯²À ¯¸À ¯ÑÀ ¯ñÀ ¯÷À °À °6À °<À °YÀ °]À °^À °zÀ °“À °£À °¯À ±À ±TÀ ±ƒÀ ±ÚÀ ±áÀ ±åÀ ±æÀ ²;À ²RÀ ²qÀ ²™À ²±À ²½À ³À ³€À ³‡À ³‹À ³ŒÀ ³«À ³ÂÀ ³åÀ ³ñÀ ´JÀ ´®À µÀ µoÀ µÕÀ ¶EÀ ¶¡À ¶¨À ¶©À ¶ÂÀ ¶ëÀ ¶÷À ·TÀ ·¡À ·¨À ·¬À ·­À ·éÀ ¸ À ¸&À ¸@À ¸XÀ ¸dÀ ¸¢À ¸íÀ ¹:À ¹„À ¹šÀ ¹¡À ¹¥À ¹¦À ¹äÀ ¹ûÀ ºÀ º1À ºIÀ ºUÀ º¸À »À »XÀ »mÀ »tÀ »xÀ »yÀ »½À »ÔÀ »öÀ ¼À ¼À ¼gÀ ¼´À ¼ÎÀ ¼ÕÀ ¼ÙÀ ¼ÚÀ ½À ½0À ½MÀ ½gÀ ½®À ½µÀ ½¹À ½ºÀ ½õÀ ¾À ¾5À ¾MÀ ¾’À ¾¬À ¾³À ¾·À ¾¸À ¿À ¿JÀ ¿„À ¿…À ¿ÃÀ ¿ÉÀ ÀÀ ÀfÀ À§À À­À ÀòÀ ÁÀ ÁEÀ Á˜À ÁœÀ ÁÀ ÁÜÀ ÁâÀ Â1À Â\À ÂbÀ Â±À ÂÃÀ ÂæÀ ÃÀ Ã"À ÃEÀ ÃRÀ ÃwÀ ÃÛÀ ÃÜÀ Ä*À ÄNÀ Ä^À Ä_À Ä¨À Ä©À ÄõÀ ÅÀ Å,À ÅGÀ ÅNÀ ÅOÀ Å´À ÅôÀ Æ
+À Æ;À ÆŠÀ ÆÑÀ ÆçÀ ÇÀ ÇaÀ Ç¥À Ç»À Ç¼À ÇŞÀ È	À È>À ÈfÀ È‘À È™À ÈŸÀ È À ÈïÀ ÉÀ ÉfÀ É¡À É¢À ÉÁÀ ÊÀ Ê7À ÊwÀ ÊªÀ ÊÂÀ ÊËÀ ËÀ Ë[À Ë³À Ë»À ËèÀ ÌÀ ÌÀ ÌÀ Ì:À ÌŠÀ ÌÂÀ ÌÃÀ ÌêÀ Í6À ÍpÀ Í€À ÍÀ Í¦À ÍõÀ Î+À Î,À ÎbÀ ÎÂÀ Ï	À Ï
+À Ï6À Ï€À Ï¹À ÏÏÀ ÏĞÀ ĞÀ ĞUÀ Ğ—À Ğ§À Ğ¨À ÑÀ ÑÀ ÑbÀ ÑªÀ Ñ³À Ñ¹À ÑüÀ ÒCÀ Ò¢À Ò¨À ÒëÀ Ó À ÓsÀ Ó|À Ó‚À ÓƒÀ Ó£À ÓàÀ ÔÀ Ô(À Ô)À ÔXÀ ÔªÀ ÔêÀ ÔúÀ ÔûÀ ÕRÀ ÕµÀ Õ¶À ÕÎÀ ÖÀ ÖSÀ ÖsÀ ÖÉÀ ×*À ×0À ×‹À ×ŒÀ ×ÎÀ Ø2À ØiÀ ØjÀ Ø¦À Ù	À ÙÀ Ù\À ÙqÀ Ù¯À ÚÀ Ú%À Ú+À ÚEÀ ÚsÀ ÚyÀ ÚÃÀ ÚóÀ ÚôÀ Û
+À ÛÀ Û)À ÛYÀ ÛzÀ ÛÍÀ ÜÀ Ü À Ü{À ÜßÀ İÀ İ1À İQÀ İ°À İÖÀ ŞÀ Ş,À ŞLÀ ŞpÀ Ş®À ŞïÀ ßÀ ßKÀ ßÀ ßÁÀ ßïÀ à1À àÀ àÇÀ àÙÀ áÀ á^À á£À áÏÀ áıÀ âÀ âÀ â	À âhÀ âÃÀ ãÀ ãSÀ ãjÀ ãªÀ äÀ äWÀ äbÀ äjÀ äpÀ äqÀ ä’À äÍÀ äÿÀ å6À åÀ åÆÀ æÀ æÀ æÀ æÀ æQÀ æ¨À æ½À çÀ çtÀ çÀ çÆÀ çÏÀ çÕÀ çÖÀ èÀ è[À èšÀ èĞÀ èäÀ èåÀ éÀ éTÀ éZÀ é^À é_À éƒÀ éÃÀ éÇÀ éÈÀ êÀ ê/À êWÀ ê{À ê²À êíÀ ë/À ëaÀ ënÀ ëÀ ë‡À ë‹À ëŒÀ ëÍÀ ëîÀ ëôÀ ì@À ì’À ìÛÀ í3À í4À íMÀ íSÀ í˜À íÑÀ íÿÀ îNÀ îZÀ îqÀ î«À î¬À îÊÀ îáÀ ï!À ï8À ïZÀ ï«À ïµÀ ïÙÀ ğÀ ğ1À ğlÀ ğvÀ ğ¯À ğ½À ñ À ñÀ ñRÀ ñpÀ ñ¥À ñ¹À ò À òÀ òÀ òAÀ òÀ ò™À ò½À òíÀ òùÀ óÀ óÀ óÀ óÀ óÀ ó$À ó:À óaÀ óeÀ ófÀ ó~À ó À óìÀ ô6À ônÀ ôÀ ô¡À ô¢À ôÆÀ ôÜÀ õÀ õÀ õÀ õÀ õpÀ õ”À õ•À õÓÀ õùÀ öÀ öÀ öNÀ öÀ ö¬À öÚÀ öıÀ ÷À ÷À ÷À ÷ À ÷!À ÷MÀ ÷xÀ ÷yÀ ÷ÄÀ øÀ ø;À øsÀ ø®À øÇÀ øúÀ ùLÀ ùYÀ ùcÀ ù£À ùæÀ úÀ úÀ úÀ úÀ ú-À ú1À ú2À úlÀ ú¥À ú¦À úùÀ ûZÀ û[À û‡À û³À ûÌÀ ü8À üEÀ üOÀ üPÀ ü›À üœÀ üâÀ ı À ı0À ıUÀ ıfÀ ıÀ ıËÀ ıÕÀ ıÖÀ ıäÀ ş{À şàÀ ÿÀ ÿ À ÿKÀ ÿdÀ ÿ·À ÿñÀ À !À +À 3À 9À :À ^À bÀ cÀ ‘À ¾À ĞÀ ÖÀÀ@ÀFÀzÀ³ÀèÀ)À/À0ÀxÀ™À®ÀÛÀÀ>ÀGÀMÀNÀ~ÀµÀ¶ÀïÀJÀtÀÂÀÈÀÉÀ$ÀNÀœÀ¢À£ÀúÀ"ÀnÀtÀuÀÈÀîÀ8À>À?ÀpÀtÀuÀ·À½ÀåÀÀ"À[ÀeÀÀ¥À¯ÀµÀßÀ	À	=À	RÀ	}À	®À	şÀ
+À
+À
+>À
+^À
+¤À
+ÖÀ
+ÜÀ
+İÀÀÀÀ2À]À^À•ÀÕÀşÀ*À|À¡ÀÊÀŞÀèÀéÀ0À8À9À`À¬À´ÀºÀ»ÀÒÀÖÀ×À ÀGÀjÀ€À•ÀÌÀßÀÀÀÀÀUÀ—À›ÀœÀÀÀÆÀÀ9ÀPÀhÀÀ¨À¾ÀÄÀàÀÀ^ÀrÀ”À¶ÀàÀøÀ!À*À1À2ÀFÀdÀ‰ÀìÀóÀôÀÀYÀmÀnÀ¸ÀåÀAÀRÀYÀmÀÀÀºÀ÷ÀHÀ–ÀÁÀÊÀÑÀÕÀÖÀÀWÀŠÀÀÕÀÀ9ÀJÀ›ÀÃÀÄÀæÀ(ÀcÀ›À¤ÀªÀ«ÀôÀAÀ^À§ÀôÀÀDÀjÀyÀ’ÀšÀÕÀüÀÀhÀnÀÀÀ­À®ÀëÀ6À7ÀOÀdÀ˜À²ÀÖÀßÀåÀæÀÀZÀkÀšÀ£À©ÀªÀÊÀËÀêÀ0À6À7ÀPÀTÀUÀ¸À¾ÀÀuÀĞÀèÀ *À +À —À À äÀ òÀ!À!FÀ!NÀ!XÀ!^À!nÀ!tÀ!°À!½À!ËÀ"	À"'À"FÀ"SÀ"lÀ"zÀ"€À"ÏÀ"ÓÀ"ÔÀ#À#À#iÀ#•À#öÀ#÷À$4À$…À$¤À$ÑÀ$ÒÀ%À%`À%ŸÀ%ÒÀ&À&6À&CÀ&sÀ&©À&÷À&şÀ'À'À'LÀ'À'ÑÀ(À(
+À(ZÀ(À(ìÀ)-À){À)‚À) À)³À)¹À)ÚÀ* À*tÀ*“À*ĞÀ*ãÀ*éÀ+À+À+À+À+*À+SÀ+£À,À,À,\À,}À,×À,ñÀ-/À-7À-mÀ-™À-¶À.À.À.!À.'À.(À.EÀ.qÀ.¡À.óÀ.ûÀ/À/À/À/À/'À/iÀ/•À/³À/ºÀ/ÜÀ/òÀ0mÀ0€À0ŠÀ0£À0ÇÀ0ÑÀ0ğÀ1À1À1À1À1JÀ1KÀ1À1“À1âÀ1øÀ2-À2kÀ2oÀ2pÀ2¶À2¼À3À3#À3]À3À3¡À3¢À3ìÀ4,À4qÀ4uÀ4wÀ4xÀ4ÅÀ5À5GÀ5SÀ5”À5ÓÀ6À6bÀ6®À6øÀ79À7@À7[À7À7‡À7ÓÀ7÷À8@À8£À8ÌÀ8øÀ9 À9À9À9 À9"À9#À9hÀ9€À9‹À9ÜÀ9øÀ:À:>À:eÀ:ŠÀ:¿À:çÀ;À;*À;PÀ;pÀ;™À;ÃÀ;ËÀ;ŞÀ<À<*À<UÀ<À<‰À<œÀ<¿À<äÀ=À=7À=?À=RÀ=yÀ=À=¾À=ãÀ=öÀ=úÀ=üÀ=ıÀ>qÀ>    €¥  €Æ  €ñ    3  n  ª  Ğ  î  ‚‚) ‚-  ‚G  ‚a  ‚~  ‚›‚¶ ‚¾  ‚Ö  ‚ğ  ƒ  ƒ.  ƒG  ƒbƒ~ ƒ‡  ƒ¡  ƒÇ  ƒõ  „  „5  „T„k„ƒ   „í„ó…&„ô„Ü„ÏX„Ü …­…³…á…´…¢…•M…¢ †‘†—†°†˜†}†pA†} ‡`‡f‡‡g‡L‡?A‡L ˆ)ˆ/ˆHˆ0ˆˆ
+?ˆ ˆğˆö‰ˆ÷ˆàˆÓHˆà     „†„†„˜„•   ‰“‰Š‰}"‰Š ‰¾‰°‰£&‰° ‰õ‰Ú‰Ík‰Ú Š¥Š«‹Š±ŠµŠ¶ŠÈŠÑŠàŠãŠäŠêŠêŠëŠöŠÿŠ˜Š‹}Š˜     ‰ ‰ ë‰/   Œ Œ"    Œ#Œ#Œ(   Œ5Œ5Œ:   ŒLŒLŒQ  ŒŒ[   Œ½ŒÅŒÙŒá    ŒgŒg€½ŒÚS/// A command that succeeded. It is used to log the result of a command invocation. Š’¦®    ((€É§_/// A command that exited with a warning. It is used to log the result of a command invocation. HPdi    õõ€´eP/// A command that failed. It is used to log the result of a command invocation.  ¾­¾  ¡Í€ä¡€¸/// Optional data that can be appended to the timing event.
+/// https://developers.google.com/analytics/devguides/collection/analyticsjs/field-reference#timingLabel
+/// Do not add PII. ‘¶g‘;/// Optional epoch time when the command's non-interactive wait time is
+/// complete during the command's execution. Use to measure user perceivable
+/// latency without measuring user interaction time.
+///
+/// [FlutterCommand] will automatically measure and report the command's
+/// complete time if not overridden.    ‘"‘#‘"‘"1‘5  ‹A‹A†‹ï€§/// [FlutterCommand]s' subclasses' [FlutterCommand.runCommand] can optionally
+/// provide a [FlutterCommandResult] to furnish additional information for
+/// analytics.   ‘Ò‘µ‘¨H‘µ ’’‘ô>’ ’^’C’6D’C ’Ÿ’‹’~4’‹ ’Õ’Ã’¶0’Ã “’÷’ê4’÷ “G“/“"7“/ “ƒ“j“]1“j “´“Ÿ“’/“Ÿ “î“Ò“Å@“Ò ”*””	-” ”e”G”:I”G ”¢”””‡(”” ”Ñ”À”³.”À •”ò”å4”ò •9•*•*•* •m•X•K7•X •ª•“•†;•“ •è•Ò•Å8•Ò –$––8– –j–J–=H–J –¾–––‰_–– —–ù–ì9–ù —Z—6—)Y—6 —«—“—†>—“ —æ—Õ—È.—Õ ˜˜—ú=˜ ˜Z˜H˜;1˜H ˜”˜}˜p7˜} ˜Ç˜¸˜«"˜¸ ˜ú˜Ş˜ÑF˜Ş ™:™(™0™(     ‘W‘W‡÷‘•(/// Common flutter command line options.  ™½™·™ª ™· ™å™Û™Î ™Û š™ÿ™ò&™ÿ     ™P™P€Ë™)/// flutter command categories for usage.  ›w›a› h›a1/// The option name for a custom VM Service port.›ï›Ö›{›Ö9/// The option name for a custom DevTools server address.œkœYœhœY</// The flag name for whether to launch the DevTools or not.œÆœ»œzRœ»1/// The flag name for whether or not to use ipv6.P9œÑ€9C/// The dart define used for adding the Flutter version at runtime.¬­åÎf€ÎC/// The dart define used for adding the Flutter channel at runtime.ABycû€cC/// The dart define used for adding the Flutter git URL at runtime.àáŸ#Ÿ€°ŸN/// The dart define used for adding the Flutter framework revision at runtime.Ÿ’Ÿ“ŸÒŸ´ŸD€§Ÿ´K/// The dart define used for adding the Flutter engine revision at runtime. 3 4 p UŸğ€– U@/// The dart define used for adding the Dart version at runtime. á â¡'¡Û¡¡&¡ ¡-¡G¡a¡z¡¡¿¡ ‹Q¡S/// List of all dart defines used for adding Flutter version information at runtime¢)¢2¢­¢G¢8¢t¢£¢I¢P¢Q¢b¢c¢v¢}¢~¢¢¢¥¢¢€˜¢ £(££ £ ££k£2R£k2/// Whether this command uses the 'target' option.£££‰£ £¾£¬£¨£¬ £Ü£Ì£È£Ì £ÿ£ê£æ£ê ¦œ¦Œ¦ˆ¦Œ ¦»¦©¦¥¦© À Y½À YÄÀ YÊÀ YÅÀ Y±À Y¡*À Y± À |±À ~¨À ~©À ~ªÀ |˜À |ƒ‚(À |˜ À €œÀ €©À NÀ €·À €¯À €¹À €ÀÀ €ÁÀ €ÜÀ €ÏÀ €óÀ €ŞÀ €åÀ €æÀ  À €úÀ À 	À 
+À /À À 1À €‹À €€€ÏÀ €‹ À «mÀ «vÀ «wÀ «ZÀ ª¦€ÖÀ «Z€¡/// The build mode that this command will use if no build mode is
+/// explicitly specified.
+///
+/// Use [getBuildMode] to obtain the actual effective build mode. À15À1.À15 "   šUšU€Çšó|/// The currently executing command (or sub-command).
+///
+/// Will be `null` until the top-most command has begun execution.  ¡á¡â¡á¡á2¡û   ¢³¢´¢³¢³V¢Ù    ¤	¤	H¤!    ¤U¤U:¤^    ¤“¤“3¤œ    ¤Ê¤Ê#¤Ó    ¤ñ¤ñ¤ú    ¥¥3¥"    ¥I¥I¦6€İ/// When the command runs and this is true, trigger an async process to
+/// discover devices from discoverers that support wireless devices for an
+/// extended amount of time and refresh the device cache with the results.  ¦Z¦[¦Z¦Z*¦o    ¦Å¦Å€ú§ €Æ/// Grabs the [Analytics] instance from the global context. It is defined
+/// at the [FlutterCommand] level to enable any classes that extend it to
+/// easily reference it or overwrite as necessary.   ¿“¿“¿    À @­À @­zÀ @şE/// Indicates if the current command running has a terminal attached.   À A+À A+€ÆÀ A£e/// Path to the Dart's package config file.
+///
+/// This can be overridden by some of its subclasses.   À AõÀ AõNÀ B €™/// Whether flutter is being run from our CI.
+///
+/// This is true if `--ci` is passed to the command or if environment
+/// variable `LUCI_CI` is `True`.   À CGÀ CGrÀ CS    À C½À C½À D>n/// The value of the `--filesystem-scheme` argument.
+///
+/// This can be overridden by some of its subclasses.   À D×À D×À E]m/// The values of the `--filesystem-root` argument.
+///
+/// This can be overridden by some of its subclasses.   À YĞÀ YĞ€¤À YÙ    À \{À \{êÀ \ƒ    À ^iÀ ^i#À ^r    À _À _ƒ™À `‹€ã/// Gets the vmservice port provided to in the 'vm-service-port' or
+/// 'host-vmservice-port option.
+///
+/// Only one of "host-vmservice-port" and "vm-service-port" may be
+/// specified.
+///
+/// If no port is set, returns null.   À c-À c-ÖÀ c´w/// Gets the vmservice port provided to in the 'device-vmservice-port' option.
+///
+/// If no port is set, returns null.   À fÀ fJÀ f    À hÀ h9À h$    À |À |gÀ |kG/// Whether it is safe for this command to use a cached pub invocation.   À ~°À ~°ÌÀ ~Ï    À ¾ºÀ ¾º€ÉÀ ¿_€/// Returns a [FlutterProject] view of the current directory or a ToolExit error,
+/// if `pubspec.yaml` or `example/pubspec.yaml` is invalid.   À éÊÀ éÊÀÀ êEb/// The path to send to Google Analytics. Return null here to disable
+/// tracking of the command.  À óhÀ óiÀ óhÀ óh8À ó‹   ÀÒÀÓÀWÀWÒÀóp/// Whether to run [FlutterProject.regeneratePlatformSpecificTooling] in [verifyThenRunCommand].
+///
+/// By default `true`, but sub-commands that do _meta_ builds (make multiple different
+/// builds sequentially in one-go) may choose to override this and provide `false`, instead
+/// calling [FlutterProject.regeneratePlatformSpecificTooling] manually when applicable.   À"ÖÀ"ÖÀ#¼€¸/// The set of development artifacts required for this command.
+///
+/// Defaults to an empty set. Including [DevelopmentArtifact.universal] is
+/// not required as it is always updated.  À/À/	À/À/‚À/  J   §Ã§ÃA§È    ¨¨¨+  ¨¨”¡¨    ¼­¼­¨¼²    ¾w¾w¾…  ¾Y¾Y6¾^    À FÀ FÀ F À FÀ EòÀ Eò€ìÀ E÷    À G²À G²À GÀ  À FâÀ Fâ„pÀ G›€«/// Adds flags for using a specific filesystem root and scheme.
+///
+/// The `hide` argument indicates whether or not to hide these options when
+/// the user asks for help.   À K«À K«À K¹  À KVÀ KV„yÀ Kš</// Adds options for connecting to the Dart VM Service port.   À OÓÀ OÓ‚À P7/// Add option values for output directory of artifacts   À QÿÀ QÿÀ R   À RÀ R!À R À R7À QæÀ Qæƒ¢À Që    À U À U À U®  À UŒÀ UŒ„À U‘    À ZxÀ ZxÿÀ Z|    À eÀ eÀ e!   À e:À e:À e? À e4À eMÀ eÀ e‚À e    À fîÀ fîÀ fü  À fÛÀ fÛ;À fà    À hWÀ hW‚[À h\    À j¶À j¶‚,À j»    À læÀ læ‚hÀ lë    À oRÀ oR‚àÀ oW    À r6À r6‚ÒÀ r;    À uÀ u€¾À u    À uÎÀ uÎ
+À uÓ    À vÜÀ vÜ À vá    À wàÀ wà‚À wå    À zcÀ zc±À zh    À qÀ qÀ    À À À •   À ²À ²À ·   À ÑÀ ÑÀ Ö À ¨À ÆÀ çÀ TÀ T„ĞÀ Y    À †(À †(ƒ+À †-    À ‰WÀ ‰W„;À ‰\    À ²À ²À ¸  À –À –À ›    À ÁÀ ÁÀ Ï  À ªÀ ª>À ¯    À À À $  À ìÀ ì‚À ñ    À ’—À ’—À ’¥  À ’	À ’	„“À ’}j/// Enables support for the hidden options --extra-front-end-options and
+/// --extra-gen-snapshot-options.   À –¹À –¹À –¾ À –ÅÀ – À – èÀ –¥    À ˜«À ˜«À ˜¹  À ˜ŒÀ ˜ŒZÀ ˜‘    À šÀ šÀ š À šÀ ™êÀ ™ê5À ™ï    À ›HÀ ›HÀ ›M À ›TÀ ›#À ›#…qÀ ›(    À  ¶À  ¶À  » À  ÂÀ  ˜À  ˜‚—À      À £VÀ £VÀ £d  À £3À £3‚6À £8    À ¥ŠÀ ¥ŠÀ ¥˜  À ¥mÀ ¥m+À ¥r    À ¦½À ¦½À ¦Â À ¦ÉÀ ¦œÀ ¦œ}À ¦¡    À ¨†À ¨†À ¨”  À ¨À ¨‚…À ¨hC/// Adds build options common to all of the desktop build commands.   À «À «„ÛÀ «‹    À °`À °`„À °e    À ²À ²À ²   À ²À ²À ²+ À ²À ±èÀ ±è¢À ±í    À ³À ³„À ³“    À ·ËÀ ·ËÀ ·Ù  À ·¯À ·¯õÀ ·´    À ¹ÆÀ ¹ÆÀ ¹Ô  À ¹¨À ¹¨ÏÀ ¹­    À »ŸÀ »ŸÀ »­  À »{À »{]À »€    À ¼ûÀ ¼ûÀ ½	  À ¼ÜÀ ¼Ü€ÜÀ ¼á    À ½×À ½×À ½å  À ½¼À ½¼€úÀ ½Á    À ¿‡À ¿‡‚À Àû^/// The path to the package config for the current project.
+///
+/// If an explicit argument is given, that is returned. Otherwise the file
+/// system is searched for the package config. For projects in pub workspaces
+/// the package config might be located in a parent directory.
+///
+/// If none is found `.dart_tool/package_config.json` is returned.   À ÂêÀ ÂêÀ Âõ   À Ã
+À Ã
+À Ã   À Ã&À Ã&À Ã,  À ÁŸÀ ÁŸ hÀ Â×/// Compute the [BuildInfo] for the current flutter command.
+///
+/// Commands that build multiple build modes can pass in a [forcedBuildMode]
+/// to be used instead of parsing flags.
+///
+/// Throws a [ToolExit] if the current set of options is not compatible with
+/// each other.   À âÀ âÀ â   À â§À â§À â´  À âjÀ âjƒ¤À âo    À æ5À æ5À æB  À æÀ æƒKÀ æ    À éaÀ éaeÀ éf    À ì¾À ì¾À ìÅ  À ëÀ ë¤À ì¢€û/// Additional usage values to be sent with the usage ping for
+/// package:unified_analytics.
+///
+/// Implementations of [FlutterCommand] can override this getter in order
+/// to add additional parameters in the [Event.commandUsageValues] constructor.  À îPÀ îQÀ í6À í6…àÀ îi/// Runs this command.
+///
+/// Rather than overriding this method, subclasses should override
+/// [verifyThenRunCommand] to perform any verification
+/// and [runCommand] to execute the command
+/// so that this method can record and report the overall time to analytics.  À óÀ óÀ óÀ óJÀ ó+    À ô¤À ô¤qÀ ô©    À õ:À õ:1À õX  À õÀ õ‚À õ&    À ÷#À ÷#ƒÀ ÷7    À ú4À ú4†-À úI    À¤À¤À«  À eÀ e‡À•/// Parse a property line from an env file.
+/// Supposed property structure should be:
+///   key=value
+///
+/// Where: key is a string without spaces and value is a string.
+/// Value can also contain '=' char.
+///
+/// Returns a record of key and value as strings.   À	 À	 À	  ÀwÀwƒÀèQ/// Converts an .env file string to its equivalent JSON string.
+///
+/// For example, the .env file string
+///   key=value # comment
+///   complexKey="foo#bar=baz"
+/// would be converted to a JSON string equivalent to:
+///   {
+///     "key": "value",
+///     "complexKey": "foo#bar=baz"
+///   }
+///
+/// Multiline values are not supported.   ÀÀ‚ÍÀ    ÀöÀöÀı   À
+À
+À  ÀÙÀÙÁÀŞ    ÀTÀTÀ[   ÀlÀl"À   À”À”À   À¬À¬Àµ  ÀÀ†6À@€”/// Logs data about this command.
+///
+/// For example, the command path (e.g. `build/apk`) and the result,
+/// as well as the time spent running it.   À~À~À† À;À<ÀØÀØˆ{ÀiT/// Perform validation then call [runCommand] to execute the command.
+/// Return a [Future] that completes with an exit code
+/// indicating whether execution was successful.
+///
+/// Subclasses should override this method to perform verification
+/// then call this method to execute the command
+/// rather than calling [runCommand] directly.   À"À"À"   À"+À"+À"9 À!²À!³À!¿À!ÀÀ -À -‚¥À!Úl/// Runs [FlutterProject.regeneratePlatformSpecificTooling] for [project] with appropriate configuration.
+///
+/// This method should only be called when [shouldRunPub] is `true`:
+/// ```dart
+/// if (shouldRunPub) {
+///   await regeneratePlatformSpecificTooling(project);
+/// }
+/// ```
+///
+/// See also:
+///
+/// - <https://github.com/flutter/flutter/issues/162649>.   À#ùÀ#ù€×À$Ã€¦/// Subclasses must implement this to execute the command.
+/// Optionally provide a [FlutterCommandResult] to send more details about the
+/// execution for analytics.   À&À&/À&
+ À&/À$ÔÀ$Ô‚-À%ê€÷/// Find and return all target [Device]s based upon currently connected
+/// devices and criteria entered by the user on the command line.
+/// If no device can be found that meets specified criteria,
+/// then print an error message and return null.   À(²À(²/À(· À(ÜÀ'À'„À( |/// Find and return the target [Device] based upon currently connected
+/// devices and criteria entered by the user on the command line.
+/// If a device cannot be found that meets specified criteria,
+/// then print an error message and return null.
+///
+/// If [includeDevicesUnsupportedByProject] is true, the tool does not filter
+/// the list by the current project support list.  À+À+À+À+À+À+ƒöÀ+9    À2À2À2   À2À2À2 À2#À1MÀ1M!À1ÿ€¤/// Gets the parsed command-line flag named [name] as a `bool`.
+///
+/// If no flag named [name] was added to the [ArgParser], an [ArgumentError]
+/// will be thrown.   À37À37À3>   À3EÀ3EÀ3J À3SÀ2rÀ2r.À3-€ª/// Gets the parsed command-line option named [name] as a `String`.
+///
+/// If no option named [name] was added to the [ArgParser], an [ArgumentError]
+/// will be thrown.   À4À4À4   À4À4À4 À4"À3¤À3¤€ĞÀ3ûG/// Gets the parsed command-line option named [name] as `List<String>`. ššÀYš,     ‹‹‹  ‹(‹(‹(  ‹1‹1‹1  ‹7‹7‹7     ‹‹2‹        À5IÀ5JÀ5IÀ5IƒÖÀ5z    À4xÀ4x„©À5€”/// A mixin which applies an implementation of [requiredArtifacts] that only
+/// downloads artifacts corresponding to potentially connected devices.   À9»À9»À9Ê À9€À9À9€À9€„{À9     À>À>À>†  À=ıÀ=ı€ À>vs/// Returns true if s is either null, empty or is solely made of whitespace characters (as defined by String.trim).      ˆp <€†€¤€¥€Æ€ñ3n©ªĞî‚‚-‚G‚a‚~‚›‚¾‚Ö‚ğƒƒ.ƒGƒbƒ‡ƒ¡ƒÇƒõ„„5„S„T„…„†„£„Í…)…*…Z…“…ä…å†&†n†³†´†õ‡=‡‚‡ƒ‡ÂˆˆKˆLˆˆÑ‰‰‰ ‰<‰{‰¡‰Ë‰ïŠ:Š;Š‰Š­ŠÍŠÜŠû‹‹
+‹‹‹@‹A‹‹Ú‹éŒŒdŒeŒ»Œæ!%&ˆ³îòóFn¦ª«ÊË	tŠ³´şM„ŠÕü‘‘ ‘,‘T‘V‘W‘€‘¦‘ò’4’|’´’è“ “[““Ã””8”…”±”ã••I•„•Ã•ÿ–;–‡–ê—'—„—Æ—ø˜9˜n˜©˜Ï™™M™O™P™z™¨™Ì™ğššššSš‹š‘šÖ›››R›Š›‹›Çœ
+œœJœwœxœ¬œÎœÏ*cdª¿øù?TŒŞóŸAŸBŸŸ¥ŸíŸî 1 F ˆ ‰ ß ô¡)¡C¡]¡v¡š¡»¡Ù¡Ş¡ß¡ë¢¢4¢l¢›¢«¢°¢±¢½£
+££/£0£e£†£‡£¥£¦£Å£Æ£ã£ä¤¤¤R¤S¤¤‘¤Ç¤È¤î¤ï¥¥¥F¥G¥‘¥Ş¦+¦W¦X¦d¦…¦†¦£¦Â¦Ã§§[§§À§Á§à¨¨¨¨;¨Y¨m¨y¨Ã©©E©v©©ª©±©Ê©à©ìª=ªŒªÜ««4«;«T«f«r«Ê¬¬¬$¬=¬X¬d¬³¬ø¬ÿ­­7­C­­Ò­Ù­ò®®;®S®_®°®ø¯M¯¢¯¼¯Ã¯Ü°°-°E°Q°£°â±=±^±x±±˜±Ë±ñ²	²²b²‘²ì³³'³.³E³c³o³À³î´´´&´@´L´–´¹´Ó´Ú´óµµµgµ¹µí¶1¶K¶R¶i¶“¶«¶é··
+·!·Q·”·¬·Æ·Í·æ·ş¸
+¸`¸º¸Á¸ß¹¹¹Y¹´¹ÿºlºŠº¤º«ºÂºâºî»@»—»ì¼D¼…¼Ÿ¼¦¼ª¼«¼Ç¼à¼ğ½½+½7½‰½Ú¾¾-¾4¾R¾V¾W¾•¾¬¾Ñ¾ë¾÷¿C¿f¿m¿Œ¿¿‘¿«¿ßÀ @À @À @9À @dÀ @}À @ƒÀ @¦À @ªÀ @«À @óÀ A(À A)À AWÀ A]À A•À AòÀ AóÀ B#À B)À BqÀ B•À B°À CÀ C@À CDÀ CEÀ CmÀ CºÀ C»À CòÀ CøÀ D0À D’À DÆÀ DÔÀ DÕÀ EÀ EÀ EIÀ E®À EáÀ EïÀ EğÀ FÀ F3À F@À FXÀ FjÀ F¹À FÀÀ FÛÀ FßÀ FàÀ G"À G(À GvÀ G”À GÉÀ G×À GêÀ HÀ HÀ H^À HfÀ H~À H¦À HºÀ HÈÀ IÀ InÀ IÁÀ JÀ JÀ J+À JUÀ J~À J’À J À JïÀ KFÀ KOÀ KSÀ KTÀ K“À KÉÀ KâÀ KıÀ L	À LDÀ LÀ LÚÀ M3À MzÀ M”À M›À M´À MÓÀ MßÀ N*À NwÀ NÀ N—À N°À NÍÀ NÙÀ O$À OkÀ O©À O°À OÌÀ OĞÀ OÑÀ PÀ P$À PsÀ PÀ P¦À P¶À PÇÀ PîÀ PúÀ QMÀ QœÀ QØÀ QßÀ QãÀ QäÀ R@À RaÀ RzÀ R“À R¯À RÉÀ R×À S-À SdÀ SÄÀ SÍÀ SÓÀ TÀ TBÀ TPÀ TiÀ T‡À T¡À T­À TûÀ ULÀ U~À U…À U‰À UŠÀ U¾À U×À UéÀ UõÀ VJÀ VtÀ V¿À VÆÀ VİÀ VêÀ WÀ WÀ WEÀ WœÀ WïÀ X<À X“À XÑÀ XØÀ XïÀ YÀ YÀ Y*À Y\À Y“À YšÀ YÀ YŸÀ YÍÀ YÎÀ Y÷À Z6À ZuÀ ZvÀ Z›À ZİÀ [À [QÀ [¤À [ªÀ [´À [êÀ \À \nÀ \tÀ \xÀ \yÀ \À \àÀ ]9À ]dÀ ]¡À ]åÀ ^À ^#À ^TÀ ^bÀ ^fÀ ^gÀ ^ŠÀ ^ÌÀ _À _VÀ _jÀ _rÀ _xÀ _‰À _À _À _ÔÀ _÷À _ıÀ `BÀ `SÀ `YÀ `€À `ŸÀ `ÚÀ `íÀ `óÀ a4À awÀ aŒÀ a»À ağÀ aùÀ aÿÀ bFÀ b•À b¢À bäÀ b÷À bıÀ c&À c*À c+À c|À c‚À c©À cÊÀ dÀ d?À dRÀ dXÀ dbÀ d†À d¯À dúÀ e À eÀ eÀ eWÀ enÀ e„À eÀ eªÀ eõÀ f[À fÀ f†À fŠÀ f‹À fØÀ fÙÀ gÀ g#À g3À gKÀ gWÀ g¢À gØÀ gòÀ gùÀ hÀ hÀ hÀ hTÀ hUÀ hvÀ hÀ h¥À h±À hñÀ iRÀ iÙÀ jÀ jNÀ j¨À j¯À j³À j´À jÓÀ jìÀ k À kÀ kVÀ kÔÀ l
+À lTÀ l¾À lØÀ lßÀ lãÀ läÀ mÀ m"À mKÀ m\À m§À m³À mÿÀ n[À nwÀ néÀ oÀ oÀ o&À oKÀ oOÀ oPÀ ooÀ oÀ oµÀ oÁÀ pÀ pwÀ p½À q/À q›À qÚÀ rÀ r(À r/À r3À r4À r]À r{À r«À r·À s2À s´À t.À t´À täÀ tşÀ uÀ u	À u
+À u-À uDÀ uoÀ u‡À uÀÀ uÇÀ uËÀ uÌÀ uìÀ vÀ v'À v3À v·À vÎÀ vÕÀ vÙÀ vÚÀ vıÀ wÀ w;À wGÀ w»À wÒÀ wÙÀ wİÀ wŞÀ xÀ xÀ xEÀ x_À x™À xÒÀ x÷À y;À yOÀ yËÀ yßÀ zLÀ zUÀ z\À z`À zaÀ zˆÀ z¡À zÍÀ zÙÀ {<À {§À {æÀ |
+À |À |À |À |`À |€À |À |¶À }À }SÀ }®À }ÒÀ }éÀ ~LÀ ~WÀ ~_À ~À ~•À ~¦À ~­À ~®À ~ëÀ @À À ÒÀ €À €FÀ €YÀ €bÀ €hÀ €yÀ €}À €~À €«À €ËÀ €öÀ À LÀ QÀ RÀ mÀ ŒÀ ®À ÍÀ îÀ õÀ ‚BÀ ‚qÀ ‚“À ‚¹À ƒÀ ƒ	À ƒ"À ƒ;À ƒLÀ ƒfÀ ƒÆÀ ƒÏÀ ƒÕÀ ƒìÀ ƒıÀ „À „gÀ „nÀ „‰À „¢À „µÀ „ÏÀ …1À …:À …SÀ …jÀ …„À … À …®À †À †À †!À †%À †&À †IÀ †bÀ †À †šÀ †éÀ ‡=À ‡‘À ‡ãÀ ˆ8À ˆŒÀ ˆÚÀ ‰-À ‰IÀ ‰PÀ ‰TÀ ‰UÀ ‰yÀ ‰À ‰½À ‰ÉÀ ŠÀ ŠpÀ Š×À ‹-À ‹„À ‹ÎÀ ŒÀ Œ+À Œ~À ŒÎÀ À oÀ ˆÀ À “À ”À ÍÀ äÀ şÀ CÀ œÀ £À §À ¨À ßÀ öÀ À  À ,À †À ŞÀ åÀ éÀ êÀ 4À MÀ ~À ŠÀ ØÀ ‘"À ‘qÀ ‘½À ‘áÀ ‘ûÀ ’À ’À ’À ’RÀ ’vÀ ’µÀ ’ÓÀ ’ÿÀ “SÀ “_À “ÜÀ ”PÀ ”pÀ ”ŠÀ ”‘À ”¯À ”ŞÀ •5À •AÀ •ÄÀ –À –XÀ –xÀ –’À –™À –À –À –ÏÀ –èÀ –şÀ —MÀ —jÀ —|À —¸À —¿À —ØÀ —èÀ —ùÀ ˜À ˜^À ˜~À ˜…À ˜‰À ˜ŠÀ ˜ÂÀ ˜àÀ ™À ™À ™oÀ ™ÊÀ ™ÜÀ ™ãÀ ™çÀ ™èÀ šÀ š7À šiÀ šuÀ š¼À ›À ›À ›À › À ›!À ›^À ›uÀ › À ›¬À ›ÿÀ œ]À œ²À À KÀ cÀ uÀ |À “À ÏÀ ÛÀ À kÀ À —À µÀ ßÀ ëÀ ŸKÀ Ÿ·À ŸÑÀ ŸâÀ ŸéÀ  À  6À  ŠÀ  ‘À  •À  –À  ÌÀ  ãÀ ¡À ¡À ¡-À ¡9À ¡‹À ¡ŞÀ ¢6À ¢À ¢ÛÀ £%À £,À £0À £1À £mÀ £†À £°À £¼À ¤À ¤<À ¤NÀ ¤UÀ ¤lÀ ¤¤À ¤°À ¥ À ¥MÀ ¥_À ¥fÀ ¥jÀ ¥kÀ ¥¡À ¥ºÀ ¥æÀ ¥òÀ ¦=À ¦|À ¦À ¦•À ¦™À ¦šÀ ¦ÓÀ ¦êÀ §À §À §*À §‡À §åÀ ¨À ¨À ¨À ¨À ¨aÀ ¨¤À ¨ÕÀ ©À ©&À ©XÀ ©wÀ ©”À ©¯À ©ËÀ ªÀ ªÀ ª0À ªgÀ ª„À ªŸÀ ª£À ª¤À ªèÀ «À «
+À «NÀ «~À «À «œÀ «ìÀ ¬,À ¬hÀ ¬ÁÀ ¬ÇÀ ¬ÈÀ ­À ­oÀ ­ÂÀ ®À ®\À ®—À ®³À ®óÀ ¯#À ¯/À ¯8À ¯>À ¯UÀ ¯sÀ ¯yÀ ¯’À ¯²À ¯¸À ¯ÑÀ ¯ñÀ ¯÷À °À °6À °<À °YÀ °]À °^À °zÀ °“À °£À °¯À ±À ±TÀ ±ƒÀ ±ÚÀ ±áÀ ±åÀ ±æÀ ²;À ²RÀ ²qÀ ²™À ²±À ²½À ³À ³€À ³‡À ³‹À ³ŒÀ ³«À ³ÂÀ ³åÀ ³ñÀ ´JÀ ´®À µÀ µoÀ µÕÀ ¶EÀ ¶¡À ¶¨À ¶©À ¶ÂÀ ¶ëÀ ¶÷À ·TÀ ·¡À ·¨À ·¬À ·­À ·éÀ ¸ À ¸&À ¸@À ¸XÀ ¸dÀ ¸¢À ¸íÀ ¹:À ¹„À ¹šÀ ¹¡À ¹¥À ¹¦À ¹äÀ ¹ûÀ ºÀ º1À ºIÀ ºUÀ º¸À »À »XÀ »mÀ »tÀ »xÀ »yÀ »½À »ÔÀ »öÀ ¼À ¼À ¼gÀ ¼´À ¼ÎÀ ¼ÕÀ ¼ÙÀ ¼ÚÀ ½À ½0À ½MÀ ½gÀ ½®À ½µÀ ½¹À ½ºÀ ½õÀ ¾À ¾5À ¾MÀ ¾’À ¾¬À ¾³À ¾·À ¾¸À ¿À ¿JÀ ¿„À ¿…À ¿ÃÀ ¿ÉÀ ÀÀ ÀfÀ À§À À­À ÀòÀ ÁÀ ÁEÀ Á˜À ÁœÀ ÁÀ ÁÜÀ ÁâÀ Â1À Â\À ÂbÀ Â±À ÂÃÀ ÂæÀ ÃÀ Ã"À ÃEÀ ÃRÀ ÃwÀ ÃÛÀ ÃÜÀ Ä*À ÄNÀ Ä^À Ä_À Ä¨À Ä©À ÄõÀ ÅÀ Å,À ÅGÀ ÅNÀ ÅOÀ Å´À ÅôÀ Æ
+À Æ;À ÆŠÀ ÆÑÀ ÆçÀ ÇÀ ÇaÀ Ç¥À Ç»À Ç¼À ÇŞÀ È	À È>À ÈfÀ È‘À È™À ÈŸÀ È À ÈïÀ ÉÀ ÉfÀ É¡À É¢À ÉÁÀ ÊÀ Ê7À ÊwÀ ÊªÀ ÊÂÀ ÊËÀ ËÀ Ë[À Ë³À Ë»À ËèÀ ÌÀ ÌÀ ÌÀ Ì:À ÌŠÀ ÌÂÀ ÌÃÀ ÌêÀ Í6À ÍpÀ Í€À ÍÀ Í¦À ÍõÀ Î+À Î,À ÎbÀ ÎÂÀ Ï	À Ï
+À Ï6À Ï€À Ï¹À ÏÏÀ ÏĞÀ ĞÀ ĞUÀ Ğ—À Ğ§À Ğ¨À ÑÀ ÑÀ ÑbÀ ÑªÀ Ñ³À Ñ¹À ÑüÀ ÒCÀ Ò¢À Ò¨À ÒëÀ Ó À ÓsÀ Ó|À Ó‚À ÓƒÀ Ó£À ÓàÀ ÔÀ Ô(À Ô)À ÔXÀ ÔªÀ ÔêÀ ÔúÀ ÔûÀ ÕRÀ ÕµÀ Õ¶À ÕÎÀ ÖÀ ÖSÀ ÖsÀ ÖÉÀ ×*À ×0À ×‹À ×ŒÀ ×ÎÀ Ø2À ØiÀ ØjÀ Ø¦À Ù	À ÙÀ Ù\À ÙqÀ Ù¯À ÚÀ Ú%À Ú+À ÚEÀ ÚsÀ ÚyÀ ÚÃÀ ÚóÀ ÚôÀ Û
+À ÛÀ Û)À ÛYÀ ÛzÀ ÛÍÀ ÜÀ Ü À Ü{À ÜßÀ İÀ İ1À İQÀ İ°À İÖÀ ŞÀ Ş,À ŞLÀ ŞpÀ Ş®À ŞïÀ ßÀ ßKÀ ßÀ ßÁÀ ßïÀ à1À àÀ àÇÀ àÙÀ áÀ á^À á£À áÏÀ áıÀ âÀ âÀ â	À âhÀ âÃÀ ãÀ ãSÀ ãjÀ ãªÀ äÀ äWÀ äbÀ äjÀ äpÀ äqÀ ä’À äÍÀ äÿÀ å6À åÀ åÆÀ æÀ æÀ æÀ æÀ æQÀ æ¨À æ½À çÀ çtÀ çÀ çÆÀ çÏÀ çÕÀ çÖÀ èÀ è[À èšÀ èĞÀ èäÀ èåÀ éÀ éTÀ éZÀ é^À é_À éƒÀ éÃÀ éÇÀ éÈÀ êÀ ê/À êWÀ ê{À ê²À êíÀ ë/À ëaÀ ënÀ ëÀ ë‡À ë‹À ëŒÀ ëÍÀ ëîÀ ëôÀ ì@À ì’À ìÛÀ í3À í4À íMÀ íSÀ í˜À íÑÀ íÿÀ îNÀ îZÀ îqÀ î«À î¬À îÊÀ îáÀ ï!À ï8À ïZÀ ï«À ïµÀ ïÙÀ ğÀ ğ1À ğlÀ ğvÀ ğ¯À ğ½À ñ À ñÀ ñRÀ ñpÀ ñ¥À ñ¹À ò À òÀ òÀ òAÀ òÀ ò™À ò½À òíÀ òùÀ óÀ óÀ óÀ óÀ óÀ ó$À ó:À óaÀ óeÀ ófÀ ó~À ó À óìÀ ô6À ônÀ ôÀ ô¡À ô¢À ôÆÀ ôÜÀ õÀ õÀ õÀ õÀ õpÀ õ”À õ•À õÓÀ õùÀ öÀ öÀ öNÀ öÀ ö¬À öÚÀ öıÀ ÷À ÷À ÷À ÷ À ÷!À ÷MÀ ÷xÀ ÷yÀ ÷ÄÀ øÀ ø;À øsÀ ø®À øÇÀ øúÀ ùLÀ ùYÀ ùcÀ ù£À ùæÀ úÀ úÀ úÀ úÀ ú-À ú1À ú2À úlÀ ú¥À ú¦À úùÀ ûZÀ û[À û‡À û³À ûÌÀ ü8À üEÀ üOÀ üPÀ ü›À üœÀ üâÀ ı À ı0À ıUÀ ıfÀ ıÀ ıËÀ ıÕÀ ıÖÀ ıäÀ ş{À şàÀ ÿÀ ÿ À ÿKÀ ÿdÀ ÿ·À ÿñÀ À !À +À 3À 9À :À ^À bÀ cÀ ‘À ¾À ĞÀ ÖÀÀ@ÀFÀzÀ³ÀèÀ)À/À0ÀxÀ™À®ÀÛÀÀ>ÀGÀMÀNÀ~ÀµÀ¶ÀïÀJÀtÀÂÀÈÀÉÀ$ÀNÀœÀ¢À£ÀúÀ"ÀnÀtÀuÀÈÀîÀ8À>À?ÀpÀtÀuÀ·À½ÀåÀÀ"À[ÀeÀÀ¥À¯ÀµÀßÀ	À	=À	RÀ	}À	®À	şÀ
+À
+À
+>À
+^À
+¤À
+ÖÀ
+ÜÀ
+İÀÀÀÀ2À]À^À•ÀÕÀşÀ*À|À¡ÀÊÀŞÀèÀéÀ0À8À9À`À¬À´ÀºÀ»ÀÒÀÖÀ×À ÀGÀjÀ€À•ÀÌÀßÀÀÀÀÀUÀ—À›ÀœÀÀÀÆÀÀ9ÀPÀhÀÀ¨À¾ÀÄÀàÀÀ^ÀrÀ”À¶ÀàÀøÀ!À*À1À2ÀFÀdÀ‰ÀìÀóÀôÀÀYÀmÀnÀ¸ÀåÀAÀRÀYÀmÀÀÀºÀ÷ÀHÀ–ÀÁÀÊÀÑÀÕÀÖÀÀWÀŠÀÀÕÀÀ9ÀJÀ›ÀÃÀÄÀæÀ(ÀcÀ›À¤ÀªÀ«ÀôÀAÀ^À§ÀôÀÀDÀjÀyÀ’ÀšÀÕÀüÀÀhÀnÀÀÀ­À®ÀëÀ6À7ÀOÀdÀ˜À²ÀÖÀßÀåÀæÀÀZÀkÀšÀ£À©ÀªÀÊÀËÀêÀ0À6À7ÀPÀTÀUÀ¸À¾ÀÀuÀĞÀèÀ *À +À —À À äÀ òÀ!À!FÀ!NÀ!XÀ!^À!nÀ!tÀ!°À!½À!ËÀ"	À"'À"FÀ"SÀ"lÀ"zÀ"€À"ÏÀ"ÓÀ"ÔÀ#À#À#iÀ#•À#öÀ#÷À$4À$…À$¤À$ÑÀ$ÒÀ%À%`À%ŸÀ%ÒÀ&À&6À&CÀ&sÀ&©À&÷À&şÀ'À'À'LÀ'À'ÑÀ(À(
+À(ZÀ(À(ìÀ)-À){À)‚À) À)³À)¹À)ÚÀ* À*tÀ*“À*ĞÀ*ãÀ*éÀ+À+À+À+À+*À+SÀ+£À,À,À,\À,}À,×À,ñÀ-/À-7À-mÀ-™À-¶À.À.À.!À.'À.(À.EÀ.qÀ.¡À.óÀ.ûÀ/À/À/À/À/'À/iÀ/•À/³À/ºÀ/ÜÀ/òÀ0mÀ0€À0ŠÀ0£À0ÇÀ0ÑÀ0ğÀ1À1À1À1À1JÀ1KÀ1À1“À1âÀ1øÀ2-À2kÀ2oÀ2pÀ2¶À2¼À3À3#À3]À3À3¡À3¢À3ìÀ4,À4qÀ4uÀ4wÀ4xÀ4ÅÀ5À5GÀ5SÀ5”À5ÓÀ6À6bÀ6®À6øÀ79À7@À7[À7À7‡À7ÓÀ7÷À8@À8£À8ÌÀ8øÀ9 À9À9À9 À9"À9#À9hÀ9€À9‹À9ÜÀ9øÀ:À:>À:eÀ:ŠÀ:¿À:çÀ;À;*À;PÀ;pÀ;™À;ÃÀ;ËÀ;ŞÀ<À<*À<UÀ<À<‰À<œÀ<¿À<äÀ=À=7À=?À=RÀ=yÀ=À=¾À=ãÀ=öÀ=úÀ=üÀ=ıÀ>qÀ>   
+DotEnvRegex
+_HttpRegex
+ExitStatusFlutterCommandResultFlutterOptionsFlutterCommandCategoryFlutterCommandDeviceBasedDevelopmentArtifactsartifactFromTargetPlatform_isBlank  À

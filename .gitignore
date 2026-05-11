@@ -1,0 +1,18 @@
+# Node
+node_modules/
+dist/
+.env
+
+# Flutter SDK and Dart
+flutter/
+.dart_tool/
+.packages
+build/
+.pub-cache/
+.pub/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+.DS_Store
